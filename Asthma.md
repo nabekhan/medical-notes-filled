@@ -34,7 +34,12 @@ Non-type 2 asthma may involve neutrophilic or paucigranulocytic inflammation and
 - **Alberta:** Age-standardized incidence of 379 per 100,000 population aged ≥1 year in 2023–2024, representing approximately 18,760 newly identified cases.
 - **Canada:** Corresponding incidence of 419 per 100,000 population.
 - More common in males before puberty and females during adulthood.
-- Frequently begins in childhood but may develop at any age.
+- Frequently begins in childhood but may develop at any age.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://health-infobase.canada.ca\&sz=32)
+
+  Canada.ca
+
 
 
 ## **Risk Factors**
