@@ -408,7 +408,7 @@ See [disease-specific management](https://disease-or-condition-study-note.md) an
 ## **Disposition and Follow-up**
 
 ### **Diagnostic and disposition algorithm**
-
+![[download (3).svg]]
 ### **Outpatient management**
 
 Appropriate when all relevant low-risk criteria are satisfied:
