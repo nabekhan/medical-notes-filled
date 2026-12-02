@@ -42,7 +42,7 @@ Common diagnoses are marked with a literal asterisk (\*).
 - **Dacryocystitis**: Tender swelling inferomedial to the medial canthus, sometimes with purulent punctal discharge.
 - **Dacryoadenitis**: Painful superolateral eyelid swelling involving the lacrimal gland.
 
-![Blepharitis | 300](https://images.openai.com/static-rsc-4/U6A6-RmL3nQyIXw0ugrjjc6FpU8RI4a_E4HLTWkCrV14AwbiEuxDG6YXg8YuNWWVzb9udAeRT_sai59BLTatBNxoxXY5S3OF-hJiftSWpwoSWerG6uWfiKhV0Zw70_dFGirdaUwbBb0NjA4C3ROlVhdLNAr_hTe9NtnETYFcSVs?purpose=inline)![Hordeolum | 300](https://images.openai.com/static-rsc-4/Q8lrxmIErMMQ1pLgYrsOI9mkjqAX9quiTOvXfU2ndiZhbduk2OUQXMp7UkxN6j0HFBTK7hE1sFmGIUW6JzUNXPs0cGpzKwi1RrtyPl5E20kFPL8FXB9_lID5k1sFZcJnwx69QxczHLpumQhHrLHspHzi8E9Tf43-Y7HHvIxDaLg?purpose=inline)
+![Blepharitis | 300](https://images.openai.com/static-rsc-4/U6A6-RmL3nQyIXw0ugrjjc6FpU8RI4a_E4HLTWkCrV14AwbiEuxDG6YXg8YuNWWVzb9udAeRT_sai59BLTatBNxoxXY5S3OF-hJiftSWpwoSWerG6uWfiKhV0Zw70_dFGirdaUwbBb0NjA4C3ROlVhdLNAr_hTe9NtnETYFcSVs?purpose=inline)    ![Hordeolum | 300](https://images.openai.com/static-rsc-4/Q8lrxmIErMMQ1pLgYrsOI9mkjqAX9quiTOvXfU2ndiZhbduk2OUQXMp7UkxN6j0HFBTK7hE1sFmGIUW6JzUNXPs0cGpzKwi1RrtyPl5E20kFPL8FXB9_lID5k1sFZcJnwx69QxczHLpumQhHrLHspHzi8E9Tf43-Y7HHvIxDaLg?purpose=inline)
 
 Hordeolum
 
