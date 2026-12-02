@@ -2,7 +2,7 @@
  * @RunJS ChatGPT Paste Cleanup
  */
 const runJS = this;
-const { Notice, htmlToMarkdown } = await runJS["import"]("obsidian");
+const { MarkdownView, Notice, htmlToMarkdown } = await runJS["import"]("obsidian");
 const { workspace, vault, fileManager } = runJS.app;
 const key = Symbol.for("chatgpt-paste-cleanup");
 const faviconLink = /^\s*!?\[image\]\(<?([^()\s>]+)>?\)\s*$/i;
@@ -355,3 +355,16 @@ else {
   });
 }
 runJS[key] = { listener: workspace.on("editor-paste", onPaste), cleanCurrentNote };
+
+// In command-only mode, the configured RunJS command cleans the note directly.
+// An Auto Start run only sets up the paste listener and the editor command.
+const startsAutomatically = runJS.settings?.autostarts?.some(([name, enabled]) =>
+  name === "ChatGPT Paste Cleanup" && enabled);
+if (!startsAutomatically) {
+  const view = workspace.getActiveViewOfType(MarkdownView);
+  if (view?.getMode() === "source") {
+    await cleanCurrentNote(view.editor, view);
+  } else {
+    new Notice("Paste cleanup is active. Open a note in Editing View to clean it.");
+  }
+}
