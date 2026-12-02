@@ -14,35 +14,7 @@ Ocular infections are classified according to the anatomical compartment involve
 
 The principal diagnostic discriminator is whether infection is confined to superficial structures or involves the cornea, orbit or intraocular compartment.
 
-1
-
-Eyelid infection
-
-2
-
-Conjunctivitis
-
-3
-
-Keratitis
-
-4
-
-Orbital cellulitis
-
-5
-
-Preseptal cellulitis
-
-6
-
-Endophthalmitis
-
-7
-
-Retinitis
-
-Schematic anatomical localization of ocular infections; not to scale.
+![[Pasted image 20261202001025.png]]
 
 ## **Red Flags and Initial Stabilization**
 
