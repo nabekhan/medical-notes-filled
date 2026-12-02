@@ -3,8 +3,6 @@ aliases: [Bronchial asthma, Asthma]
 tags: [respirology, chronic-disease, obstructive-lung-disease]
 ---
 
-# **Asthma**
-
 **Clinical takeaway:** Diagnose asthma by demonstrating variable expiratory airflow limitation in a patient with characteristic variable respiratory symptoms. Inhaled corticosteroid (ICS)-containing therapy is the cornerstone of management and prevention of severe exacerbations.
 
 ## **Definition**
