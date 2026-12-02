@@ -42,7 +42,7 @@ Common diagnoses are marked with a literal asterisk (\*).
 - **Dacryocystitis**: Tender swelling inferomedial to the medial canthus, sometimes with purulent punctal discharge.
 - **Dacryoadenitis**: Painful superolateral eyelid swelling involving the lacrimal gland.
 
-![Blepharitis light sensitivity: Causes, Symptoms & Management | LightSensitivity.org | 300](https://images.openai.com/static-rsc-4/U6A6-RmL3nQyIXw0ugrjjc6FpU8RI4a_E4HLTWkCrV14AwbiEuxDG6YXg8YuNWWVzb9udAeRT_sai59BLTatBNxoxXY5S3OF-hJiftSWpwoSWerG6uWfiKhV0Zw70_dFGirdaUwbBb0NjA4C3ROlVhdLNAr_hTe9NtnETYFcSVs?purpose=inline)
+![Blepharitis light sensitivity: Causes, Symptoms & Management | LightSensitivity.org | 400](https://images.openai.com/static-rsc-4/U6A6-RmL3nQyIXw0ugrjjc6FpU8RI4a_E4HLTWkCrV14AwbiEuxDG6YXg8YuNWWVzb9udAeRT_sai59BLTatBNxoxXY5S3OF-hJiftSWpwoSWerG6uWfiKhV0Zw70_dFGirdaUwbBb0NjA4C3ROlVhdLNAr_hTe9NtnETYFcSVs?purpose=inline)
 
 Blepharitis
 
