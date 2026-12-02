@@ -178,7 +178,7 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 **Anatomical localization**
 
-![[download (2).svg]]
+![[Ocular infections - 20261201-1796189687246.svg]]
 
 ### **History**
 
@@ -408,7 +408,7 @@ See [disease-specific management](https://disease-or-condition-study-note.md) an
 ## **Disposition and Follow-up**
 
 ### **Diagnostic and disposition algorithm**
-![[download (3).svg]]
+![[Ocular infections - 20261201-1796189687221.svg]]
 ### **Outpatient management**
 
 Appropriate when all relevant low-risk criteria are satisfied:
