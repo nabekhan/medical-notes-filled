@@ -69,15 +69,15 @@ GAS = group A streptococcus; MSSA = methicillin-sensitive *S. aureus*.
 
 ### **Nonpurulent infections**
 
-![Cellulitis  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190743076.webp)
+![Cellulitis  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784208.webp)
 
 \* **Cellulitis:** Diffuse, poorly demarcated erythema, warmth, tenderness and edema involving the dermis and subcutaneous tissue.
 
-![Erysipelas - Lægehåndbogen på sundhed.dk | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190743104.webp)
+![Erysipelas - Lægehåndbogen på sundhed.dk | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784203.webp)
 
 \* **Erysipelas:** Raised, sharply demarcated erythema involving the upper dermis and superficial lymphatics.
 
-![Limfangitis: Penyebab, Gejala, Diagnosis, Pengobatan | IDN Times | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742811.webp)
+![Limfangitis: Penyebab, Gejala, Diagnosis, Pengobatan | IDN Times | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784024.webp)
 
 **Lymphangitis:** Linear proximal erythematous streaking along lymphatic vessels, sometimes accompanied by regional lymphadenopathy.
 
@@ -85,19 +85,19 @@ Clinical photographic reference: [DermNet – Cellulitis images](https://dermnet
 
 ### **Purulent infections**
 
-![Abscess - Altmeyers Encyclopedia - Department Dermatology | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742928.webp)
+![Abscess - Altmeyers Encyclopedia - Department Dermatology | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784103.webp)
 
 \* **Cutaneous abscess:** Localized collection of pus producing focal tenderness, swelling, fluctuance or spontaneous drainage.
 
-![Hidradenitis Suppurativa  - Dermatology | UWorld Medical Library | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742840.webp)
+![Hidradenitis Suppurativa  - Dermatology | UWorld Medical Library | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784039.webp)
 
 \* **Furuncle:** Deep infection of a hair follicle extending into surrounding tissue.
 
-![Karbunkul | Haiguste ABC - Kliinik.ee | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742846.webp)
+![Karbunkul | Haiguste ABC - Kliinik.ee | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784061.webp)
 
 **Carbuncle:** Coalescent furuncles forming a larger inflammatory mass with multiple draining points.
 
-![Hidradenit irinli və ya Acne İnversa: diaqnostika, klinika və cərrahi müalicə | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742660.webp)
+![Hidradenit irinli və ya Acne İnversa: diaqnostika, klinika və cərrahi müalicə | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190783950.webp)
 
 **Hidradenitis suppurativa:** Recurrent intertriginous nodules, abscess-like lesions, tunnels and scarring; primarily an inflammatory follicular disorder.
 
@@ -220,7 +220,7 @@ Original schematic of anatomical localization, based on IDSA SSTI classification
 
 **Kanavel signs — pyogenic flexor tenosynovitis**
 
-![Ortopedi - Handen Flashcards | Quizlet | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742662.webp)
+![Ortopedi - Handen Flashcards | Quizlet | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190783942.webp)
 
 - Fusiform swelling of the digit.
 - Digit held in resting flexion.
@@ -264,11 +264,11 @@ Imaging must not delay operative assessment in a patient with a high clinical pr
 
 #### **Point-of-care ultrasound**
 
-![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742742.webp)
+![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190783993.webp)
 
 Hypoechoic interstitial fluid separating subcutaneous fat lobules, producing a cobblestone pattern. Not specific for infection.
 
-![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20%28SSTIs%29%20-%2020261201-1796190742651.webp)
+![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796190784000.webp)
 
 Discrete hypoechoic or heterogeneous collection, often with posterior acoustic enhancement and mobile internal debris.
 
