@@ -162,7 +162,7 @@ Orbital cellulitis
 
 #### **Anatomical localization**
 
-![[download.svg]]
+![[eye anatomy.svg]]
 
 ### **History**
 
