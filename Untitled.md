@@ -386,25 +386,7 @@ Prior to discharge, initiate or optimize ICS-containing treatment, review inhale
 
 #### **Written asthma action plan**
 
-**Green zone — Controlled**
-
-PEF ≥80% of personal best
-
-Minimal symptoms, normal activity and sleep. Continue prescribed controller and reliever regimen.
-
-**Yellow zone — Deteriorating**
-
-PEF 50–79% of personal best
-
-Increasing symptoms, nocturnal awakening or reliever use. Follow individualized medication escalation instructions and seek assessment if not improving.
-
-**Red zone — Severe deterioration**
-
-PEF below 50% of personal best
-
-Severe dyspnea or inadequate reliever response. Administer prescribed rescue medication and seek emergency assessment.
-
-Illustrative PEF-based action plan; individualize thresholds and medication instructions.
+**![[Pasted image 20261202000736.png]]
 
 ### **Pharmacotherapy**
 
