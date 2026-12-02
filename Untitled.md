@@ -416,23 +416,7 @@ PubMed
 
 ### **Track 1 — Preferred treatment**
 
-Step 5 — Specialist assessment
-
-Phenotyping, biologics, consider LAMA or high-dose therapy
-
-Step 4 — Medium-dose MART
-
-Daily medium-dose ICS-formoterol + PRN ICS-formoterol
-
-Step 3 — Low-dose MART
-
-Daily low-dose ICS-formoterol + PRN ICS-formoterol
-
-Steps 1–2 — AIR-only
-
-Low-dose ICS-formoterol as needed
-
-AIR: anti-inflammatory reliever. MART: maintenance-and-reliever therapy, also known as SMART.
+![[Pasted image 20261202000817.png]]
 
 | Step | Track 1: Preferred                 | Track 2: Alternative, SABA-based      |
 | ---- | ---------------------------------- | ------------------------------------- |
