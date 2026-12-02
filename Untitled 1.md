@@ -55,19 +55,19 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 ### **Eyelid and lacrimal apparatus**
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Pimple On Eyelid - Types, Causes & How To Treat Them | 300](https://images.openai.com/static-rsc-4/u-f5jaSCU44ybEwrBvFitH40aa5Hz6a0KXZQLvIkeUtrHOvuud9jcE2DDqz21SKMTzNeDlhFhS1VHK1rUZFUY3rEH8seV0cOiShX7tBmZUjDioPlEt9B2oUa8et4XKhBBiY8WH8ogPR7Nq3HW9Ytem1jDWbjqTaYL_fVXx5bHZ8?purpose=inline)
 
 **Hordeolum (stye)** `*`: Acute, localized, tender eyelid nodule caused by infection of an eyelid gland, usually involving *Staphylococcus aureus*.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Göz kapağı kisti Şalazyon nedir? - Optik Gazete | 300](https://images.openai.com/static-rsc-4/9L-hZKETcPmzocNREmNbenFgcG8X4XgSCKUYh0_-RpjOoxcIMHJRTCQ2iIcg-FTYqhC1o0pgL7tLgffZPR4J-MZy3-uEvGPD5Ns3C5qel43c2mDyxMklmlcjKDNtLl6i37qMdFeaOHQjPA4MBwYUh2JsUG8re3yzrAb_UfNig28?purpose=inline)
 
 **Chalazion** `*`: Usually painless meibomian gland obstruction with granulomatous inflammation; primarily noninfectious.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![눈사랑안과｜안구건조증·눈꺼풀염 치료 | 300](https://images.openai.com/static-rsc-4/FWd9jemnAnlaHQ9prWBCZ0vTwMYXL5yMwWrTgDt3sTDEXnM1O-1kf_7c-dxUAmO5TAP8xK7U_L3me2ODNxGn3KOB14WXOGm43HDL9V8t6uIo9aea_Idu5d29a34Zd7zHdqgqh7Qs0mA1SSDwg5bbh4uS71ZgXhQxBsb4IcCicNg?purpose=inline)
 
 **Blepharitis** `*`: Eyelid margin erythema, crusting, burning and foreign-body sensation; frequently bilateral and chronic.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](https://images.openai.com/static-rsc-4/2uH_AcJlsL_TEpfRmBO5paiw4u6VtnjT3bJGkpO0GWHAVpd0xcdpYUADQUb2w2kJAzy00CK3dU7EssOFD_XkveSmcitVYrpi4SK-rJhU9B3EoIzKspnB5Q718K0onBIfAHkArvyjNwwVrSAlFO92RZ1KgZwAIVpAgoNj1QYx3iE?purpose=inline)
 
 **Dacryocystitis**: Tender erythematous swelling inferomedial to the medial canthus, typically associated with nasolacrimal duct obstruction.
 
@@ -77,65 +77,65 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 **Viral conjunctivitis** `*`: Watery discharge, diffuse conjunctival injection, follicular reaction, preauricular lymphadenopathy and possible preceding upper respiratory tract infection. Adenovirus predominates.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Conjonctivite : causes et traitements | IPO Paris | 300](https://images.openai.com/static-rsc-4/Rgm5mhhxztMQjPZtMEznVJmIvLTL-GQYJ-pgDO3n6vNa34jVj-gJfZ4pbI54WIZshy-mJxl_7lVz3j_SH_EdrTSaqsij32NCvsn4SEWLDZw8pQ6PWpIjvcMkkzvWbxNgS2WkfysjwrmNeSLqYCw96ZhHgXQz9Czuvnncux9CsGs?purpose=inline)
 
 **Bacterial conjunctivitis** `*`: Mucopurulent discharge and eyelids adhering on awakening; common organisms include *S. aureus*, *S. pneumoniae* and *H. influenzae*.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Conjuntivite bacteriana: quando se preocupar? - Medway | 300](https://images.openai.com/static-rsc-4/3VqvP7A57xIQZw-pJvX4fyInhRlScNRAWLwFabHrwv9MRLHX16fP7psUKNTxge5az0BUJIgFxrhRTkxcvvbfccznv97DnMQZPkANqF63coKcJ1nN64tlVCpKMsIxYxUULSLc-7foRi0auE8hcGCcqH5OAwFKpY3vP9HcO7qZItM?purpose=inline)
 
 **Gonococcal conjunctivitis**: Hyperacute onset, profuse purulent discharge, marked chemosis and risk of corneal perforation.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Хламидийный конъюнктивит / Заболевания конъюктивы / Глазные болезни / Главная страница | 300](https://images.openai.com/static-rsc-4/kO4HUwhvUlmLdpY9gymuvfnURKQHamCQlnsmrvLynohJUwTLWVnknn0_OuGJMzYr3SnTTCLNoOqLhLJlWDFsMdbYaDbvThS0Y01Xe2oVM1IL9gVC8n6jCUZY9OCo6pf-_wcuUhQwLO9a4Dg7syNoC48H8m4qIxL0nsVN-pcjiuQ?purpose=inline)
 
 **Chlamydial conjunctivitis**: Persistent follicular conjunctivitis, often unilateral, lasting weeks despite conventional topical antibiotics.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Allergic eye disease | The BMJ | 300](https://images.openai.com/static-rsc-4/FhP5Sab3l9r7SU0pQFYPbDb3tI-1KApQJ26HHjZRK8fjezy5rnY505CsyFSugZ4EgoJZ6bCvRNQuIMQLX3UT26KMcWp6NeLQdWCAngyvavs54z8tylIJVUTzfihC-FKeZEzMZzKUbl8QAt-ztHmR62KNJtg9WzmwSvPHQnKZSrQ?purpose=inline)
 
 **Allergic conjunctivitis** `*`: Prominent bilateral pruritus, watery or stringy discharge, chemosis and associated atopy; noninfectious.
 
 ### **Cornea**
 
-![[media/$ md5 _MD5 (1).jpg]]
+![SFO Index | SFO Rapport Site Generation | 300](https://images.openai.com/static-rsc-4/VKLcMlIjzEzD2atv48Ot1OpnYwblRp1W92DVEVJmVv4GbKPcLvkU_aHRVFC3iE53Na4zKGINO0DRYrEbOLtU5OyxDb2zklA5PuRjSpTzcZ4dDELZjjNJXgkBG7TbA3VZrqaFXvUyJYC_mzcLrDtEaA1rKgAqbWrjZrM94eXTnZ0?purpose=inline)
 
 **Bacterial keratitis**: Pain, photophobia, reduced vision and focal stromal infiltrate with an overlying epithelial defect. Contact lens wear is a major risk factor.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Herpes simplex infection of the eye: an introduction - CEHJ, SA | 300](https://images.openai.com/static-rsc-4/bAi_JuFYj6OpJKPjRHH9TgfegjVsZtSRvZzLGyoLnlZcd0_HKuKd1YgEXUiGo6QimYt5RjhItEVPzR4ngErnUDTnBmsXy8aeSTiD7ynuI7n-Cp61oGjOAcim6n3YFcKOPe-UuDbyCY3u0uQ5FUZ4gKXilenW4dZBxL_gdW2Yu-Y?purpose=inline)
 
 **HSV keratitis**: Unilateral red eye, reduced corneal sensation and branching epithelial ulceration with terminal bulbs on fluorescein staining.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Hutchinson's sign nose and nail | 300](https://images.openai.com/static-rsc-4/SDpDEQmSvb9OTHgxxn9V1t7oXoLcPBaaciR9MaRGzG7GeWeNZQpVBOOeThwRqQgvkAcdBq9ImbahGegq1Ysmt_RT2Zgr4InSGhqIOgTQbT_qftTEGgNfQjJDrGxWOfMcLVq456ODb_oBZRDlVuowNzbuIs9JS0Ux24K0aW6kDBM?purpose=inline)
 
 **Herpes zoster ophthalmicus**: Unilateral vesicular eruption in the ophthalmic trigeminal distribution, potentially accompanied by keratitis or uveitis.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Clinical Presentation of Fungal Keratitis  |  Tuyenlab | 300](https://images.openai.com/static-rsc-4/bYIo08DXDl6RYs8mBWKSlW3rqJOxuM2iXPYufVRtVTLBID3f1Us4FFWTs9t5CQ-EiMpOh5h6gIuYYMmT1eZLJkSytTFDWCyUWLG6U_fXDGuMFK-FEVMD2dHWBqKcjS7Av6xilV0KqJNRLVDgZoe-Pnn-5r92lh9SJWvws6JQWwA?purpose=inline)
 
 **Fungal keratitis**: Corneal infiltrate with irregular feathery margins or satellite lesions, particularly following vegetative trauma.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Looking out for atypical cornea infections - EyeWorld | 300](https://images.openai.com/static-rsc-4/M-gn2yjwzPTQz178PG4UYTDa9kvdRomwwKunwGxV_XkYB6BDogZj-lybDsKo2HMPnyCT8qXJc-4ofFPbFxBhjXH7tRAjmuL43G4znfl0g54PT8PLx_pNLyRDwjRh5Q8Z2I3d-ktvoQnunAAnZNeckgxJr9lSzEhDJ046w9wpAeg?purpose=inline)
 
 **Acanthamoeba keratitis**: Contact lens wear with water exposure, severe pain potentially disproportionate to early examination findings and possible late ring infiltrate.
 
 ### **Orbit and periorbital tissues**
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Preseptal Cellulitis - eyeFACTS | 300](https://images.openai.com/static-rsc-4/uUlWGJDJxyKlmQ1pX_fV4Cik9RG0jrqtfK_zG6QYp8kCRWx5EIzflnxqFXhQiFRMy6tZM96p6ZTPryjr1_QujRnWCxg0iioSthpAxgl0-i9jk6LmWYAQb2C3mHrBx6men72uzWykFVWiyV_4CAiBP7oC1ZgYdFusuS6uy5hX_T0?purpose=inline)
 
 **Preseptal cellulitis** `*`: Eyelid erythema and edema anterior to the orbital septum, with preserved vision and painless, unrestricted extraocular movements.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Fatal orbital cellulitis with intracranial complications: a case report | International Journal of Emergency Medicine | Springer Nature Link | 300](https://images.openai.com/static-rsc-4/_uZSvFAoqTg44vEGrZsUaF6rLtG0nT5AAUQlGET_np-X0tQguAyW3HaPXavij8psta9wLMHqCaC5POiBgDJOkLfGUP1BWx2xrKxdJZBAQqRRZQCDrSxlS52VTneaF5HZQtaebMIflI8xuBWOvVYq1BWdyM4xz3QRnlRYAh86J2U?purpose=inline)
 
 **Orbital cellulitis**: Postseptal infection associated with painful or restricted extraocular movements, proptosis, diplopia and potentially impaired vision.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Image:Риноцеребральний мукоромікоз-MSD Manual Professional Edition | 300](https://images.openai.com/static-rsc-4/yYCxWuX8ZdTxa9unbdUZ3fcFFU_rMhyTr37bd1iiZbhEnh7V6gC0RC2v35K498J6irRJ7vRJr0TgRQ1VhrKRA6zpb0dRLeHFNu3qlmgWVGDbmep-2BKgr1kgJSpnc2_AdS1RCfUNOMzNpjw_ayUkqtQThm92McTrbzTBLMErT6g?purpose=inline)
 
 **Rhino-orbital mucormycosis**: Rapidly progressive invasive fungal infection associated with diabetic ketoacidosis, severe immunosuppression, cranial neuropathies and tissue necrosis.
 
 ### **Intraocular structures**
 
-![[media/$ md5 _MD5 (1).jpg]]
+![What Is Hypopyon? | 300](https://images.openai.com/static-rsc-4/MmIFL0knwuKnC_hckgKGdLT_PkGVAxrvKJUXtCvMPSE1Ncx_evSghC3KcwOP0MsCdvkqqzf28lSmX3FvMoRsvJ_u7nbfmwNY8ERJnjStwJ_AOr0vv2kGE5AQJjmZ6nI0eBXa0lDMfjRWu3KJQYwD3-2jV20CNM0nu_jvIhHFCDI?purpose=inline)
 
 **Endophthalmitis**: Acute intraocular infection following surgery, intravitreal injection, penetrating trauma or hematogenous dissemination; typically presents with marked visual deterioration and intraocular inflammation.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Toxoplasma chorioretinitis 2 - Retina Image Bank | 300](https://images.openai.com/static-rsc-4/TJ2WXPjTCVZ1p9BE41Z0Ya_Z-Lkpvve5Xd8ssI_QimXediFpqI6DZRN7OXVaPXS-2S8Hv3KagGhwaDIHsvIM3xjzjqH9QOpS7KKwPnM1s-YgP5XnZU9cNEEeSgvFiU3qXix_dMm5rno6p18mae6LRe5umafyWD2r5hj0Xxe2IWM?purpose=inline)
 
 **Ocular toxoplasmosis**: Focal necrotizing retinochoroiditis with vitritis, floaters and blurred vision.
 
@@ -230,27 +230,27 @@ Perform a systematic ocular examination, ideally before administering topical me
 
 #### **Fluorescein staining patterns**
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Corneal abrasion | 300](https://images.openai.com/static-rsc-4/o8bvJUImTZz0rIw_0c3aHdlTz3MeIBm9y7FA-jxFz5XCQEBRZ2x5SxgFJHCO7Ho1oxmAdst1T_yx90kuLzrshec5CP8yydmpSNjrA-EdF42X-gej4yyG660Am3RIowvyRiS8ha8IeyW5MBFy799nMOF_kgEsJLBBcqpouc3AIsA?purpose=inline)
 
 Geographic epithelial defect without underlying infiltrate.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![HSV keratitis | 300](https://images.openai.com/static-rsc-4/aAMz9x-YvQHIY1Mxrrmf1eHz3G76-wimqQqSUwpjevW6vO5AIuMa0BQ_rjwn9ezF86b1Y0fDyVILih8k9aBzK0rG9L2_ffNvHwj5qIm9eygeuaJTeenxu1TKF3aFvDy4njZguzE1xiScXqllDlUL-NeHKHrjlMFIeoUIjAVs9jk?purpose=inline)
 
 Branching dendrite with terminal bulbs.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![VZV keratitis | 300](https://images.openai.com/static-rsc-4/X2KxJiQbJ4e0_NcpLKUOHRLJ4lHFg7EoOasHxX7UDhfmnXht8WUYG-57mG7kr0gnrFHzcT2bevNpNTyILbjBvfd41_d6VPPK-kJzRy2FKKGnmNSMt3n1jFWXJ40BruYcqeZuWRa-MZe8vYBgg9y4Gdf_xt_O56xQ8G_EuCxM6QY?purpose=inline)
 
 Elevated pseudodendrites without prominent terminal bulbs.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Bacterial keratitis | 300](https://images.openai.com/static-rsc-4/yg0z5UBlfcVjFvgKxTE8xw_1bZLhTCPYerI_Ko1u6e7MVMs030EYygbcMLh5mK00hNmkldZ99LIvevyGKmleEQBzCHuvI48uUtxilnhRkzOyolcfQs7dA-TNgwmGLBU21Jrqv0Uj5CqOvcKZr8byK5r00qI5Kj7oBJRa1iLAOsk?purpose=inline)
 
 Epithelial defect associated with stromal infiltration.
 
-![[media/$ md5 _MD5.jpg]]
+![Punctate keratopathy | 300](https://images.openai.com/static-rsc-4/oLwML4mscumtcTHUt0WeF2wAaeJT5ut07YideJYqtwo2axi_LsRSsI5PiZwX1TBHZv8JE30xOA7gG_mAtw98boHTBHxeiYyuJ_av9QV53UXzEdql2RqmSM1UWUl_ObJSC3Nsi0P0WERVZtjNGHVUoNWnMJmj2FxouN3LJ8R0CIo?purpose=inline)
 
 Multiple small epithelial defects; viral infection, dry eye or toxicity.
 
-![[media/$ md5 _MD5 (1).jpg]]
+![Positive Seidel sign | 300](https://images.openai.com/static-rsc-4/UzFDzgAas_6jkfFDmkCVnJhtqRnNl-nOpVPdxqU8YxGl-nmAU7cPLTZkTFM19vKxqC3rs8T5DFmCkI11tBOGupFzoMTzB_fsSyCjMaYu9fJMaB-vp2GLuXS9Y9U5PXLdBsJUtdrtYAiJfKtnvUbVUH_27Cviy_oWpuwdTdEG3cA?purpose=inline)
 
 Aqueous leakage through a full-thickness ocular wound.
 
