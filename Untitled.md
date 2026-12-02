@@ -546,85 +546,8 @@ The Pediatric Respiratory Assessment Measure (PRAM) is widely used in Canadian e
 
 ### **Interactive PRAM calculator**
 
-Oxygen saturation
-
-≥95%
-
-0 points
-
-92–94%
-
-1 points
-
-Below 92%
-
-2 points
-
-Suprasternal retractions
-
-Absent
-
-0 points
-
-Present
-
-2 points
-
-Scalene muscle contraction
-
-Absent
-
-0 points
-
-Present
-
-2 points
-
-Air entry
-
-Normal
-
-0 points
-
-Decreased at bases
-
-1 points
-
-Decreased at apices and bases
-
-2 points
-
-Minimal or absent
-
-3 points
-
-Wheezing
-
-Absent with normal air entry
-
-0 points
-
-Expiratory only
-
-1 points
-
-Inspiratory ± expiratory
-
-2 points
-
-Audible without stethoscope or silent chest
-
-3 points
-
-PRAM score
-
-# **0/12**
-
-## **Mild**
-
-Inhaled salbutamol as indicated, reassess response and consider discharge when stable.
-
-Reset calculatorSource: Canadian Paediatric Society, 2021. Clinical signs of impending respiratory failure override the numerical score.
+![[Pasted image 20261202000900.png]]
+Source: Canadian Paediatric Society, 2021. Clinical signs of impending respiratory failure override the numerical score.
 
 | Treatment               | Typical pediatric dose                                                           |
 | ----------------------- | -------------------------------------------------------------------------------- |
