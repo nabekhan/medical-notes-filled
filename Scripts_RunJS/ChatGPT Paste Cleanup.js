@@ -56,6 +56,12 @@ function imageTitle(title) {
   return title.replace(/[ \t]*\|[ \t]*\d+(?:x\d+)?[ \t]*$/i, "").trim() + " | 300";
 }
 
+function cleanDestination(destination) {
+  return destination.startsWith("<") && destination.endsWith(">")
+    ? "<" + withoutTracking(destination.slice(1, -1)) + ">"
+    : withoutTracking(destination);
+}
+
 function readImageLine(line) {
   const images = [];
   let end = 0;
@@ -86,7 +92,7 @@ function readImageRow(lines, start, images) {
     const caption = images.length === 1 ? readCaption(lines[captionIndex], indent) : "";
     for (const [, , originalTitle, destination, suffix = ""] of images) {
       const title = imageTitle(caption ? labelText(caption) : originalTitle);
-      embeds.push("![" + title + "](" + withoutTracking(destination) + suffix + ")");
+      embeds.push("![" + title + "](" + cleanDestination(destination) + suffix + ")");
     }
     if (caption) end = captionIndex;
     const next = nextPart(end);
@@ -108,19 +114,17 @@ function cleanLine(line, stats) {
 
   function clean(text, endOfLine) {
     return text.replace(link, (original, embed, title, destination, suffix = "") => {
-      const wrapped = destination.startsWith("<");
-      const originalUrl = wrapped ? destination.slice(1, -1) : destination;
-      const cleanedUrl = withoutTracking(originalUrl);
-      const url = urlOf(cleanedUrl);
+      const cleaned = cleanDestination(destination);
+      const url = urlOf(cleaned);
       if (!url) return original;
       const image = isInlineImage(url);
       const formattedTitle = image ? imageTitle(title) : title;
       const imageChanged = image && (!embed || formattedTitle !== title);
       if (imageChanged) stats.images++;
-      if (originalUrl !== cleanedUrl) stats.tracking++;
-      if (!imageChanged && originalUrl === cleanedUrl) return original;
+      if (destination !== cleaned) stats.tracking++;
+      if (!imageChanged && destination === cleaned) return original;
       return (embed || image ? "!" : "") + "[" + formattedTitle + "]("
-        + (wrapped ? "<" + cleanedUrl + ">" : cleanedUrl) + suffix + ")";
+        + cleaned + suffix + ")";
     }).replace(/&(?:amp;)?#(?:x0*20|0*32);/gi, (match, offset, whole) =>
       endOfLine && /^[ \t]*$/.test(whole.slice(offset + match.length)) ? "" : " ");
   }
