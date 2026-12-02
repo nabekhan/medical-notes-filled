@@ -1,7 +1,3 @@
----
-aliases: []
-tags: []
----
 aliases:
 - Eye infections
 - Infectious red eye
