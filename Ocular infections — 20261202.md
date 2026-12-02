@@ -1,12 +1,14 @@
+---
 aliases:
-- Eye infections
-- Infectious red eye
-- Ophthalmic infections
-  tags:
-- ophthalmology
-- infectious-disease
-- emergency-medicine
-- alberta
+  - Eye infections
+  - Infectious red eye
+  - Ophthalmic infections
+tags:
+  - ophthalmology
+  - infectious-disease
+  - emergency-medicine
+  - alberta
+---
 
 **Clinical takeaway:** In a patient with a red eye, distinguish uncomplicated conjunctivitis from potentially sight-threatening keratitis, orbital cellulitis and endophthalmitis. Reduced visual acuity, significant ocular pain, photophobia, corneal opacity or painful extraocular movements warrant urgent evaluation.
 
@@ -22,7 +24,7 @@ Ocular infections are classified according to the anatomical compartment involve
 
 The principal diagnostic discriminator is whether infection is confined to superficial structures or involves the cornea, orbit or intraocular compartment.
 
-![[media/Ocular infections — diagnostic approach (Alberta) - 20261202/Ocular infections — diagnostic approach (Alberta) - 20261202-1796191877124.webp]]
+![[media/Ocular infections — 20261202/Ocular infections — 20261202-1796192868529.webp]]
 
 ## **Red Flags and Initial Stabilization**
 
@@ -59,13 +61,13 @@ The principal diagnostic discriminator is whether infection is confined to super
 - **Dacryocystitis**: Painful swelling inferomedial to the medial canthus due to infection of an obstructed lacrimal sac.
 - **Dacryoadenitis**: Superolateral orbital swelling and tenderness involving the lacrimal gland.
 
-![Blepharitis light sensitivity: Causes, Symptoms & Management | LightSensitivity.org | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191877143.webp)
+![Blepharitis light sensitivity: Causes, Symptoms & Management | LightSensitivity.org | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868550.webp)
 
 Blepharitis
 
-![Hordeolum | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191877096.webp)
+![Hordeolum | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868493.webp)
 
-![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876998.webp)
+![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868417.webp)
 
 Dacryocystitis
 
@@ -85,19 +87,19 @@ Dacryocystitis
 - **Fungal keratitis**: Vegetative trauma, agricultural exposure, feathery infiltrate margins or satellite lesions.
 - **Acanthamoeba keratitis**: Contact lens exposure to water, disproportionate pain and sometimes a ring-shaped stromal infiltrate.
 
-![Bacterial keratitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191877023.webp)
+![Bacterial keratitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868445.webp)
 
 White stromal infiltrate
 
-![HSV keratitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191877063.webp)
+![HSV keratitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868451.webp)
 
 True dendritic ulcer
 
-![Fungal keratitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876984.webp)
+![Fungal keratitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868395.webp)
 
 Feathery stromal infiltrate
 
-![Acanthamoeba keratitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876910.webp)
+![Acanthamoeba keratitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868303.webp)
 
 Ring infiltrate, typically later disease
 
@@ -157,9 +159,9 @@ Ring infiltrate, typically later disease
 
 #### **Preseptal versus orbital cellulitis**
 
-![Preseptal cellulitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876963.webp)
+![Preseptal cellulitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868362.webp)
 
-![Orbital cellulitis | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876885.webp)
+![Orbital cellulitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868283.webp)
 
 | Finding                        | Preseptal | Orbital           |
 | ------------------------------ | --------- | ----------------- |
@@ -215,13 +217,13 @@ Perform a systematic examination of both eyes.
 
 #### **Fluorescein staining patterns**
 
-![Corneal abrasion: focal epithelial defect | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876927.webp)
+![Corneal abrasion: focal epithelial defect | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868315.webp)
 
-![HSV: branching ulcer with terminal bulbs | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876727.webp)
+![HSV: branching ulcer with terminal bulbs | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868226.webp)
 
-![VZV: pseudodendrites | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876829.webp)
+![VZV: pseudodendrites | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868194.webp)
 
-![Punctate epithelial keratopathy | 300](media/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202/Ocular%20infections%20%E2%80%94%20diagnostic%20approach%20%28Alberta%29%20-%2020261202-1796191876708.webp)
+![Punctate epithelial keratopathy | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868229.webp)
 
 Pain relief after topical anesthetic suggests a surface process but does **not** exclude infectious keratitis.[^chatgpt-source-3]
 
@@ -280,7 +282,7 @@ See also:
 
 ### **Initial clinical decision pathway**
 
-![[media/Ocular infections — diagnostic approach (Alberta) - 20261202/Ocular infections — diagnostic approach (Alberta) - 20261202-1796191876701.webp]]
+![[media/Ocular infections — 20261202/Ocular infections — 20261202-1796192868226.webp]]
 
 ### **Superficial ocular infections**
 
