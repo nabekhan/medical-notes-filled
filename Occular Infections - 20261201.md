@@ -44,7 +44,6 @@ Common diagnoses are marked with a literal asterisk (\*).
 
 ![Blepharitis | 300](https://images.openai.com/static-rsc-4/U6A6-RmL3nQyIXw0ugrjjc6FpU8RI4a_E4HLTWkCrV14AwbiEuxDG6YXg8YuNWWVzb9udAeRT_sai59BLTatBNxoxXY5S3OF-hJiftSWpwoSWerG6uWfiKhV0Zw70_dFGirdaUwbBb0NjA4C3ROlVhdLNAr_hTe9NtnETYFcSVs?purpose=inline)    ![Hordeolum | 300](https://images.openai.com/static-rsc-4/Q8lrxmIErMMQ1pLgYrsOI9mkjqAX9quiTOvXfU2ndiZhbduk2OUQXMp7UkxN6j0HFBTK7hE1sFmGIUW6JzUNXPs0cGpzKwi1RrtyPl5E20kFPL8FXB9_lID5k1sFZcJnwx69QxczHLpumQhHrLHspHzi8E9Tf43-Y7HHvIxDaLg?purpose=inline)
 
-Hordeolum
 
 ![Dacryocystitis  - Ophthalmology | UWorld Medical Library](https://images.openai.com/static-rsc-4/2uH_AcJlsL_TEpfRmBO5paiw4u6VtnjT3bJGkpO0GWHAVpd0xcdpYUADQUb2w2kJAzy00CK3dU7EssOFD_XkveSmcitVYrpi4SK-rJhU9B3EoIzKspnB5Q718K0onBIfAHkArvyjNwwVrSAlFO92RZ1KgZwAIVpAgoNj1QYx3iE?purpose=inline)
 
