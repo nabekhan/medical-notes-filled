@@ -72,7 +72,7 @@ function readCaption(line, indent) {
 
 function moveImageCaption(lines, index) {
   const line = lines[index];
-  if (!isInlineImageLineCandidate(line)) return null;
+  if (!/^[ \t]*!?\[/.test(line) || !/images\.openai\.com/i.test(line)) return null;
   const matches = [...line.matchAll(link)];
   if (matches.length !== 1) return null;
   const match = matches[0];
@@ -85,10 +85,6 @@ function moveImageCaption(lines, index) {
   if (!caption) return null;
   const image = "![" + imageTitle(labelText(caption)) + "](" + cleanDestination(destination) + suffix + ")";
   return { end: captionIndex, text: indent + image + trailing };
-}
-
-function isInlineImageLineCandidate(line) {
-  return /^[ \t]*!?\[/.test(line) && /images\.openai\.com/i.test(line);
 }
 
 function cleanLine(line, stats) {
