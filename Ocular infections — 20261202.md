@@ -2,6 +2,15 @@
 aliases: []
 tags: []
 ---
+aliases:
+- Eye infections
+- Infectious red eye
+- Ophthalmic infections
+  tags:
+- ophthalmology
+- infectious-disease
+- emergency-medicine
+- alberta
 
 **Clinical takeaway:** In a patient with a red eye, distinguish uncomplicated conjunctivitis from potentially sight-threatening keratitis, orbital cellulitis and endophthalmitis. Reduced visual acuity, significant ocular pain, photophobia, corneal opacity or painful extraocular movements warrant urgent evaluation.
 
