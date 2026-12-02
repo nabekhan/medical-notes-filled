@@ -283,7 +283,7 @@ See [diagnostic test selection and interpretation](https://diagnostic-test-selec
 ## **Working Diagnosis and Initial Management**
 
 ### **Initial diagnostic pathway**
-![[download (1).svg]]
+![[eye infection flow.svg]]
 ### **Diagnosis-specific initial management**
 
 The following are representative adult regimens, assuming normal renal function and no relevant contraindications. Severe infections require specialist-directed treatment.
