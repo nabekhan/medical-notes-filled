@@ -137,23 +137,23 @@ Bilateral lower-leg erythema should prompt consideration of noninfectious causes
 
 ### **Discriminating Findings**
 
-![Cellulitis | 300](media/note-image-398425fa9598b85c8d6594bc.jpg)
+![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084508.webp)
 
 Diffuse inflammation with indistinct margins and no localized collection.
 
-![Erysipelas | 300](media/note-image-ae333817e86c4a75da2c3f1a.jpg)
+![Erysipelas | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084448.jpg)
 
 Superficial inflammation with a raised, clearly defined border.
 
-![Abscess | 300](media/note-image-cc81a9628dbd8ae84936ebd6.jpg)
+![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084426.webp)
 
 Focal swelling, fluctuance or purulent drainage.
 
-![Venous stasis dermatitis | 300](media/note-image-ad6a3936b10307cc7915f037.jpg)
+![Venous stasis dermatitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084391.webp)
 
 Chronic edema, scaling and pigmentation, frequently bilateral.
 
-![Impetigo | 300](media/note-image-c42baee4c0d3bab13e151a6c.jpg)
+![Impetigo | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084378.webp)
 
 Superficial erosions with characteristic golden crusts.
 
@@ -265,11 +265,11 @@ Avoid superficial swabs of intact skin and routine blood cultures in uncomplicat
 
 **Point-of-care ultrasound findings**
 
-![Cellulitis | 300](media/note-image-43d49b323c831628f4f5065d.jpg)
+![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084364.webp)
 
 Interstitial fluid separating subcutaneous fat lobules, producing a cobblestone appearance.
 
-![Abscess | 300](https://images.openai.com/static-rsc-4/aYEMPv19h4SGLzh8DNc1KPd7UYivsdEmxwyVyT26dWJhdhYOFQF-Nm11Um8Zluz52zxs4NoNo-18lteR4l2MU0hWiBGadZtFb6uwGxwRuaMpMJvyZE8Ew2rQxhcZrZzRlpFjwboNkp0kbE_fHz6w9uINhvlr6shI6-5qfodSuUs?purpose=inline)
+![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084298.webp)
 
 Discrete hypoechoic or heterogeneous collection, sometimes with mobile internal debris and posterior acoustic enhancement.
 
@@ -463,11 +463,11 @@ Avoid routine packing of small uncomplicated abscess cavities. Consider speciali
 
 ### **Diabetic foot infection**
 
-![Abscess - Sårwebben | 300](https://images.openai.com/static-rsc-4/AVY2UUuU_aZ_DCJOPxR5TrxBDazKGgj2ojyMa8CVDPUTVtWrmeDTBVo7JnqK0rjg56HOjrjCirFFinAGDoDwl3PxG18E2pNj99ASgp8ketirZuHJ5Tf7qGrX5j_rjucDA13PO8oqlz7t0uN8SVXoll1Pp56wTBqazqwxfWmXdDY?purpose=inline)
+![Abscess - Sårwebben | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084327.webp)
 
-![Complications associated with diabetic foot | 300](media/note-image-528d57e95a90b906858dc9cf.jpg)
+![Complications associated with diabetic foot | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084254.webp)
 
-![Checking your browser - reCAPTCHA | 300](media/note-image-e46c9472ad3369c9b728b0b9.jpg)
+![Checking your browser - reCAPTCHA | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796189084241.webp)
 
 10
 
