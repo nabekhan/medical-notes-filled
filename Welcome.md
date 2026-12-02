@@ -1,5 +1,7 @@
+---
 aliases: [Bronchial asthma, Asthma] 
 tags: [respirology, chronic-disease, obstructive-lung-disease]
+---
 
 # **Asthma**
 
