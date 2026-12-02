@@ -52,87 +52,87 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 ### **Eyelid and lacrimal apparatus**
 
-![Pimple On Eyelid - Types, Causes & How To Treat Them | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199340.webp)
+![Pimple On Eyelid - Types, Causes & How To Treat Them | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362201.webp)
 
 **Hordeolum (stye)** `*`: Acute, localized, tender eyelid nodule caused by infection of an eyelid gland, usually involving *Staphylococcus aureus*.
 
-![Göz kapağı kisti Şalazyon nedir? - Optik Gazete | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199338.webp)
+![Göz kapağı kisti Şalazyon nedir? - Optik Gazete | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362058.webp)
 
 **Chalazion** `*`: Usually painless meibomian gland obstruction with granulomatous inflammation; primarily noninfectious.
 
-![눈사랑안과｜안구건조증·눈꺼풀염 치료 | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199336.webp)
+![눈사랑안과｜안구건조증·눈꺼풀염 치료 | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362077.webp)
 
 **Blepharitis** `*`: Eyelid margin erythema, crusting, burning and foreign-body sensation; frequently bilateral and chronic.
 
-![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199336-1.webp)
+![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362064.webp)
 
 **Dacryocystitis**: Tender erythematous swelling inferomedial to the medial canthus, typically associated with nasolacrimal duct obstruction.
 
 ### **Conjunctiva**
 
-![Конъюнктивит как осложнение ОРВИ - энциклопедия Ochkov.net | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199337.webp)
+![Конъюнктивит как осложнение ОРВИ - энциклопедия Ochkov.net | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362113.webp)
 
 **Viral conjunctivitis** `*`: Watery discharge, diffuse conjunctival injection, follicular reaction, preauricular lymphadenopathy and possible preceding upper respiratory tract infection. Adenovirus predominates.
 
-![Conjonctivite : causes et traitements | IPO Paris | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199332.webp)
+![Conjonctivite : causes et traitements | IPO Paris | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362012.webp)
 
 **Bacterial conjunctivitis** `*`: Mucopurulent discharge and eyelids adhering on awakening; common organisms include *S. aureus*, *S. pneumoniae* and *H. influenzae*.
 
-![Conjuntivite bacteriana: quando se preocupar? - Medway | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199328.webp)
+![Conjuntivite bacteriana: quando se preocupar? - Medway | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361933.webp)
 
 **Gonococcal conjunctivitis**: Hyperacute onset, profuse purulent discharge, marked chemosis and risk of corneal perforation.
 
-![Хламидийный конъюнктивит / Заболевания конъюктивы / Глазные болезни / Главная страница | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199327.webp)
+![Хламидийный конъюнктивит / Заболевания конъюктивы / Глазные болезни / Главная страница | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361934.webp)
 
 **Chlamydial conjunctivitis**: Persistent follicular conjunctivitis, often unilateral, lasting weeks despite conventional topical antibiotics.
 
-![Allergic eye disease | The BMJ | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199332-1.webp)
+![Allergic eye disease | The BMJ | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189362021.webp)
 
 **Allergic conjunctivitis** `*`: Prominent bilateral pruritus, watery or stringy discharge, chemosis and associated atopy; noninfectious.
 
 ### **Cornea**
 
-![SFO Index | SFO Rapport Site Generation | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199323.webp)
+![SFO Index | SFO Rapport Site Generation | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361866.webp)
 
 **Bacterial keratitis**: Pain, photophobia, reduced vision and focal stromal infiltrate with an overlying epithelial defect. Contact lens wear is a major risk factor.
 
-![Herpes simplex infection of the eye: an introduction - CEHJ, SA | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199322.webp)
+![Herpes simplex infection of the eye: an introduction - CEHJ, SA | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361902.webp)
 
 **HSV keratitis**: Unilateral red eye, reduced corneal sensation and branching epithelial ulceration with terminal bulbs on fluorescein staining.
 
-![Hutchinson's sign nose and nail | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199322-1.webp)
+![Hutchinson's sign nose and nail | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361897.webp)
 
 **Herpes zoster ophthalmicus**: Unilateral vesicular eruption in the ophthalmic trigeminal distribution, potentially accompanied by keratitis or uveitis.
 
-![Clinical Presentation of Fungal Keratitis  |  Tuyenlab | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199320.webp)
+![Clinical Presentation of Fungal Keratitis  |  Tuyenlab | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361820.webp)
 
 **Fungal keratitis**: Corneal infiltrate with irregular feathery margins or satellite lesions, particularly following vegetative trauma.
 
-![Looking out for atypical cornea infections - EyeWorld | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199314.webp)
+![Looking out for atypical cornea infections - EyeWorld | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361728.webp)
 
 **Acanthamoeba keratitis**: Contact lens wear with water exposure, severe pain potentially disproportionate to early examination findings and possible late ring infiltrate.
 
 ### **Orbit and periorbital tissues**
 
-![Preseptal Cellulitis - eyeFACTS | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199316.webp)
+![Preseptal Cellulitis - eyeFACTS | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361782.webp)
 
 **Preseptal cellulitis** `*`: Eyelid erythema and edema anterior to the orbital septum, with preserved vision and painless, unrestricted extraocular movements.
 
-![Fatal orbital cellulitis with intracranial complications: a case report | International Journal of Emergency Medicine | Springer Nature Link | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199311.webp)
+![Fatal orbital cellulitis with intracranial complications: a case report | International Journal of Emergency Medicine | Springer Nature Link | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361717.webp)
 
 **Orbital cellulitis**: Postseptal infection associated with painful or restricted extraocular movements, proptosis, diplopia and potentially impaired vision.
 
-![Image:Риноцеребральний мукоромікоз-MSD Manual Professional Edition | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199315.webp)
+![Image:Риноцеребральний мукоромікоз-MSD Manual Professional Edition | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361793.webp)
 
 **Rhino-orbital mucormycosis**: Rapidly progressive invasive fungal infection associated with diabetic ketoacidosis, severe immunosuppression, cranial neuropathies and tissue necrosis.
 
 ### **Intraocular structures**
 
-![What Is Hypopyon? | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199307.webp)
+![What Is Hypopyon? | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361677.webp)
 
 **Endophthalmitis**: Acute intraocular infection following surgery, intravitreal injection, penetrating trauma or hematogenous dissemination; typically presents with marked visual deterioration and intraocular inflammation.
 
-![Toxoplasma chorioretinitis 2 - Retina Image Bank | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199306.webp)
+![Toxoplasma chorioretinitis 2 - Retina Image Bank | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361596.webp)
 
 **Ocular toxoplasmosis**: Focal necrotizing retinochoroiditis with vitritis, floaters and blurred vision.
 
@@ -227,27 +227,27 @@ Perform a systematic ocular examination, ideally before administering topical me
 
 #### **Fluorescein staining patterns**
 
-![Corneal abrasion | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199304.webp)
+![Corneal abrasion | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361636.webp)
 
 Geographic epithelial defect without underlying infiltrate.
 
-![HSV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199302.webp)
+![HSV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361585.webp)
 
 Branching dendrite with terminal bulbs.
 
-![VZV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199285.webp)
+![VZV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361501.webp)
 
 Elevated pseudodendrites without prominent terminal bulbs.
 
-![Bacterial keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199284.webp)
+![Bacterial keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361508.webp)
 
 Epithelial defect associated with stromal infiltration.
 
-![Punctate keratopathy | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199286.webp)
+![Punctate keratopathy | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361560.webp)
 
 Multiple small epithelial defects; viral infection, dry eye or toxicity.
 
-![Positive Seidel sign | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199283.webp)
+![Positive Seidel sign | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796189361491.webp)
 
 Aqueous leakage through a full-thickness ocular wound.
 
