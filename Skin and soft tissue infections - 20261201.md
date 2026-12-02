@@ -137,25 +137,25 @@ Bilateral lower-leg erythema should prompt consideration of noninfectious causes
 
 ### **Discriminating Findings**
 
-![Cellulitis  - NHS | 300](media/note-image-398425fa9598b85c8d6594bc.jpg)
+![Cellulitis  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123695.webp)
 
 **Cellulitis**
 
 Diffuse inflammation with indistinct margins and no localized collection.
 
-![Erysipelas | 300](media/note-image-ae333817e86c4a75da2c3f1a.jpg)
+![Erysipelas | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123694.jpg)
 
 Superficial inflammation with a raised, clearly defined border.
 
-![Abscess | 300](media/note-image-cc81a9628dbd8ae84936ebd6.jpg)
+![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123688.webp)
 
 Focal swelling, fluctuance or purulent drainage.
 
-![Venous stasis dermatitis | 300](media/note-image-ad6a3936b10307cc7915f037.jpg)
+![Venous stasis dermatitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123686.webp)
 
 Chronic edema, scaling and pigmentation, frequently bilateral.
 
-![Impetigo: Diagnosis and Treatment | AAFP | 300](media/note-image-c42baee4c0d3bab13e151a6c.jpg)
+![Impetigo: Diagnosis and Treatment | AAFP | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123686-1.webp)
 
 **Impetigo**
 
@@ -269,11 +269,11 @@ Avoid superficial swabs of intact skin and routine blood cultures in uncomplicat
 
 **Point-of-care ultrasound findings**
 
-![Cellulitis | 300](media/note-image-43d49b323c831628f4f5065d.jpg)
+![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123682.webp)
 
 Interstitial fluid separating subcutaneous fat lobules, producing a cobblestone appearance.
 
-![Abscess | 300](media/note-image-f03bf5cad0ace03575dce107.jpg)
+![Abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123673.webp)
 
 Discrete hypoechoic or heterogeneous collection, sometimes with mobile internal debris and posterior acoustic enhancement.
 
@@ -298,7 +298,7 @@ SIRS is incorporated into the Alberta cellulitis severity pathway but is neither
 
 ### **LRINEC calculator**
 
-![[Pasted image 20261201230839.png]]
+![[Skin and soft tissue infections - 20261201-1796188119034.webp]]
 
 A systematic review found LRINEC ≥6 had a sensitivity of only 68.2%, while LRINEC ≥8 had a sensitivity of 40.8%. It is unsuitable as a rule-out test.[^chatgpt-source-4]
 
@@ -417,11 +417,11 @@ Avoid routine packing of small uncomplicated abscess cavities. Consider speciali
 
 ### **Diabetic foot infection**
 
-![Abscess - Sårwebben | 300](media/note-image-e661e78668bbc352904cc01f.jpg)
+![Abscess - Sårwebben | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123674.webp)
 
-![Complications associated with diabetic foot | 300](media/note-image-528d57e95a90b906858dc9cf.jpg)
+![Complications associated with diabetic foot | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123671.webp)
 
-![10 | 300](media/note-image-e46c9472ad3369c9b728b0b9.jpg)
+![10 | 300](media/Skin%20and%20soft%20tissue%20infections%20-%2020261201/Skin%20and%20soft%20tissue%20infections%20-%2020261201-1796188123669.webp)
 
 Diagnose infection clinically rather than by wound colonization or culture positivity alone.
 
