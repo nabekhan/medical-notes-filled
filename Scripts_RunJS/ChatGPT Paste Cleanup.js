@@ -47,6 +47,56 @@ function labelText(text) {
   return text.replace(/([\\[\]])/g, "\\$1");
 }
 
+function isInlineImage(url) {
+  return url?.protocol === "https:" && url.hostname === "images.openai.com"
+    && url.searchParams.get("purpose") === "inline";
+}
+
+function imageTitle(title) {
+  return title.replace(/[ \t]*\|[ \t]*\d+(?:x\d+)?[ \t]*$/i, "").trim() + " | 300";
+}
+
+function readImageLine(line) {
+  const images = [];
+  let end = 0;
+  for (const match of line.matchAll(link)) {
+    if (line.slice(end, match.index).trim() || !isInlineImage(urlOf(match[3]))) return [];
+    images.push(match);
+    end = match.index + match[0].length;
+  }
+  return line.slice(end).trim() ? [] : images;
+}
+
+function readCaption(line, indent) {
+  if (!line || line.match(/^[ \t]*/)[0] !== indent) return "";
+  const title = line.trim().replace(/^(\*\*|__|\*|_)(.+)\1$/, "$2");
+  if (!/^[\p{L}\p{N}]/u.test(title) || /[[\]<>|\x60]|[.!?;:]$|^(?:source|image credit):/i.test(title)
+    || title.length > 100 || title.split(/\s+/).length > 12) return "";
+  return title;
+}
+
+function readImageRow(lines, start, images) {
+  const indent = lines[start].match(/^[ \t]*/)[0];
+  const embeds = [];
+  let end = start;
+  const nextPart = (index) => lines[index + 1]?.trim() === "" ? index + 2 : index + 1;
+
+  while (images.length) {
+    const captionIndex = nextPart(end);
+    const caption = images.length === 1 ? readCaption(lines[captionIndex], indent) : "";
+    for (const [, , originalTitle, destination, suffix = ""] of images) {
+      const title = imageTitle(caption ? labelText(caption) : originalTitle);
+      embeds.push("![" + title + "](" + withoutTracking(destination) + suffix + ")");
+    }
+    if (caption) end = captionIndex;
+    const next = nextPart(end);
+    if (lines[next]?.match(/^[ \t]*/)[0] !== indent) break;
+    images = readImageLine(lines[next]);
+    if (images.length) end = next;
+  }
+  return { end, text: indent + embeds.join("    ") };
+}
+
 function cleanLine(line, stats) {
   const output = [];
   let cursor = 0;
@@ -63,12 +113,13 @@ function cleanLine(line, stats) {
       const cleanedUrl = withoutTracking(originalUrl);
       const url = urlOf(cleanedUrl);
       if (!url) return original;
-      const image = !embed && url.protocol === "https:" && url.hostname === "images.openai.com"
-        && url.searchParams.get("purpose") === "inline";
-      if (image) stats.images++;
+      const image = isInlineImage(url);
+      const formattedTitle = image ? imageTitle(title) : title;
+      const imageChanged = image && (!embed || formattedTitle !== title);
+      if (imageChanged) stats.images++;
       if (originalUrl !== cleanedUrl) stats.tracking++;
-      if (!image && originalUrl === cleanedUrl) return original;
-      return (embed || image ? "!" : "") + "[" + title + "]("
+      if (!imageChanged && originalUrl === cleanedUrl) return original;
+      return (embed || image ? "!" : "") + "[" + formattedTitle + "]("
         + (wrapped ? "<" + cleanedUrl + ">" : cleanedUrl) + suffix + ")";
     }).replace(/&(?:amp;)?#(?:x0*20|0*32);/gi, (match, offset, whole) =>
       endOfLine && /^[ \t]*$/.test(whole.slice(offset + match.length)) ? "" : " ");
@@ -183,6 +234,14 @@ function cleanMarkdown(markdown, existing = "", assets = []) {
         index = end;
         continue;
       }
+    }
+    const images = readImageLine(line);
+    if (images.length) {
+      const row = readImageRow(lines, index, images);
+      if (row.end !== index || row.text !== line) stats.images++;
+      output.push(row.text);
+      index = row.end;
+      continue;
     }
     const icon = line.match(faviconLink);
     const home = icon && publisherHome(icon[1]);
