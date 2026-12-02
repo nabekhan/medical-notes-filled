@@ -312,7 +312,7 @@ See also:
 
 ### **Initial clinical decision pathway**
 
-Simplified clinical decision pathway. Independently exclude acute angle-closure glaucoma, ocular trauma and other noninfectious emergencies.
+![[Pasted image 20261202001055.png]]
 
 ### **Superficial ocular infections**
 
