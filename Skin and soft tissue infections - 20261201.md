@@ -294,7 +294,7 @@ SIRS is incorporated into the Alberta cellulitis severity pathway but is neither
 
 ### **LRINEC calculator**
 
-![[Pasted image 20261201232653.png]]
+![[media/Skin and soft tissue infections - 20261201/Skin and soft tissue infections - 20261201-1796189225479.webp]]
 
 A systematic review found LRINEC ≥6 had a sensitivity of only 68.2%, while LRINEC ≥8 had a sensitivity of 40.8%. It is unsuitable as a rule-out test.[^chatgpt-source-4]
 
