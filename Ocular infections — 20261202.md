@@ -282,7 +282,7 @@ See also:
 
 ### **Initial clinical decision pathway**
 
-![[media/Ocular infections — 20261202/Ocular infections — 20261202-1796192868226.webp]]
+![[media/Ocular infections — 20261202/Ocular infections — 20261202-1796191876701.webp]]
 
 ### **Superficial ocular infections**
 
