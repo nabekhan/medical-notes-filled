@@ -294,57 +294,7 @@ SIRS is incorporated into the Alberta cellulitis severity pathway but is neither
 
 ### **LRINEC calculator**
 
-CRP (mg/L)
-
-<150
-
-≥150
-
-WBC (× 10⁹/L)
-
-<15
-
-15–25
-
-\>25
-
-Hemoglobin (g/L)
-
-135 or higher
-
-110–134
-
-<110
-
-Sodium (mmol/L)
-
-≥135
-
-<135
-
-Creatinine (µmol/L)
-
-≤141
-
-\>141
-
-Glucose (mmol/L)
-
-≤10
-
-\>10
-
-LRINEC score
-
-# **0 / 13**
-
-Low score
-
-Original LRINEC classification
-
-A low score does not exclude necrotizing infection. Clinical suspicion takes precedence.
-
-Reset calculator
+![[Pasted image 20261201232653.png]]
 
 A systematic review found LRINEC ≥6 had a sensitivity of only 68.2%, while LRINEC ≥8 had a sensitivity of 40.8%. It is unsuitable as a rule-out test.[^chatgpt-source-4]
 
