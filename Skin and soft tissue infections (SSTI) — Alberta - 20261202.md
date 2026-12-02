@@ -67,43 +67,43 @@ The initial assessment should establish:
 
 ### **Superficial infections**
 
-![Impetigo (Übersicht) - Altmeyers Enzyklopädie - Fachbereich Dermatologie | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397773.webp)
+![Impetigo | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397773.webp)
 
 **Impetigo**: ⭐️ Superficial erosions with honey-coloured crusting; bullous variant produces flaccid bullae.
 
-![Folliculitis | Healthify | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397586.webp)
+![Folliculitis | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397586.webp)
 
 **Folliculitis**: ⭐️ Small pustules centred on hair follicles without substantial surrounding induration.
 
-![Ekthyma - Altmeyers Encyclopedia - Department Dermatology | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397630.webp)
+![Ecthyma | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397630.webp)
 
 **Ecthyma**: Ulcerative infection extending into the dermis beneath an adherent crust.
 
 ### **Nonpurulent infections**
 
-![Cellulitis  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397614.webp)
+![Cellulitis | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397614.webp)
 
 **Cellulitis**: ⭐️ Diffuse, poorly demarcated erythema, warmth, tenderness and edema, usually unilateral.
 
-![Erysipelas - Lægehåndbogen på sundhed.dk | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397601.webp)
+![Erysipelas | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397601.webp)
 
 **Erysipelas**: Sharply demarcated, raised erythematous plaque involving superficial lymphatics.
 
-![Limfangitis: Penyebab, Gejala, Diagnosis, Pengobatan | IDN Times | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397306.webp)
+![Lymphangitis | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397306.webp)
 
 **Lymphangitis**: Linear erythematous streaking extending proximally toward regional lymph nodes.
 
 ### **Purulent infections**
 
-![Quick Facts:Folliculitis and Skin Abscesses - Merck Manual Consumer Version | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397377.webp)
+![Cutaneous abscess | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397377.webp)
 
 **Cutaneous abscess**: ⭐️ Localized tender swelling with fluctuance or purulent drainage.
 
-![Boils  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397475.jpg)
+![Furuncle | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397475.jpg)
 
 **Furuncle**: Deep follicular infection producing a painful inflammatory nodule.
 
-![Carbuncles | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397501.jpg)
+![Carbuncle | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397501.jpg)
 
 **Carbuncle**: Coalescent furuncles with multiple drainage points and deeper inflammation.
 
