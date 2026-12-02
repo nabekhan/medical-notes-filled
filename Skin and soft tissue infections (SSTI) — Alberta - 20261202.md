@@ -143,7 +143,7 @@ The initial assessment should establish:
 ## **Diagnostic Evaluation**
 
 ### **Discriminating Findings**
-![[download (4).svg]]
+![[Skin and soft tissue infections (SSTI) — Alberta - 20261202-1796191397856.svg]]
 Clinical synthesis of the AHS and IDSA treatment pathways. Original published algorithm: [AHS Cellulitis, Adult – Emergency, Figure 1, page 6](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf#page=6).
 
 | Finding                                | Diagnostic implication       |
