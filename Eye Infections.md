@@ -1,4 +1,4 @@
-# **Eye Infections — Diagnostic Approach (Alberta)**
+# ** — Diagnostic Approach (Alberta)**
 
 **Clinical takeaway:** In a patient presenting with a suspected ocular infection, assess visual acuity, ocular pain, photophobia, corneal involvement and extraocular movements before diagnosing uncomplicated conjunctivitis. Reduced visual acuity, significant pain or corneal opacity warrants urgent ophthalmological assessment.
 
