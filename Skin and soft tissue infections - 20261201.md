@@ -1,6 +1,16 @@
-## **aliases: [SSTI, SSTIs, Skin and soft tissue infection, Cellulitis, Cutaneous abscess] tags: [infectious-disease, dermatology, emergency-medicine, alberta]**
-
-# **Skin and soft tissue infections**
+---
+aliases:
+  - SSTI
+  - SSTIs
+  - Skin and soft tissue infection
+  - Cellulitis
+  - Cutaneous abscess
+tags:
+  - infectious-disease
+  - dermatology
+  - emergency-medicine
+  - alberta
+---
 
 **Clinical takeaway:** First distinguish nonpurulent cellulitis from a drainable purulent infection and a deep or necrotizing infection. Abscesses primarily require source control, uncomplicated cellulitis requires antimicrobial therapy, and suspected necrotizing infection requires immediate surgical exploration.
 
@@ -44,11 +54,7 @@
 4. Administer broad-spectrum IV antibiotics immediately, including coverage for MRSA, streptococci, gram-negative organisms and anaerobes.
 5. Obtain immediate surgical consultation for exploration and debridement.
 
-Do not delay operative management for imaging, laboratory results or calculation of the LRINEC score. Early NSTI may have minimal visible cutaneous changes.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.idsociety.org\&sz=32)
-
-IDSA
+Do not delay operative management for imaging, laboratory results or calculation of the LRINEC score. Early NSTI may have minimal visible cutaneous changes.[^chatgpt-source-1]
 
 
 
@@ -107,11 +113,7 @@ IDSA
 | **Eosinophilic cellulitis (Wells syndrome)** | Recurrent inflammatory plaques without expected antibiotic response           |
 | **Inflammatory breast cancer**               | Persistent breast erythema, edema and peau d'orange                           |
 
-Bilateral lower-leg erythema should prompt consideration of noninfectious causes before diagnosing cellulitis.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department
+Bilateral lower-leg erythema should prompt consideration of noninfectious causes before diagnosing cellulitis.[^chatgpt-source-2]
 
 
 
@@ -135,33 +137,23 @@ Emergency Department
 
 ### **Discriminating Findings**
 
-[Cellulitis  - NHS](https://images.openai.com/static-rsc-4/pndM-OhAWp7snSYyY9hi-4Gs9mGj7EzxvIOPy4X-qiIYGhQkvLWNbXduubl-w3ZB98DVg8wtrojI-LQ02xr7ifsiU2EcVfH6vBrTqacorHGVXP27vcSMC8o0zkb8YCJHqdUaj86FeLvXgCtSVUi3o-Xk5GfzXGfdHZR8PkUMFhA?purpose=inline)
-
-**Cellulitis**
+![Cellulitis | 300](media/note-image-398425fa9598b85c8d6594bc.jpg)
 
 Diffuse inflammation with indistinct margins and no localized collection.
 
-[Рожистое воспаление симптомы и лечение — Евромедклиник 24](https://images.openai.com/static-rsc-4/bpTwxMUpBbWyZ2c-aWLIzn_Xq4ySWhT44_FRG64tJ8FFfKxHHjmerf-DA8Nb4y8TiSXK7mpItYnBl-yZtBrcGq2a2F7a4UwiDh8gnfBmmpGUUMu3dW99laEpdiRtPkpaIDUb-uY8Vlg2LqGZ0ZanyxHJlGwxNM24_1L-wTuOJtY?purpose=inline)
-
-**Erysipelas**
+![Erysipelas | 300](media/note-image-ae333817e86c4a75da2c3f1a.jpg)
 
 Superficial inflammation with a raised, clearly defined border.
 
-[Quick Facts:Folliculitis and Skin Abscesses - Merck Manual Consumer Version](https://images.openai.com/static-rsc-4/1AYfkx1YK9xm5abhyPFuVm8D9uan_FMw2ggN4NEbgcXYIrBVt_G1SODl5Azv36IFUo_g1AEiVOduJ04mmImDD2juwxSdNqjEKwiKqFONjIyD2EGxUE1Ai2gudi9B4I5HTz-UfWWEX_4pQrDlpOOt5M-7Cyax_4qs9nNaFBdZ9lk?purpose=inline)
-
-**Abscess**
+![Abscess | 300](media/note-image-cc81a9628dbd8ae84936ebd6.jpg)
 
 Focal swelling, fluctuance or purulent drainage.
 
-[Stasis dermatitis — Medical Secrets](https://images.openai.com/static-rsc-4/f0vciGG_hov_2tT9PGkaCw3B66X3svvX0oQQZ8OUFqr4rGYdIHyf7im1thIPefD47u2nKuow9KhcOAgGPGmElUTzPGV0jUvEfu_sNjnUSBADMoGiRmNmcDoEt6__D-VBVI2hHOJ439_OAxEqqUtTwIsxKgtXln49x6H6fpHsm20?purpose=inline)
-
-**Venous stasis dermatitis**
+![Venous stasis dermatitis | 300](media/note-image-ad6a3936b10307cc7915f037.jpg)
 
 Chronic edema, scaling and pigmentation, frequently bilateral.
 
-[Impetigo: Diagnosis and Treatment | AAFP](https://images.openai.com/static-rsc-4/MJzaetQLVO3rFKeE5Y1RaqcbKIwHZQqmOY2gxj-G4btTlAAd7v5nBo-L0nUeJ_0W4ByiXoYUZ8GBbBUhbaf-Jdr0kByNu_juKiuyRnp587889i2_i8BLGTZqXmkWOKmiewQqFXNq0mWuMyxeQc52YrfA5FUOhkHxX_G043Ourv4?purpose=inline)
-
-**Impetigo**
+![Impetigo | 300](media/note-image-c42baee4c0d3bab13e151a6c.jpg)
 
 Superficial erosions with characteristic golden crusts.
 
@@ -273,23 +265,15 @@ Avoid superficial swabs of intact skin and routine blood cultures in uncomplicat
 
 **Point-of-care ultrasound findings**
 
-[Utility of POCUS in Skin and Soft Tissue Infection - Journal of Urgent Care Medicine](https://images.openai.com/static-rsc-4/YmVn9HpPC410ytDzIH3EEfh0IqN0_6Us5d7oeLxtBAe-U40RVrbCA1vpfUftUd8V8x7ed_wYiPazOXpRtkjdJl5CgkGBR1ZHOvS-1791_ssjSPsZfNN6tHhggvznZbFYNU1ipZideaYn7CVkBPBVpc9h182y--bZDmHpac1ma3g?purpose=inline)
-
-**Cellulitis**
+![Cellulitis | 300](media/note-image-43d49b323c831628f4f5065d.jpg)
 
 Interstitial fluid separating subcutaneous fat lobules, producing a cobblestone appearance.
 
-[Skin and soft tissue infections\<!-- --> - \<!-- -->Knowledge\<!-- --> @ AMBOSS](https://images.openai.com/static-rsc-4/aYEMPv19h4SGLzh8DNc1KPd7UYivsdEmxwyVyT26dWJhdhYOFQF-Nm11Um8Zluz52zxs4NoNo-18lteR4l2MU0hWiBGadZtFb6uwGxwRuaMpMJvyZE8Ew2rQxhcZrZzRlpFjwboNkp0kbE_fHz6w9uINhvlr6shI6-5qfodSuUs?purpose=inline)
-
-**Abscess**
+![Abscess | 300](https://images.openai.com/static-rsc-4/aYEMPv19h4SGLzh8DNc1KPd7UYivsdEmxwyVyT26dWJhdhYOFQF-Nm11Um8Zluz52zxs4NoNo-18lteR4l2MU0hWiBGadZtFb6uwGxwRuaMpMJvyZE8Ew2rQxhcZrZzRlpFjwboNkp0kbE_fHz6w9uINhvlr6shI6-5qfodSuUs?purpose=inline)
 
 Discrete hypoechoic or heterogeneous collection, sometimes with mobile internal debris and posterior acoustic enhancement.
 
-A 2023 meta-analysis reported adult POCUS sensitivity of 98% and specificity of 92% for detecting abscesses in the studied emergency department populations.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
-
-PubMed
+A 2023 meta-analysis reported adult POCUS sensitivity of 98% and specificity of 92% for detecting abscesses in the studied emergency department populations.[^chatgpt-source-3]
 
 
 
@@ -362,18 +346,14 @@ A low score does not exclude necrotizing infection. Clinical suspicion takes pre
 
 Reset calculator
 
-A systematic review found LRINEC ≥6 had a sensitivity of only 68.2%, while LRINEC ≥8 had a sensitivity of 40.8%. It is unsuitable as a rule-out test.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
-
-PubMed
+A systematic review found LRINEC ≥6 had a sensitivity of only 68.2%, while LRINEC ≥8 had a sensitivity of 40.8%. It is unsuitable as a rule-out test.[^chatgpt-source-4]
 
 
 
 See also:
 
-- [Clinical prediction scores and decision rules](https://clinical-prediction-scores-and-decision-rules.md?utm_source=chatgpt.com)
-- [Diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md?utm_source=chatgpt.com)
+- [Clinical prediction scores and decision rules](https://clinical-prediction-scores-and-decision-rules.md)
+- [Diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md)
 
 ## **Working Diagnosis and Initial Management**
 
@@ -404,11 +384,7 @@ The following regimens assume normal renal function and require adjustment for a
 
 - Treat uncomplicated improving cellulitis for approximately 5 days.
 - The Alberta provincial pathway permits 5–10 days, depending on response.
-- Routine MRSA coverage is unnecessary for typical nonpurulent cellulitis without relevant risk factors.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-  Emergency Department+2
+- Routine MRSA coverage is unnecessary for typical nonpurulent cellulitis without relevant risk factors.[^chatgpt-source-5]
 
 
 
@@ -436,11 +412,7 @@ Incision and drainage is the primary intervention for a drainable abscess.
 - Incomplete source control, recurrent infection or inadequate improvement.
 - Difficult anatomical site or associated prosthetic material.
 
-Newer randomized evidence supports a modest additional benefit from TMP-SMX or clindamycin even after drainage of uncomplicated abscesses. The 2018 BMJ guideline therefore makes a weak recommendation favouring adjunctive antibiotics, rather than treating them as universally mandatory.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department+1
+Newer randomized evidence supports a modest additional benefit from TMP-SMX or clindamycin even after drainage of uncomplicated abscesses. The 2018 BMJ guideline therefore makes a weak recommendation favouring adjunctive antibiotics, rather than treating them as universally mandatory.[^chatgpt-source-6]
 
 
 
@@ -462,11 +434,7 @@ Common adult IV doses used in severe infection:
 - Meropenem: 1 g IV q8h.
 - Linezolid: 600 mg IV q12h.
 
-Use institutional antimicrobial dosing protocols and obtain infectious diseases input. Narrow therapy following operative cultures. Antibiotics do not replace surgical debridement.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.idsociety.org\&sz=32)
-
-IDSA
+Use institutional antimicrobial dosing protocols and obtain infectious diseases input. Narrow therapy following operative cultures. Antibiotics do not replace surgical debridement.[^chatgpt-source-7]
 
 
 
@@ -495,11 +463,11 @@ Avoid routine packing of small uncomplicated abscess cavities. Consider speciali
 
 ### **Diabetic foot infection**
 
-[Abscess - Sårwebben](https://images.openai.com/static-rsc-4/AVY2UUuU_aZ_DCJOPxR5TrxBDazKGgj2ojyMa8CVDPUTVtWrmeDTBVo7JnqK0rjg56HOjrjCirFFinAGDoDwl3PxG18E2pNj99ASgp8ketirZuHJ5Tf7qGrX5j_rjucDA13PO8oqlz7t0uN8SVXoll1Pp56wTBqazqwxfWmXdDY?purpose=inline)
+![Abscess - Sårwebben | 300](https://images.openai.com/static-rsc-4/AVY2UUuU_aZ_DCJOPxR5TrxBDazKGgj2ojyMa8CVDPUTVtWrmeDTBVo7JnqK0rjg56HOjrjCirFFinAGDoDwl3PxG18E2pNj99ASgp8ketirZuHJ5Tf7qGrX5j_rjucDA13PO8oqlz7t0uN8SVXoll1Pp56wTBqazqwxfWmXdDY?purpose=inline)
 
-[Complications associated with diabetic foot](https://images.openai.com/static-rsc-4/iOm_u9Lm-FmeTOCtq7FA2JIPZyDzzkmXVgxsUN402Bl1EOB8xJ7RCHNzF7a11Nfa8DDvQOrgd_tLHe56V4Z5ixMNegfh3WB_OKfje0fW-TquJLFn8ONhNVp-gBWofUMIReQKcrsrhn_tf5e3pnunNDVrxt7bmqObUzKVt9NJVsU?purpose=inline)
+![Complications associated with diabetic foot | 300](media/note-image-528d57e95a90b906858dc9cf.jpg)
 
-[Checking your browser - reCAPTCHA](https://images.openai.com/static-rsc-4/Pr1hyIErlQvlTGq_gY1ecmu-RsM_fXc-5KqhO162LshYuNJRn4z4U8xJnvrjkuCQ2gT0y4Y5hcpZjaJIX3pOqr8QIB4NY-xFLrJu9kK3YNtJ1TNv_9KyRz1DWeAdRuHtbFZ2aXqw9tZ-wnsYCmS5yZYUvDm7n9tgKnF0va7qHdE?purpose=inline)
+![Checking your browser - reCAPTCHA | 300](media/note-image-e46c9472ad3369c9b728b0b9.jpg)
 
 10
 
@@ -522,11 +490,7 @@ Diagnose infection clinically rather than by wound colonization or culture posit
 - Provide wound care, pressure offloading, glycemic management and vascular assessment.
 - Obtain urgent surgical consultation for deep abscess, gangrene, necrotizing infection or severe ischemia.
 
-Uninfected ulcers should not receive antibiotics. Soft tissue diabetic foot infections generally require 1–2 weeks of antimicrobial therapy, with longer courses for selected extensive or slowly resolving infections.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.idsociety.org\&sz=32)
-
-IDSA
+Uninfected ulcers should not receive antibiotics. Soft tissue diabetic foot infections generally require 1–2 weeks of antimicrobial therapy, with longer courses for selected extensive or slowly resolving infections.[^chatgpt-source-8]
 
 
 
@@ -544,8 +508,8 @@ Recurrent cellulitis despite correction of predisposing factors may warrant infe
 
 See also:
 
-- [Disease or condition study note](https://disease-or-condition-study-note.md?utm_source=chatgpt.com)
-- [Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md?utm_source=chatgpt.com)
+- [Disease or condition study note](https://disease-or-condition-study-note.md)
+- [Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md)
 
 ## **Disposition and Follow-up**
 
@@ -566,11 +530,7 @@ The Alberta adult cellulitis pathway includes:
 - Cefazolin 2 g IV daily with probenecid 2 g PO daily, administered 30 minutes before cefazolin.
 - Alternative probenecid dosing of 1 g PO BID.
 
-Confirm renal function, contraindications, drug interactions and availability of the local outpatient IV antimicrobial program.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department
+Confirm renal function, contraindications, drug interactions and availability of the local outpatient IV antimicrobial program.[^chatgpt-source-9]
 
 
 
@@ -626,12 +586,22 @@ Advise immediate emergency reassessment for:
 
 | Reference                                                                                                                                                                                                              | Scope                                                                                                 |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [Alberta Health Services — Cellulitis, Adult–Emergency, v1.0 (2017)](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf?utm_source=chatgpt.com)              | Provincial clinical pathway, antimicrobial selection, severity assessment and outpatient IV treatment |
-| [IDSA — Skin and Soft Tissue Infection Guidelines (2014)](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/?utm_source=chatgpt.com)                                                        | General SSTI management, necrotizing infection and source control                                     |
-| [University Health Network — Antimicrobial Stewardship Treatment Recommendations](https://www.uhn.ca/corporate/AboutUHN/Quality_Patient_Safety/Antimicrobial-Stewardship/Pages/treatments.aspx?utm_source=chatgpt.com) | Canadian antimicrobial dosing recommendations                                                         |
-| [IWGDF/IDSA — Diabetes-related Foot Infections (2023)](https://www.idsociety.org/practice-guideline/diabetic-foot-infections/?utm_source=chatgpt.com)                                                                  | Diabetic foot infection diagnosis, classification and treatment                                       |
-| [BMJ — Antibiotics after incision and drainage for uncomplicated skin abscesses (2018)](https://www.bmj.com/content/360/bmj.k243.full?utm_source=chatgpt.com)                                                          | Evidence supporting adjunctive antibiotics following abscess drainage                                 |
-| [Fernando et al. Ann Surg. 2019;269:58–65](https://pubmed.ncbi.nlm.nih.gov/29672405/?utm_source=chatgpt.com)                                                                                                           | Diagnostic accuracy of clinical examination, imaging and LRINEC                                       |
-| [POCUS for identification of skin and soft tissue abscesses: systematic review and meta-analysis (2023)](https://pubmed.ncbi.nlm.nih.gov/37609534/?utm_source=chatgpt.com)                                             | Ultrasound diagnostic performance                                                                     |
+| [Alberta Health Services — Cellulitis, Adult–Emergency, v1.0 (2017)](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf)              | Provincial clinical pathway, antimicrobial selection, severity assessment and outpatient IV treatment |
+| [IDSA — Skin and Soft Tissue Infection Guidelines (2014)](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/)                                                        | General SSTI management, necrotizing infection and source control                                     |
+| [University Health Network — Antimicrobial Stewardship Treatment Recommendations](https://www.uhn.ca/corporate/AboutUHN/Quality_Patient_Safety/Antimicrobial-Stewardship/Pages/treatments.aspx) | Canadian antimicrobial dosing recommendations                                                         |
+| [IWGDF/IDSA — Diabetes-related Foot Infections (2023)](https://www.idsociety.org/practice-guideline/diabetic-foot-infections/)                                                                  | Diabetic foot infection diagnosis, classification and treatment                                       |
+| [BMJ — Antibiotics after incision and drainage for uncomplicated skin abscesses (2018)](https://www.bmj.com/content/360/bmj.k243.full)                                                          | Evidence supporting adjunctive antibiotics following abscess drainage                                 |
+| [Fernando et al. Ann Surg. 2019;269:58–65](https://pubmed.ncbi.nlm.nih.gov/29672405/)                                                                                                           | Diagnostic accuracy of clinical examination, imaging and LRINEC                                       |
+| [POCUS for identification of skin and soft tissue abscesses: systematic review and meta-analysis (2023)](https://pubmed.ncbi.nlm.nih.gov/37609534/)                                             | Ultrasound diagnostic performance                                                                     |
 
 **Scope and limitations:** This note focuses on adult emergency medicine and general medical practice in Alberta. The publicly accessible AHS provincial cellulitis pathway verified for this note is dated 2017. Current site-specific Connect Care order sets, Bugs & Drugs recommendations and local antibiograms should take precedence where they differ. Pediatric dosing, detailed bite prophylaxis and infection-specific surgical procedures are outside the scope of this note.
+
+[^chatgpt-source-1]: [IDSA](<https://www.idsociety.org/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-2]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-3]: [PubMed](<https://pubmed.ncbi.nlm.nih.gov/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-4]: [PubMed](<https://pubmed.ncbi.nlm.nih.gov/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-5]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-6]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-7]: [IDSA](<https://www.idsociety.org/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-8]: [IDSA](<https://www.idsociety.org/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-9]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste.
