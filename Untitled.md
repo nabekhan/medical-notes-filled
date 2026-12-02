@@ -421,27 +421,7 @@ Duration is commonly 5–10 days, individualized to clinical response.
 
 The 2018 BMJ Rapid Recommendation weakly favours adding TMP-SMX or clindamycin even after uncomplicated abscess drainage, based on modest improvements in clinical outcomes.
 
-### **Benefit of antibiotics after uncomplicated abscess drainage**
-
-Approximate absolute risk reduction versus drainage alone
-
-Treatment failure at 1 month
-
-**5%**
-
-NNT ≈ 20
-
-Recurrence at 3 months
-
-**8%**
-
-NNT ≈ 13
-
-Scale: 0–10 percentage points. Benefits must be weighed against adverse effects and antimicrobial stewardship.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.bmj.com\&sz=32)
-
-BMJ+1
+![[Pasted image 20261202000139.png]]
 
 #### **Moderate to severe SSTI requiring IV therapy**
 
