@@ -178,33 +178,7 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 **Anatomical localization**
 
-1
-
-Eyelid — blepharitis, hordeolum
-
-2
-
-Conjunctiva — conjunctivitis
-
-3
-
-Cornea — keratitis
-
-4
-
-Anterior chamber — uveitis
-
-5
-
-Vitreous — endophthalmitis
-
-6
-
-Retina — retinitis
-
-7
-
-Orbit — orbital cellulitis
+![[download (2).svg]]
 
 ### **History**
 
