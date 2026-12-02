@@ -160,7 +160,7 @@ Orbital cellulitis
 
 #### **Anatomical localization**
 
-![[Untitled-1796182285636.svg]]
+![[Occular Infections-1796182607418.svg]]
 
 ### **History**
 
@@ -281,7 +281,7 @@ See [diagnostic test selection and interpretation](https://diagnostic-test-selec
 ## **Working Diagnosis and Initial Management**
 
 ### **Initial diagnostic pathway**
-![[Untitled-1796182418923.svg]]
+![[Occular Infections-1796182607434.svg]]
 ### **Diagnosis-specific initial management**
 
 The following are representative adult regimens, assuming normal renal function and no relevant contraindications. Severe infections require specialist-directed treatment.
