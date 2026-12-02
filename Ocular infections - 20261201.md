@@ -1,20 +1,17 @@
+---
 aliases:
-
-- Ocular infections
-- Eye infections
-- Infectious red eye
-- Ophthalmic infections
-
+  - Ocular infections
+  - Eye infections
+  - Infectious red eye
+  - Ophthalmic infections
 tags:
-
-- ophthalmology
-- infectious-disease
-- emergency-medicine
-- family-medicine
-- diagnostic-approach
-- alberta
-
-# **Ocular infections**
+  - ophthalmology
+  - infectious-disease
+  - emergency-medicine
+  - family-medicine
+  - diagnostic-approach
+  - alberta
+---
 
 **Clinical takeaway:** In a patient presenting with a suspected ocular infection, first exclude sight-threatening pathology. Reduced visual acuity, significant ocular pain, photophobia, corneal opacity, proptosis, painful extraocular movements, or recent intraocular procedures warrant urgent ophthalmological assessment rather than routine treatment for conjunctivitis.
 
@@ -41,9 +38,7 @@ tags:
 | Necrotic nasal or periorbital tissue in an immunocompromised patient      | Rhino-orbital mucormycosis                               | Emergency ENT, ophthalmology and infectious diseases        |
 | Vesicular V1 rash with ocular symptoms                                    | Herpes zoster ophthalmicus                               | Prompt systemic antiviral therapy and ophthalmology         |
 
-[image](https://www.google.com/s2/favicons?domain=https://www.aaojournal.org\&sz=32)
-
-AAO Journal+2
+[^chatgpt-source-1]
 
 - Record visual acuity in each eye before treatment whenever feasible.
 - Initiate empiric treatment without waiting for microbiological confirmation when sight-threatening infection is suspected.
@@ -57,87 +52,87 @@ Common diagnoses are marked with a literal `*`. The differential is organized an
 
 ### **Eyelid and lacrimal apparatus**
 
-[Pimple On Eyelid - Types, Causes & How To Treat Them](https://images.openai.com/static-rsc-4/u-f5jaSCU44ybEwrBvFitH40aa5Hz6a0KXZQLvIkeUtrHOvuud9jcE2DDqz21SKMTzNeDlhFhS1VHK1rUZFUY3rEH8seV0cOiShX7tBmZUjDioPlEt9B2oUa8et4XKhBBiY8WH8ogPR7Nq3HW9Ytem1jDWbjqTaYL_fVXx5bHZ8?purpose=inline)
+![Pimple On Eyelid - Types, Causes & How To Treat Them | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199340.webp)
 
 **Hordeolum (stye)** `*`: Acute, localized, tender eyelid nodule caused by infection of an eyelid gland, usually involving *Staphylococcus aureus*.
 
-[Göz kapağı kisti Şalazyon nedir? - Optik Gazete](https://images.openai.com/static-rsc-4/9L-hZKETcPmzocNREmNbenFgcG8X4XgSCKUYh0_-RpjOoxcIMHJRTCQ2iIcg-FTYqhC1o0pgL7tLgffZPR4J-MZy3-uEvGPD5Ns3C5qel43c2mDyxMklmlcjKDNtLl6i37qMdFeaOHQjPA4MBwYUh2JsUG8re3yzrAb_UfNig28?purpose=inline)
+![Göz kapağı kisti Şalazyon nedir? - Optik Gazete | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199338.webp)
 
 **Chalazion** `*`: Usually painless meibomian gland obstruction with granulomatous inflammation; primarily noninfectious.
 
-[눈사랑안과｜안구건조증·눈꺼풀염 치료](https://images.openai.com/static-rsc-4/FWd9jemnAnlaHQ9prWBCZ0vTwMYXL5yMwWrTgDt3sTDEXnM1O-1kf_7c-dxUAmO5TAP8xK7U_L3me2ODNxGn3KOB14WXOGm43HDL9V8t6uIo9aea_Idu5d29a34Zd7zHdqgqh7Qs0mA1SSDwg5bbh4uS71ZgXhQxBsb4IcCicNg?purpose=inline)
+![눈사랑안과｜안구건조증·눈꺼풀염 치료 | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199336.webp)
 
 **Blepharitis** `*`: Eyelid margin erythema, crusting, burning and foreign-body sensation; frequently bilateral and chronic.
 
-[Dacryocystitis  - Ophthalmology | UWorld Medical Library](https://images.openai.com/static-rsc-4/2uH_AcJlsL_TEpfRmBO5paiw4u6VtnjT3bJGkpO0GWHAVpd0xcdpYUADQUb2w2kJAzy00CK3dU7EssOFD_XkveSmcitVYrpi4SK-rJhU9B3EoIzKspnB5Q718K0onBIfAHkArvyjNwwVrSAlFO92RZ1KgZwAIVpAgoNj1QYx3iE?purpose=inline)
+![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199336-1.webp)
 
 **Dacryocystitis**: Tender erythematous swelling inferomedial to the medial canthus, typically associated with nasolacrimal duct obstruction.
 
 ### **Conjunctiva**
 
-[Конъюнктивит как осложнение ОРВИ - энциклопедия Ochkov.net](https://images.openai.com/static-rsc-4/bBbUOywMWoU7F7cH2194Pch0NzBdUobwhMhqIYtELZT3cIbvV5FkqwBgNsR0ZjPNO1EbBrs9ghT-SzOEesAvXNuCrzNpPZB2tVBZg8NU7t-CKfhpwPx0fYFdw2IesURek6c6pXK9fPcahEJTTGS3lhzYYI_4pn5Cji3AIymLkEo?purpose=inline)
+![Конъюнктивит как осложнение ОРВИ - энциклопедия Ochkov.net | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199337.webp)
 
 **Viral conjunctivitis** `*`: Watery discharge, diffuse conjunctival injection, follicular reaction, preauricular lymphadenopathy and possible preceding upper respiratory tract infection. Adenovirus predominates.
 
-[Conjonctivite : causes et traitements | IPO Paris](https://images.openai.com/static-rsc-4/Rgm5mhhxztMQjPZtMEznVJmIvLTL-GQYJ-pgDO3n6vNa34jVj-gJfZ4pbI54WIZshy-mJxl_7lVz3j_SH_EdrTSaqsij32NCvsn4SEWLDZw8pQ6PWpIjvcMkkzvWbxNgS2WkfysjwrmNeSLqYCw96ZhHgXQz9Czuvnncux9CsGs?purpose=inline)
+![Conjonctivite : causes et traitements | IPO Paris | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199332.webp)
 
 **Bacterial conjunctivitis** `*`: Mucopurulent discharge and eyelids adhering on awakening; common organisms include *S. aureus*, *S. pneumoniae* and *H. influenzae*.
 
-[Conjuntivite bacteriana: quando se preocupar? - Medway](https://images.openai.com/static-rsc-4/3VqvP7A57xIQZw-pJvX4fyInhRlScNRAWLwFabHrwv9MRLHX16fP7psUKNTxge5az0BUJIgFxrhRTkxcvvbfccznv97DnMQZPkANqF63coKcJ1nN64tlVCpKMsIxYxUULSLc-7foRi0auE8hcGCcqH5OAwFKpY3vP9HcO7qZItM?purpose=inline)
+![Conjuntivite bacteriana: quando se preocupar? - Medway | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199328.webp)
 
 **Gonococcal conjunctivitis**: Hyperacute onset, profuse purulent discharge, marked chemosis and risk of corneal perforation.
 
-[Хламидийный конъюнктивит / Заболевания конъюктивы / Глазные болезни / Главная страница](https://images.openai.com/static-rsc-4/kO4HUwhvUlmLdpY9gymuvfnURKQHamCQlnsmrvLynohJUwTLWVnknn0_OuGJMzYr3SnTTCLNoOqLhLJlWDFsMdbYaDbvThS0Y01Xe2oVM1IL9gVC8n6jCUZY9OCo6pf-_wcuUhQwLO9a4Dg7syNoC48H8m4qIxL0nsVN-pcjiuQ?purpose=inline)
+![Хламидийный конъюнктивит / Заболевания конъюктивы / Глазные болезни / Главная страница | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199327.webp)
 
 **Chlamydial conjunctivitis**: Persistent follicular conjunctivitis, often unilateral, lasting weeks despite conventional topical antibiotics.
 
-[Allergic eye disease | The BMJ](https://images.openai.com/static-rsc-4/FhP5Sab3l9r7SU0pQFYPbDb3tI-1KApQJ26HHjZRK8fjezy5rnY505CsyFSugZ4EgoJZ6bCvRNQuIMQLX3UT26KMcWp6NeLQdWCAngyvavs54z8tylIJVUTzfihC-FKeZEzMZzKUbl8QAt-ztHmR62KNJtg9WzmwSvPHQnKZSrQ?purpose=inline)
+![Allergic eye disease | The BMJ | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199332-1.webp)
 
 **Allergic conjunctivitis** `*`: Prominent bilateral pruritus, watery or stringy discharge, chemosis and associated atopy; noninfectious.
 
 ### **Cornea**
 
-[SFO Index | SFO Rapport Site Generation](https://images.openai.com/static-rsc-4/VKLcMlIjzEzD2atv48Ot1OpnYwblRp1W92DVEVJmVv4GbKPcLvkU_aHRVFC3iE53Na4zKGINO0DRYrEbOLtU5OyxDb2zklA5PuRjSpTzcZ4dDELZjjNJXgkBG7TbA3VZrqaFXvUyJYC_mzcLrDtEaA1rKgAqbWrjZrM94eXTnZ0?purpose=inline)
+![SFO Index | SFO Rapport Site Generation | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199323.webp)
 
 **Bacterial keratitis**: Pain, photophobia, reduced vision and focal stromal infiltrate with an overlying epithelial defect. Contact lens wear is a major risk factor.
 
-[Herpes simplex infection of the eye: an introduction - CEHJ, SA](https://images.openai.com/static-rsc-4/bAi_JuFYj6OpJKPjRHH9TgfegjVsZtSRvZzLGyoLnlZcd0_HKuKd1YgEXUiGo6QimYt5RjhItEVPzR4ngErnUDTnBmsXy8aeSTiD7ynuI7n-Cp61oGjOAcim6n3YFcKOPe-UuDbyCY3u0uQ5FUZ4gKXilenW4dZBxL_gdW2Yu-Y?purpose=inline)
+![Herpes simplex infection of the eye: an introduction - CEHJ, SA | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199322.webp)
 
 **HSV keratitis**: Unilateral red eye, reduced corneal sensation and branching epithelial ulceration with terminal bulbs on fluorescein staining.
 
-[Hutchinson's sign nose and nail](https://images.openai.com/static-rsc-4/SDpDEQmSvb9OTHgxxn9V1t7oXoLcPBaaciR9MaRGzG7GeWeNZQpVBOOeThwRqQgvkAcdBq9ImbahGegq1Ysmt_RT2Zgr4InSGhqIOgTQbT_qftTEGgNfQjJDrGxWOfMcLVq456ODb_oBZRDlVuowNzbuIs9JS0Ux24K0aW6kDBM?purpose=inline)
+![Hutchinson's sign nose and nail | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199322-1.webp)
 
 **Herpes zoster ophthalmicus**: Unilateral vesicular eruption in the ophthalmic trigeminal distribution, potentially accompanied by keratitis or uveitis.
 
-[Clinical Presentation of Fungal Keratitis  |  Tuyenlab](https://images.openai.com/static-rsc-4/bYIo08DXDl6RYs8mBWKSlW3rqJOxuM2iXPYufVRtVTLBID3f1Us4FFWTs9t5CQ-EiMpOh5h6gIuYYMmT1eZLJkSytTFDWCyUWLG6U_fXDGuMFK-FEVMD2dHWBqKcjS7Av6xilV0KqJNRLVDgZoe-Pnn-5r92lh9SJWvws6JQWwA?purpose=inline)
+![Clinical Presentation of Fungal Keratitis  |  Tuyenlab | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199320.webp)
 
 **Fungal keratitis**: Corneal infiltrate with irregular feathery margins or satellite lesions, particularly following vegetative trauma.
 
-[Looking out for atypical cornea infections - EyeWorld](https://images.openai.com/static-rsc-4/M-gn2yjwzPTQz178PG4UYTDa9kvdRomwwKunwGxV_XkYB6BDogZj-lybDsKo2HMPnyCT8qXJc-4ofFPbFxBhjXH7tRAjmuL43G4znfl0g54PT8PLx_pNLyRDwjRh5Q8Z2I3d-ktvoQnunAAnZNeckgxJr9lSzEhDJ046w9wpAeg?purpose=inline)
+![Looking out for atypical cornea infections - EyeWorld | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199314.webp)
 
 **Acanthamoeba keratitis**: Contact lens wear with water exposure, severe pain potentially disproportionate to early examination findings and possible late ring infiltrate.
 
 ### **Orbit and periorbital tissues**
 
-[Preseptal Cellulitis - eyeFACTS](https://images.openai.com/static-rsc-4/uUlWGJDJxyKlmQ1pX_fV4Cik9RG0jrqtfK_zG6QYp8kCRWx5EIzflnxqFXhQiFRMy6tZM96p6ZTPryjr1_QujRnWCxg0iioSthpAxgl0-i9jk6LmWYAQb2C3mHrBx6men72uzWykFVWiyV_4CAiBP7oC1ZgYdFusuS6uy5hX_T0?purpose=inline)
+![Preseptal Cellulitis - eyeFACTS | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199316.webp)
 
 **Preseptal cellulitis** `*`: Eyelid erythema and edema anterior to the orbital septum, with preserved vision and painless, unrestricted extraocular movements.
 
-[Fatal orbital cellulitis with intracranial complications: a case report | International Journal of Emergency Medicine | Springer Nature Link](https://images.openai.com/static-rsc-4/_uZSvFAoqTg44vEGrZsUaF6rLtG0nT5AAUQlGET_np-X0tQguAyW3HaPXavij8psta9wLMHqCaC5POiBgDJOkLfGUP1BWx2xrKxdJZBAQqRRZQCDrSxlS52VTneaF5HZQtaebMIflI8xuBWOvVYq1BWdyM4xz3QRnlRYAh86J2U?purpose=inline)
+![Fatal orbital cellulitis with intracranial complications: a case report | International Journal of Emergency Medicine | Springer Nature Link | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199311.webp)
 
 **Orbital cellulitis**: Postseptal infection associated with painful or restricted extraocular movements, proptosis, diplopia and potentially impaired vision.
 
-[Image:Риноцеребральний мукоромікоз-MSD Manual Professional Edition](https://images.openai.com/static-rsc-4/yYCxWuX8ZdTxa9unbdUZ3fcFFU_rMhyTr37bd1iiZbhEnh7V6gC0RC2v35K498J6irRJ7vRJr0TgRQ1VhrKRA6zpb0dRLeHFNu3qlmgWVGDbmep-2BKgr1kgJSpnc2_AdS1RCfUNOMzNpjw_ayUkqtQThm92McTrbzTBLMErT6g?purpose=inline)
+![Image:Риноцеребральний мукоромікоз-MSD Manual Professional Edition | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199315.webp)
 
 **Rhino-orbital mucormycosis**: Rapidly progressive invasive fungal infection associated with diabetic ketoacidosis, severe immunosuppression, cranial neuropathies and tissue necrosis.
 
 ### **Intraocular structures**
 
-[What Is Hypopyon?](https://images.openai.com/static-rsc-4/MmIFL0knwuKnC_hckgKGdLT_PkGVAxrvKJUXtCvMPSE1Ncx_evSghC3KcwOP0MsCdvkqqzf28lSmX3FvMoRsvJ_u7nbfmwNY8ERJnjStwJ_AOr0vv2kGE5AQJjmZ6nI0eBXa0lDMfjRWu3KJQYwD3-2jV20CNM0nu_jvIhHFCDI?purpose=inline)
+![What Is Hypopyon? | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199307.webp)
 
 **Endophthalmitis**: Acute intraocular infection following surgery, intravitreal injection, penetrating trauma or hematogenous dissemination; typically presents with marked visual deterioration and intraocular inflammation.
 
-[Toxoplasma chorioretinitis 2 - Retina Image Bank](https://images.openai.com/static-rsc-4/TJ2WXPjTCVZ1p9BE41Z0Ya_Z-Lkpvve5Xd8ssI_QimXediFpqI6DZRN7OXVaPXS-2S8Hv3KagGhwaDIHsvIM3xjzjqH9QOpS7KKwPnM1s-YgP5XnZU9cNEEeSgvFiU3qXix_dMm5rno6p18mae6LRe5umafyWD2r5hj0Xxe2IWM?purpose=inline)
+![Toxoplasma chorioretinitis 2 - Retina Image Bank | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199306.webp)
 
 **Ocular toxoplasmosis**: Focal necrotizing retinochoroiditis with vitritis, floaters and blurred vision.
 
@@ -232,39 +227,27 @@ Perform a systematic ocular examination, ideally before administering topical me
 
 #### **Fluorescein staining patterns**
 
-[Eye pain and red eye - Knowledge @ AMBOSS](https://images.openai.com/static-rsc-4/o8bvJUImTZz0rIw_0c3aHdlTz3MeIBm9y7FA-jxFz5XCQEBRZ2x5SxgFJHCO7Ho1oxmAdst1T_yx90kuLzrshec5CP8yydmpSNjrA-EdF42X-gej4yyG660Am3RIowvyRiS8ha8IeyW5MBFy799nMOF_kgEsJLBBcqpouc3AIsA?purpose=inline)
-
-**Corneal abrasion**
+![Corneal abrasion | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199304.webp)
 
 Geographic epithelial defect without underlying infiltrate.
 
-[Herpes Simplex Virus (HSV)  - Infectious Diseases | UWorld Medical Library](https://images.openai.com/static-rsc-4/aAMz9x-YvQHIY1Mxrrmf1eHz3G76-wimqQqSUwpjevW6vO5AIuMa0BQ_rjwn9ezF86b1Y0fDyVILih8k9aBzK0rG9L2_ffNvHwj5qIm9eygeuaJTeenxu1TKF3aFvDy4njZguzE1xiScXqllDlUL-NeHKHrjlMFIeoUIjAVs9jk?purpose=inline)
-
-**HSV keratitis**
+![HSV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199302.webp)
 
 Branching dendrite with terminal bulbs.
 
-[Update on herpes zoster ophthalmicus](https://images.openai.com/static-rsc-4/X2KxJiQbJ4e0_NcpLKUOHRLJ4lHFg7EoOasHxX7UDhfmnXht8WUYG-57mG7kr0gnrFHzcT2bevNpNTyILbjBvfd41_d6VPPK-kJzRy2FKKGnmNSMt3n1jFWXJ40BruYcqeZuWRa-MZe8vYBgg9y4Gdf_xt_O56xQ8G_EuCxM6QY?purpose=inline)
-
-**VZV keratitis**
+![VZV keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199285.webp)
 
 Elevated pseudodendrites without prominent terminal bulbs.
 
-[Diagnosing microbial keratitis in different settings | Community Eye Health Journal](https://images.openai.com/static-rsc-4/yg0z5UBlfcVjFvgKxTE8xw_1bZLhTCPYerI_Ko1u6e7MVMs030EYygbcMLh5mK00hNmkldZ99LIvevyGKmleEQBzCHuvI48uUtxilnhRkzOyolcfQs7dA-TNgwmGLBU21Jrqv0Uj5CqOvcKZr8byK5r00qI5Kj7oBJRa1iLAOsk?purpose=inline)
-
-**Bacterial keratitis**
+![Bacterial keratitis | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199284.webp)
 
 Epithelial defect associated with stromal infiltration.
 
-[Sécheresse oculaire Paris | Diagnostic et Traitement — IPO Paris](https://images.openai.com/static-rsc-4/oLwML4mscumtcTHUt0WeF2wAaeJT5ut07YideJYqtwo2axi_LsRSsI5PiZwX1TBHZv8JE30xOA7gG_mAtw98boHTBHxeiYyuJ_av9QV53UXzEdql2RqmSM1UWUl_ObJSC3Nsi0P0WERVZtjNGHVUoNWnMJmj2FxouN3LJ8R0CIo?purpose=inline)
-
-**Punctate keratopathy**
+![Punctate keratopathy | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199286.webp)
 
 Multiple small epithelial defects; viral infection, dry eye or toxicity.
 
-[Trauma - Europe - American Academy of Ophthalmology](https://images.openai.com/static-rsc-4/UzFDzgAas_6jkfFDmkCVnJhtqRnNl-nOpVPdxqU8YxGl-nmAU7cPLTZkTFM19vKxqC3rs8T5DFmCkI11tBOGupFzoMTzB_fsSyCjMaYu9fJMaB-vp2GLuXS9Y9U5PXLdBsJUtdrtYAiJfKtnvUbVUH_27Cviy_oWpuwdTdEG3cA?purpose=inline)
-
-**Positive Seidel sign**
+![Positive Seidel sign | 300](media/Ocular%20infections%20-%2020261201/Ocular%20infections%20-%2020261201-1796188199283.webp)
 
 Aqueous leakage through a full-thickness ocular wound.
 
@@ -283,11 +266,7 @@ Aqueous leakage through a full-thickness ocular wound.
 | Intracranial complications | Uncommon                    | Possible          |
 | Typical disposition        | Outpatient if uncomplicated | Admission         |
 
-Source: Canadian Paediatric Society, March 2026.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://cps.ca\&sz=32)
-
-Canadian Paediatric Society
+Source: Canadian Paediatric Society, March 2026.[^chatgpt-source-2]
 
 
 
@@ -317,11 +296,7 @@ Canadian Paediatric Society
 - Atypical morphology suggesting fungal, mycobacterial or protozoal infection.
 - Previous corneal surgery or failure of empiric antimicrobial treatment.
 
-Small peripheral bacterial ulcers may be managed empirically by ophthalmology.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.guidelinecentral.com\&sz=32)
-
-Guideline Central+1
+Small peripheral bacterial ulcers may be managed empirically by ophthalmology.[^chatgpt-source-3]
 
 
 
@@ -333,11 +308,7 @@ Guideline Central+1
 - Systemic toxicity or inability to adequately examine the globe.
 - Clinical deterioration despite appropriate antimicrobial therapy.
 
-The 2026 Canadian Paediatric Society practice point permits deferring CT for 24–36 hours in selected low-risk children receiving antimicrobial therapy with readily available specialist assessment. This does not apply to patients with optic nerve compromise or suspected intracranial complications.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://cps.ca\&sz=32)
-
-Canadian Paediatric Society
+The 2026 Canadian Paediatric Society practice point permits deferring CT for 24–36 hours in selected low-risk children receiving antimicrobial therapy with readily available specialist assessment. This does not apply to patients with optic nerve compromise or suspected intracranial complications.[^chatgpt-source-4]
 
 
 
@@ -354,8 +325,8 @@ Canadian Paediatric Society
 | IV             | Orbital abscess            |
 | V              | Cavernous sinus thrombosis |
 
-- See [decision rules](https://clinical-prediction-scores-and-decision-rules.md?utm_source=chatgpt.com).
-- See [diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md?utm_source=chatgpt.com).
+- See [decision rules](https://clinical-prediction-scores-and-decision-rules.md).
+- See [diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md).
 
 ## **Working Diagnosis and Initial Management**
 
@@ -373,11 +344,7 @@ Treatment should be guided by anatomical localization, suspected pathogen, sever
 | Dacryocystitis                | Systemic antibiotics and ophthalmology assessment                              |
 | Chlamydial conjunctivitis     | Systemic antimicrobial therapy and STI management                              |
 
-Avoid indiscriminate antibiotic and corticosteroid use in uncomplicated conjunctivitis.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.guidelinecentral.com\&sz=32)
-
-Guideline Central
+Avoid indiscriminate antibiotic and corticosteroid use in uncomplicated conjunctivitis.[^chatgpt-source-5]
 
 
 
@@ -414,15 +381,9 @@ The following summarizes commonly used agents. Final selection and dosing should
 | Severe orbital cellulitis                            | IV ceftriaxone plus vancomycin plus metronidazole                                                         |
 | Bacterial endophthalmitis                            | Intravitreal vancomycin plus ceftazidime, administered by ophthalmology                                   |
 
-[image](https://www.google.com/s2/favicons?domain=https://www.aaojournal.org\&sz=32)
+[^chatgpt-source-6]
 
-AAO Journal+2
-
-Canadian PHAC guidance updated in June 2026 advises specialist consultation for complicated gonococcal infections. The CDC regimen above is specifically for gonococcal conjunctivitis, rather than uncomplicated genital gonorrhea.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.canada.ca\&sz=32)
-
-Canada
+Canadian PHAC guidance updated in June 2026 advises specialist consultation for complicated gonococcal infections. The CDC regimen above is specifically for gonococcal conjunctivitis, rather than uncomplicated genital gonorrhea.[^chatgpt-source-7]
 
 
 
@@ -440,11 +401,7 @@ Canada
 - Avoid topical corticosteroids in active HSV epithelial keratitis.
 - Avoid corticosteroids in suspected fungal, Acanthamoeba or Nocardia keratitis.
 - In selected bacterial keratitis cases, ophthalmology may introduce corticosteroids after at least 48 hours of effective antimicrobial therapy and evidence of response.
-- HSV stromal keratitis may require topical corticosteroids with concurrent antiviral coverage under ophthalmological supervision.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://www.aaojournal.org\&sz=32)
-
-  AAO Journal
+- HSV stromal keratitis may require topical corticosteroids with concurrent antiviral coverage under ophthalmological supervision.[^chatgpt-source-8]
 
 
 
@@ -472,7 +429,7 @@ Conjunctivitis occurring within the first 28 days of life warrants specific cons
 - Follow facility-specific infection prevention and control precautions.
 - Avoid contact lens use until clinical resolution and completion of treatment, with specialist clearance after keratitis.
 
-See [disease-specific management](https://disease-or-condition-study-note.md?utm_source=chatgpt.com) and [clinical care pathway](https://step-by-step-clinical-care-pathway.md?utm_source=chatgpt.com).
+See [disease-specific management](https://disease-or-condition-study-note.md) and [clinical care pathway](https://step-by-step-clinical-care-pathway.md).
 
 ## **Disposition and Follow-up**
 
@@ -507,11 +464,7 @@ Appropriate when all relevant low-risk criteria are satisfied:
 | Suspected endophthalmitis                          | Immediate ophthalmology                               |
 | Rural patient requiring urgent specialist transfer | Regional emergency department and RAAPID coordination |
 
-In Alberta, use the [Alberta Referral Directory](https://albertareferraldirectory.ca/?utm_source=chatgpt.com) to identify the appropriate regional ophthalmology service and its urgent referral instructions. In Edmonton, acute ophthalmology referrals may be directed to the on-call service at the Royal Alexandra Hospital.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://albertareferraldirectory.ca\&sz=32)
-
-Alberta Referral Directory (ARD)
+In Alberta, use the [Alberta Referral Directory](https://albertareferraldirectory.ca/) to identify the appropriate regional ophthalmology service and its urgent referral instructions. In Edmonton, acute ophthalmology referrals may be directed to the on-call service at the Royal Alexandra Hospital.[^chatgpt-source-9]
 
 
 
@@ -539,12 +492,22 @@ Alberta Referral Directory (ARD)
 
 ## **References**
 
-1. American Academy of Ophthalmology. [Bacterial Keratitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.035?utm_source=chatgpt.com). *Ophthalmology*. 2024.
-2. American Academy of Ophthalmology. [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037?utm_source=chatgpt.com). *Ophthalmology*. 2024.
-3. American Academy of Ophthalmology. [Preferred Practice Pattern Guidelines — including Blepharitis](https://www.aaojournal.org/content/preferred-practice-pattern?utm_source=chatgpt.com). 2024.
-4. Canadian Paediatric Society. [Preseptal and orbital cellulitis in otherwise healthy children and youth](https://cps.ca/en/documents/position/preseptal-orbital-cellulitis?utm_source=chatgpt.com). March 3, 2026.
-5. Public Health Agency of Canada. [Gonorrhea guide: Treatment and follow-up](https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/gonorrhea/treatment-follow-up.html?utm_source=chatgpt.com). Updated June 2026.
-6. Centers for Disease Control and Prevention. [Gonococcal infections among adolescents and adults — STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm?utm_source=chatgpt.com). 2021.
-7. [Alberta Referral Directory — Ophthalmology referral services](https://albertareferraldirectory.ca/?utm_source=chatgpt.com).
+1. American Academy of Ophthalmology. [Bacterial Keratitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.035). *Ophthalmology*. 2024.
+2. American Academy of Ophthalmology. [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037). *Ophthalmology*. 2024.
+3. American Academy of Ophthalmology. [Preferred Practice Pattern Guidelines — including Blepharitis](https://www.aaojournal.org/content/preferred-practice-pattern). 2024.
+4. Canadian Paediatric Society. [Preseptal and orbital cellulitis in otherwise healthy children and youth](https://cps.ca/en/documents/position/preseptal-orbital-cellulitis). March 3, 2026.
+5. Public Health Agency of Canada. [Gonorrhea guide: Treatment and follow-up](https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/gonorrhea/treatment-follow-up.html). Updated June 2026.
+6. Centers for Disease Control and Prevention. [Gonococcal infections among adolescents and adults — STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm). 2021.
+7. [Alberta Referral Directory — Ophthalmology referral services](https://albertareferraldirectory.ca/).
 
 **Scope and limitations:** This note covers adult and pediatric ocular infections in primary care and emergency medicine. Canadian guidance was prioritized, supplemented by AAO and CDC recommendations. A comprehensive current Alberta-specific antimicrobial prescribing pathway covering all ocular infections could not be verified; therefore, most drug doses are intentionally omitted, and the reassessment intervals represent practical clinical guidance rather than uniform provincial requirements.
+
+[^chatgpt-source-1]: [AAO Journal](<https://www.aaojournal.org/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-2]: [Canadian Paediatric Society](<https://cps.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-3]: [Guideline Central](<https://www.guidelinecentral.com/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-4]: [Canadian Paediatric Society](<https://cps.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-5]: [Guideline Central](<https://www.guidelinecentral.com/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-6]: [AAO Journal](<https://www.aaojournal.org/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-7]: [Canada](<https://www.canada.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-8]: [AAO Journal](<https://www.aaojournal.org/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-9]: [Alberta Referral Directory (ARD)](<https://albertareferraldirectory.ca/>) Publisher homepage. Article URL unavailable in the paste.
