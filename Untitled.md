@@ -138,7 +138,7 @@ IDSA+1
 ## **Diagnostic Evaluation**
 
 ### **Discriminating Findings**
-
+![[download (4).svg]]
 Clinical synthesis of the AHS and IDSA treatment pathways. Original published algorithm: [AHS Cellulitis, Adult – Emergency, Figure 1, page 6](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf?utm_source=chatgpt.com#page=6).
 
 | Finding                                | Diagnostic implication       |
