@@ -2,7 +2,7 @@
 aliases:
   - Eye infections
   - Infectious red eye
-  - Ophthalmic infections\
+  - Ophthalmic infections
 tags:
   - ophthalmology
   - infectious-disease
