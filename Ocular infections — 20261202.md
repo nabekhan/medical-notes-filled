@@ -61,15 +61,11 @@ The principal diagnostic discriminator is whether infection is confined to super
 - **Dacryocystitis**: Painful swelling inferomedial to the medial canthus due to infection of an obstructed lacrimal sac.
 - **Dacryoadenitis**: Superolateral orbital swelling and tenderness involving the lacrimal gland.
 
-![Blepharitis light sensitivity: Causes, Symptoms & Management | LightSensitivity.org | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868550.webp)
-
-Blepharitis
+![Blepharitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868550.webp)
 
 ![Hordeolum | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868493.webp)
 
-![Dacryocystitis  - Ophthalmology | UWorld Medical Library | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868417.webp)
-
-Dacryocystitis
+![Dacryocystitis | 300](media/Ocular%20infections%20%E2%80%94%2020261202/Ocular%20infections%20%E2%80%94%2020261202-1796192868417.webp)
 
 ### **Conjunctiva**
 
