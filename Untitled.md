@@ -129,8 +129,7 @@ Global Initiative for Asthma - GINA
 Normal spirometry or absent bronchodilator reversibility at a single visit does not exclude asthma. Repeat testing during symptomatic periods or arrange bronchial provocation testing.
 
 #### **Diagnostic algorithm**
-
-AI-generated schematic based on GINA 2026 diagnostic criteria. BD: bronchodilator. Do not delay treatment for testing in acutely unwell patients.
+![[Pasted image 20261202000712.png]]
 
 #### **Asthma symptom control**
 
