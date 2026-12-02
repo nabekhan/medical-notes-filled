@@ -62,17 +62,6 @@ function cleanDestination(destination) {
     : withoutTracking(destination);
 }
 
-function readImageLine(line) {
-  const images = [];
-  let end = 0;
-  for (const match of line.matchAll(link)) {
-    if (line.slice(end, match.index).trim() || !isInlineImage(urlOf(match[3]))) return [];
-    images.push(match);
-    end = match.index + match[0].length;
-  }
-  return line.slice(end).trim() ? [] : images;
-}
-
 function readCaption(line, indent) {
   if (!line || line.match(/^[ \t]*/)[0] !== indent) return "";
   const title = line.trim().replace(/^(\*\*|__|\*|_)(.+)\1$/, "$2");
@@ -81,26 +70,25 @@ function readCaption(line, indent) {
   return title;
 }
 
-function readImageRow(lines, start, images) {
-  const indent = lines[start].match(/^[ \t]*/)[0];
-  const embeds = [];
-  let end = start;
-  const nextPart = (index) => lines[index + 1]?.trim() === "" ? index + 2 : index + 1;
+function moveImageCaption(lines, index) {
+  const line = lines[index];
+  if (!isInlineImageLineCandidate(line)) return null;
+  const matches = [...line.matchAll(link)];
+  if (matches.length !== 1) return null;
+  const match = matches[0];
+  const [, , , destination, suffix = ""] = match;
+  const indent = line.slice(0, match.index);
+  const trailing = line.slice(match.index + match[0].length);
+  if (indent.trim() || trailing.trim() || !isInlineImage(urlOf(destination))) return null;
+  const captionIndex = lines[index + 1]?.trim() === "" ? index + 2 : index + 1;
+  const caption = readCaption(lines[captionIndex], indent);
+  if (!caption) return null;
+  const image = "![" + imageTitle(labelText(caption)) + "](" + cleanDestination(destination) + suffix + ")";
+  return { end: captionIndex, text: indent + image + trailing };
+}
 
-  while (images.length) {
-    const captionIndex = nextPart(end);
-    const caption = images.length === 1 ? readCaption(lines[captionIndex], indent) : "";
-    for (const [, , originalTitle, destination, suffix = ""] of images) {
-      const title = imageTitle(caption ? labelText(caption) : originalTitle);
-      embeds.push("![" + title + "](" + cleanDestination(destination) + suffix + ")");
-    }
-    if (caption) end = captionIndex;
-    const next = nextPart(end);
-    if (lines[next]?.match(/^[ \t]*/)[0] !== indent) break;
-    images = readImageLine(lines[next]);
-    if (images.length) end = next;
-  }
-  return { end, text: indent + embeds.join("    ") };
+function isInlineImageLineCandidate(line) {
+  return /^[ \t]*!?\[/.test(line) && /images\.openai\.com/i.test(line);
 }
 
 function cleanLine(line, stats) {
@@ -239,12 +227,11 @@ function cleanMarkdown(markdown, existing = "", assets = []) {
         continue;
       }
     }
-    const images = readImageLine(line);
-    if (images.length) {
-      const row = readImageRow(lines, index, images);
-      if (row.end !== index || row.text !== line) stats.images++;
-      output.push(row.text);
-      index = row.end;
+    const captionedImage = moveImageCaption(lines, index);
+    if (captionedImage) {
+      stats.images++;
+      output.push(captionedImage.text);
+      index = captionedImage.end;
       continue;
     }
     const icon = line.match(faviconLink);
