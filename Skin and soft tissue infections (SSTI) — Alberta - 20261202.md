@@ -1,6 +1,15 @@
-## **aliases: [SSTI, Skin and soft tissue infections, Cellulitis, Cutaneous abscess] tags: [infectious-disease, dermatology, emergency-medicine, alberta]**
-
-# **Skin and soft tissue infections (SSTI) — Alberta**
+---
+aliases:
+  - SSTI
+  - Skin and soft tissue infections
+  - Cellulitis
+  - Cutaneous abscess
+tags:
+  - infectious-disease
+  - dermatology
+  - emergency-medicine
+  - alberta
+---
 
 **Clinical takeaway:** Classify suspected SSTI by anatomical depth, presence of purulence, and systemic severity. Nonpurulent cellulitis generally requires streptococcal coverage, abscesses require source control, and suspected necrotizing infection requires immediate surgical exploration and empiric broad-spectrum intravenous antibiotics.
 
@@ -50,11 +59,7 @@ The initial assessment should establish:
 - Include toxin-suppressing therapy when invasive GAS or clostridial infection is suspected.
 - Arrange immediate surgical exploration; do not delay for imaging or laboratory scoring.
 
-**Absence of fever, hypotension, crepitus or skin necrosis does not exclude early NSTI.**&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.idsociety.org\&sz=32)
-
-IDSA+1
+**Absence of fever, hypotension, crepitus or skin necrosis does not exclude early NSTI.**[^chatgpt-source-1]
 
 
 
@@ -62,43 +67,43 @@ IDSA+1
 
 ### **Superficial infections**
 
-[Impetigo (Übersicht) - Altmeyers Enzyklopädie - Fachbereich Dermatologie](https://images.openai.com/static-rsc-4/XpTlB_SNuOwcShpB2snpSDUjAXOFYtjfTV8nksdsbArnTNYQ1JahLUbVyKmZI-mDkpKbeIV1B8CEhY1MiCrJTI6InS8fvC5R-rl3OmcybRqjXgfca9nuu0p9fNLeeiwdptTSayf4N2WPI5msi59BBji0TRtdZV3p3pAvvMT7WZI?purpose=inline)
+![Impetigo (Übersicht) - Altmeyers Enzyklopädie - Fachbereich Dermatologie | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397773.webp)
 
 **Impetigo**: ⭐️ Superficial erosions with honey-coloured crusting; bullous variant produces flaccid bullae.
 
-[Folliculitis | Healthify](https://images.openai.com/static-rsc-4/zRFyU9npro3uV2z9z_QEFHrdjjsZA8h_Q1IfbZDhZlctZah2CLG9Ju664kzsnJeeE8bVIweC1niKVrVXu-jUL2eky5dx4f4T2dOkWtUfHQkCNpFalx7qxaqZwCLFYImjdydB4JJkqiCoViT1BAA_MGQWE2qkTJmFlXk4vSdkysA?purpose=inline)
+![Folliculitis | Healthify | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397586.webp)
 
 **Folliculitis**: ⭐️ Small pustules centred on hair follicles without substantial surrounding induration.
 
-[Ekthyma - Altmeyers Encyclopedia - Department Dermatology](https://images.openai.com/static-rsc-4/L4nSG47Jyc9cMsG77dsBo64YRfj36iv41ZzVNTkN1JYrSUJ9rwulSumnCzkWYzbzdZoB-bM8dW3TBgyDewKn7AQ32kjf7itl5THzDDu43rsQq6ZAdT9tHRnXHQ9GrvrM1rQrdmspIkix8xAtf1tv7qmeK5TjFyRKRQ6FehwY5GE?purpose=inline)
+![Ekthyma - Altmeyers Encyclopedia - Department Dermatology | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397630.webp)
 
 **Ecthyma**: Ulcerative infection extending into the dermis beneath an adherent crust.
 
 ### **Nonpurulent infections**
 
-[Cellulitis  - NHS](https://images.openai.com/static-rsc-4/pndM-OhAWp7snSYyY9hi-4Gs9mGj7EzxvIOPy4X-qiIYGhQkvLWNbXduubl-w3ZB98DVg8wtrojI-LQ02xr7ifsiU2EcVfH6vBrTqacorHGVXP27vcSMC8o0zkb8YCJHqdUaj86FeLvXgCtSVUi3o-Xk5GfzXGfdHZR8PkUMFhA?purpose=inline)
+![Cellulitis  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397614.webp)
 
 **Cellulitis**: ⭐️ Diffuse, poorly demarcated erythema, warmth, tenderness and edema, usually unilateral.
 
-[Erysipelas - Lægehåndbogen på sundhed.dk](https://images.openai.com/static-rsc-4/j8nByAWOuG4BI_eaYR6HNfAwV1cWbhBjou4ghYFzckchB7sOzs9Wwlb_oL4jtqYmilF5hnNAdDV5FOH8CS1vjd25qxKVKP8gDlQyqris_4BZOxWhnOxteMMDDeGBOrO4am6riWeUEnZ31D9ogybt9vvh89DoihwFSKPePlxXNR0?purpose=inline)
+![Erysipelas - Lægehåndbogen på sundhed.dk | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397601.webp)
 
 **Erysipelas**: Sharply demarcated, raised erythematous plaque involving superficial lymphatics.
 
-[Limfangitis: Penyebab, Gejala, Diagnosis, Pengobatan | IDN Times](https://images.openai.com/static-rsc-4/6Qki5qoDGeJAgQdHyqVxgx6f6Zg9KE7T_S-bjoiHDHhLEc4hastjgPAf5hgJi7d_yNvr3T-9yjMVxg8kZ3T0caSSYc-dPc3e-OGH_khxaw9jO7EuSjgXFJrMpmJ7PPT5zhkqvC71rgcPLGUeKzbLbVhJlu8HUeuLcMF5MdF0RpU?purpose=inline)
+![Limfangitis: Penyebab, Gejala, Diagnosis, Pengobatan | IDN Times | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397306.webp)
 
 **Lymphangitis**: Linear erythematous streaking extending proximally toward regional lymph nodes.
 
 ### **Purulent infections**
 
-[Quick Facts:Folliculitis and Skin Abscesses - Merck Manual Consumer Version](https://images.openai.com/static-rsc-4/1AYfkx1YK9xm5abhyPFuVm8D9uan_FMw2ggN4NEbgcXYIrBVt_G1SODl5Azv36IFUo_g1AEiVOduJ04mmImDD2juwxSdNqjEKwiKqFONjIyD2EGxUE1Ai2gudi9B4I5HTz-UfWWEX_4pQrDlpOOt5M-7Cyax_4qs9nNaFBdZ9lk?purpose=inline)
+![Quick Facts:Folliculitis and Skin Abscesses - Merck Manual Consumer Version | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397377.webp)
 
 **Cutaneous abscess**: ⭐️ Localized tender swelling with fluctuance or purulent drainage.
 
-[Boils  - NHS](https://images.openai.com/static-rsc-4/oa68XPkjRpv3qUjRU2Ba_zeiuMWDlMkY4A1j2UWtss_g1TE8wRatQJ_ciQeHQNvKZTg3AJ1w_gGSId685a4bZApHZGAKu5xqf72KGEdBagndKj--1RDSP-jMFC1Yv5oYIoZDX_SCEMh9AEXDW2MJ4DGocmX6kWzp8mzzGDW1-OM?purpose=inline)
+![Boils  - NHS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397475.jpg)
 
 **Furuncle**: Deep follicular infection producing a painful inflammatory nodule.
 
-[Carbuncles](https://images.openai.com/static-rsc-4/iASl6XuVFqIPqAmMhgQSbHQo4QotMdnLzms-JjndpVngvnh2OKPksdxGL5C7Ydj6Gu7bzDNxfKODBfPdR4yol0hJWWyYXt-fHeiqFFAo2q0UbNJaLMpm46R4mTkwszReBkS4P5I8mIPyTYLX1YwUW4uArHgHrnHvYBp2LrfMR3g?purpose=inline)
+![Carbuncles | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397501.jpg)
 
 **Carbuncle**: Coalescent furuncles with multiple drainage points and deeper inflammation.
 
@@ -139,7 +144,7 @@ IDSA+1
 
 ### **Discriminating Findings**
 ![[download (4).svg]]
-Clinical synthesis of the AHS and IDSA treatment pathways. Original published algorithm: [AHS Cellulitis, Adult – Emergency, Figure 1, page 6](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf?utm_source=chatgpt.com#page=6).
+Clinical synthesis of the AHS and IDSA treatment pathways. Original published algorithm: [AHS Cellulitis, Adult – Emergency, Figure 1, page 6](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf#page=6).
 
 | Finding                                | Diagnostic implication       |
 | -------------------------------------- | ---------------------------- |
@@ -228,25 +233,17 @@ Uncomplicated cellulitis is a clinical diagnosis and generally does not require 
 | Pus culture              | Abscess, recurrent infection, treatment failure               | Identifies organism and susceptibilities                                     |
 | Deep tissue culture      | Operative infection, deep diabetic foot infection             | More representative than superficial swabs                                   |
 
-Routine cultures from intact cellulitic skin are not useful.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.idsociety.org\&sz=32)
-
-IDSA
+Routine cultures from intact cellulitic skin are not useful.[^chatgpt-source-2]
 
 
 
 #### **Imaging**
 
-[Utility of POCUS in Skin and Soft Tissue Infection - Journal of Urgent Care Medicine](https://images.openai.com/static-rsc-4/YmVn9HpPC410ytDzIH3EEfh0IqN0_6Us5d7oeLxtBAe-U40RVrbCA1vpfUftUd8V8x7ed_wYiPazOXpRtkjdJl5CgkGBR1ZHOvS-1791_ssjSPsZfNN6tHhggvznZbFYNU1ipZideaYn7CVkBPBVpc9h182y--bZDmHpac1ma3g?purpose=inline)
-
-**Cellulitis — POCUS**
+![Cellulitis — POCUS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397207.webp)
 
 Subcutaneous edema separating fat lobules, producing cobblestoning.
 
-[Skin and soft tissue infections\<!-- --> - \<!-- -->Knowledge\<!-- --> @ AMBOSS](https://images.openai.com/static-rsc-4/aYEMPv19h4SGLzh8DNc1KPd7UYivsdEmxwyVyT26dWJhdhYOFQF-Nm11Um8Zluz52zxs4NoNo-18lteR4l2MU0hWiBGadZtFb6uwGxwRuaMpMJvyZE8Ew2rQxhcZrZzRlpFjwboNkp0kbE_fHz6w9uINhvlr6shI6-5qfodSuUs?purpose=inline)
-
-**Abscess — POCUS**
+![Abscess — POCUS | 300](media/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202/Skin%20and%20soft%20tissue%20infections%20%28SSTI%29%20%E2%80%94%20Alberta%20-%2020261202-1796191397263.webp)
 
 Discrete fluid collection with internal debris and possible posterior enhancement.
 
@@ -278,7 +275,7 @@ The AHS cellulitis pathway uses SIRS findings alongside clinical severity and ho
 
 **LRINEC — Laboratory Risk Indicator for Necrotizing Fasciitis**
 
-![[Pasted image 20261202000229.png]]
+![[media/Skin and soft tissue infections (SSTI) — Alberta - 20261202/Skin and soft tissue infections (SSTI) — Alberta - 20261202-1796191397282.webp]]
 
 A Canadian-led 2019 systematic review found the following diagnostic performance for NSTI:
 
@@ -292,15 +289,11 @@ A Canadian-led 2019 systematic review found the following diagnostic performance
 | LRINEC ≥6             | 68.2%       | 84.8%       |
 | LRINEC ≥8             | 40.8%       | 94.9%       |
 
-**LRINEC has insufficient sensitivity to safely exclude necrotizing infection.**&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
-
-PubMed
+**LRINEC has insufficient sensitivity to safely exclude necrotizing infection.**[^chatgpt-source-3]
 
 
 
-Related notes: [Clinical prediction scores and decision rules](https://clinical-prediction-scores-and-decision-rules.md?utm_source=chatgpt.com) · [Diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md?utm_source=chatgpt.com).
+Related notes: [Clinical prediction scores and decision rules](https://clinical-prediction-scores-and-decision-rules.md) · [Diagnostic test selection and interpretation](https://diagnostic-test-selection-and-interpretation.md).
 
 ## **Working Diagnosis and Initial Management**
 
@@ -318,11 +311,7 @@ The following are adult regimens assuming normal renal function unless otherwise
 | Erysipelas                        | Penicillin V | 300 mg PO QID   |
 | Significant β-lactam allergy      | Clindamycin  | 300 mg PO QID   |
 
-**Duration:** AHS recommends 5–10 days according to response; IDSA recommends an initial five-day course, extended when improvement is inadequate.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department+1
+**Duration:** AHS recommends 5–10 days according to response; IDSA recommends an initial five-day course, extended when improvement is inadequate.[^chatgpt-source-4]
 
 
 
@@ -355,11 +344,7 @@ AHS indications favouring adjunctive antibiotics include:
 - Extensive surrounding cellulitis.
 - Systemic manifestations.
 - Significant comorbidity, immunosuppression or prosthetic material.
-- Inadequate response to drainage alone.
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department
+- Inadequate response to drainage alone.[^chatgpt-source-5]
 
 | Antibiotic  | Typical adult regimen |
 | ----------- | --------------------- |
@@ -371,7 +356,7 @@ Duration is commonly 5–10 days, individualized to clinical response.
 
 The 2018 BMJ Rapid Recommendation weakly favours adding TMP-SMX or clindamycin even after uncomplicated abscess drainage, based on modest improvements in clinical outcomes.
 
-![[Pasted image 20261202000139.png]]
+![[media/Skin and soft tissue infections (SSTI) — Alberta - 20261202/Skin and soft tissue infections (SSTI) — Alberta - 20261202-1796191397210.webp]]
 
 #### **Moderate to severe SSTI requiring IV therapy**
 
@@ -409,11 +394,7 @@ The AHS adult emergency pathway identifies the following factors favouring IV tr
 - Infection adjacent to a prosthesis or implanted device.
 - Progression or persistent symptoms despite at least 48 hours of appropriate oral therapy.
 
-These findings should be interpreted alongside hemodynamic status, source control and feasibility of outpatient treatment.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://publicshare.albertahealthservices.ca\&sz=32)
-
-Emergency Department
+These findings should be interpreted alongside hemodynamic status, source control and feasibility of outpatient treatment.[^chatgpt-source-6]
 
 
 
@@ -432,7 +413,7 @@ Emergency Department
 - IDSA suggests considering prophylactic penicillin in patients experiencing 3–4 episodes annually despite management of predisposing factors.
 - For recurrent S. aureus abscesses, consider a five-day decolonization regimen with intranasal mupirocin BID, daily chlorhexidine washing and laundering of personal items; evidence is limited.
 
-Related notes: [Disease or condition study note](https://disease-or-condition-study-note.md?utm_source=chatgpt.com) · [Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md?utm_source=chatgpt.com).
+Related notes: [Disease or condition study note](https://disease-or-condition-study-note.md) · [Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md).
 
 ## **Disposition and Follow-up**
 
@@ -499,9 +480,16 @@ Immediate reassessment for rapidly progressive erythema, escalating pain, new bu
 
 | Reference                                                                                                                                                                                                                                      | Scope                                                                      |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [Alberta Health Services. Cellulitis, Adult – Emergency. Provincial Clinical Knowledge Topic, v1.0, 2017](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf?utm_source=chatgpt.com) | Alberta-specific severity assessment, antibiotic selection and disposition |
-| [Stevens et al. IDSA Practice Guidelines for Skin and Soft Tissue Infections. Clinical Infectious Diseases. 2014;59:e10–e52](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/?utm_source=chatgpt.com)             | Comprehensive SSTI diagnosis and management                                |
-| [Vermandere et al. Antibiotics after incision and drainage for uncomplicated skin abscesses. BMJ. 2018;360:k243](https://www.bmj.com/content/360/bmj.k243?utm_source=chatgpt.com)                                                              | Evidence-based adjunctive antibiotic therapy following abscess drainage    |
-| [Fernando et al. Necrotizing Soft Tissue Infection: Diagnostic Accuracy of Physical Examination, Imaging, and LRINEC Score. Ann Surg. 2019;269:58–65](https://pubmed.ncbi.nlm.nih.gov/29672405/?utm_source=chatgpt.com)                        | Diagnostic accuracy of NSTI investigations                                 |
+| [Alberta Health Services. Cellulitis, Adult – Emergency. Provincial Clinical Knowledge Topic, v1.0, 2017](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/klink/et-klink-ckv-cellulitis-adult.pdf) | Alberta-specific severity assessment, antibiotic selection and disposition |
+| [Stevens et al. IDSA Practice Guidelines for Skin and Soft Tissue Infections. Clinical Infectious Diseases. 2014;59:e10–e52](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/)             | Comprehensive SSTI diagnosis and management                                |
+| [Vermandere et al. Antibiotics after incision and drainage for uncomplicated skin abscesses. BMJ. 2018;360:k243](https://www.bmj.com/content/360/bmj.k243)                                                              | Evidence-based adjunctive antibiotic therapy following abscess drainage    |
+| [Fernando et al. Necrotizing Soft Tissue Infection: Diagnostic Accuracy of Physical Examination, Imaging, and LRINEC Score. Ann Surg. 2019;269:58–65](https://pubmed.ncbi.nlm.nih.gov/29672405/)                        | Diagnostic accuracy of NSTI investigations                                 |
 
 **Alberta prescribing note:** The publicly accessible AHS provincial pathway verified for this note is version 1.0 from 2017. A newer internal Connect Care order set or current Bugs & Drugs recommendation was not independently verified. IV dosing should therefore be cross-checked against current institutional guidance. The scope is predominantly adult SSTI; pediatric infections, burns, diabetic foot infections and postoperative infections require dedicated pathways. The clinical photographs are illustrative visual references rather than individually verified published figures.
+
+[^chatgpt-source-1]: [IDSA](<https://www.idsociety.org/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-2]: [IDSA](<https://www.idsociety.org/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-3]: [PubMed](<https://pubmed.ncbi.nlm.nih.gov/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-4]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-5]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-6]: [Emergency Department](<https://publicshare.albertahealthservices.ca/>) Publisher homepage. Article URL unavailable in the paste.
