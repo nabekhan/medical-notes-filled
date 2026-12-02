@@ -278,57 +278,7 @@ The AHS cellulitis pathway uses SIRS findings alongside clinical severity and ho
 
 **LRINEC — Laboratory Risk Indicator for Necrotizing Fasciitis**
 
-### **LRINEC calculator**
-
-CRP (mg/L)
-
-<150
-
-≥150
-
-WBC (×10⁹/L)
-
-<15
-
-15–25
-
-\>25
-
-Hemoglobin (g/L)
-
-\>135
-
-110–135
-
-<110
-
-Sodium (mmol/L)
-
-≥135
-
-<135
-
-Creatinine (µmol/L)
-
-≤141
-
-\>141
-
-Glucose (mmol/L)
-
-≤10
-
-\>10
-
-LRINEC score
-
-# **— / 13**
-
-Select all six laboratory values
-
-Reset
-
-Not a rule-out instrument. Surgical consultation is determined by clinical suspicion, not the calculated score.
+![[Pasted image 20261202000229.png]]
 
 A Canadian-led 2019 systematic review found the following diagnostic performance for NSTI:
 
