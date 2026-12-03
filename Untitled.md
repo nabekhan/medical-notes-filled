@@ -73,15 +73,7 @@ Canadian Paediatric Society+2
 
 #### **Reported childhood ADHD prevalence in Canada**
 
-Ages 1–17 years, 2019 and 2023
-
-2019
-
-6.7%
-
-2023
-
-8.4%
+![[Pasted image 20261203100123.png]]
 
 Source: Public Health Agency of Canada, childhood chronic condition surveillance.&#x20;
 
