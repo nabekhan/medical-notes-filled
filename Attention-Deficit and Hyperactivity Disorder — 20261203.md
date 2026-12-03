@@ -1,23 +1,17 @@
-\---\
-aliases:\
-&#x20; \- ADHD\
-&#x20; \- Attention-deficit/hyperactivity disorder\
-&#x20; \- Attention deficit disorder (ADD)\
-tags:\
-&#x20; \- psychiatry\
-&#x20; \- pediatrics\
-&#x20; \- neurodevelopmental-disorders\
-&#x20; \- primary-care\
-&#x20; \- alberta\
-\---
+---
+aliases:
+  - ADHD
+  - Attention-deficit/hyperactivity disorder
+  - Attention deficit disorder (ADD)
+tags:
+  - psychiatry
+  - pediatrics
+  - neurodevelopmental-disorders
+  - primary-care
+  - alberta
+---
 
-# **Attention-Deficit and Hyperactivity Disorder**
-
-**Clinical takeaway:** ADHD is a clinical diagnosis requiring developmentally inappropriate inattention and/or hyperactivity-impulsivity beginning in childhood, occurring across multiple settings and impairing function. Long-acting psychostimulants are first-line pharmacotherapy for most school-aged children, adolescents and adults, alongside psychosocial interventions.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://cps.ca\&sz=32)
-
-Canadian Paediatric Society+2
+**Clinical takeaway:** ADHD is a clinical diagnosis requiring developmentally inappropriate inattention and/or hyperactivity-impulsivity beginning in childhood, occurring across multiple settings and impairing function. Long-acting psychostimulants are first-line pharmacotherapy for most school-aged children, adolescents and adults, alongside psychosocial interventions.[^chatgpt-source-1]
 
 
 
@@ -42,11 +36,7 @@ Canadian Paediatric Society+2
 - **Neurodevelopmental:** Altered development and regulation of neural networks involved in attention, executive functioning and behavioural inhibition.
 - **Prenatal and perinatal:** Prematurity, low birth weight and certain prenatal exposures are associated with increased risk.
 - **Environmental:** Genetic susceptibility interacts with environmental and developmental factors.
-- Poor parenting, excessive sugar consumption and insufficient discipline are not established primary causes of ADHD.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
-
-  ScienceDirect+2
+- Poor parenting, excessive sugar consumption and insufficient discipline are not established primary causes of ADHD.[^chatgpt-source-2]
 
 
 
@@ -73,13 +63,9 @@ Canadian Paediatric Society+2
 
 #### **Reported childhood ADHD prevalence in Canada**
 
-![[Pasted image 20261203100123.png]]
+![[media/Attention-Deficit and Hyperactivity Disorder — 20261203/Attention-Deficit and Hyperactivity Disorder — 20261203-1796314288862.webp]]
 
-Source: Public Health Agency of Canada, childhood chronic condition surveillance.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://health-infobase.canada.ca\&sz=32)
-
-Canada.ca
+Source: Public Health Agency of Canada, childhood chronic condition surveillance.[^chatgpt-source-3]
 
 The 2026 World Federation of ADHD consensus statement reports the following estimated worldwide epidemiological prevalence:
 
@@ -92,11 +78,7 @@ The 2026 World Federation of ADHD consensus statement reports the following esti
 
 - Boys are diagnosed more frequently during childhood.
 - Girls and women are more likely to be underdiagnosed, particularly when hyperactivity and disruptive behaviours are less prominent.
-- Recorded prevalence varies with diagnostic practices, access to assessment and population characteristics.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
-
-  ScienceDirect
+- Recorded prevalence varies with diagnostic practices, access to assessment and population characteristics.[^chatgpt-source-4]
 
 
 
@@ -181,11 +163,7 @@ All of the following must be satisfied:
 | Developmental appropriateness    | Symptoms exceed what is expected for developmental age                        |
 | Exclusion                        | Symptoms are not better explained by another psychiatric or medical condition |
 
-A combined presentation requires meeting the symptom threshold in both domains.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.cdc.gov\&sz=32)
-
-CDC+2
+A combined presentation requires meeting the symptom threshold in both domains.[^chatgpt-source-5]
 
 
 
@@ -286,11 +264,7 @@ Routine universal screening of asymptomatic individuals is not recommended. Use 
 - Four or more responses falling within the instrument's designated positive-response categories warrant further assessment.
 - Positive results may occur with depression, anxiety, sleep disorders and substance use disorders.
 
-**Clinical resource:** [CADDRA screening and assessment questionnaires](https://www.caddra.ca/etoolkit-forms/?utm_source=chatgpt.com).&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
-
-CADDRA+1
+**Clinical resource:** [CADDRA screening and assessment questionnaires](https://www.caddra.ca/etoolkit-forms/).[^chatgpt-source-6]
 
 
 
@@ -352,11 +326,7 @@ ADHD is a clinical diagnosis. Routine laboratory investigations, neuroimaging, E
 | Psychoeducational assessment | Suspected learning disorder or intellectual disability                                                  |
 | Brain MRI                    | Focal neurological findings, progressive cognitive decline or atypical presentation                     |
 
-**Routine ECG screening is not recommended** before stimulant initiation in individuals without concerning cardiovascular history or examination findings.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://cps.ca\&sz=32)
-
-Canadian Paediatric Society+1
+**Routine ECG screening is not recommended** before stimulant initiation in individuals without concerning cardiovascular history or examination findings.[^chatgpt-source-7]
 
 
 
@@ -372,13 +342,9 @@ Canadian Paediatric Society+1
 
 ### **ADHD treatment algorithm**
 
-![[Pasted image 20261203100059.png]]
+![[media/Attention-Deficit and Hyperactivity Disorder — 20261203/Attention-Deficit and Hyperactivity Disorder — 20261203-1796314288957.webp]]
 
-Clinical synthesis based on CPS pediatric treatment recommendations and CADDRA pharmacotherapy guidance.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://cps.ca\&sz=32)
-
-Canadian Paediatric Society+2
+Clinical synthesis based on CPS pediatric treatment recommendations and CADDRA pharmacotherapy guidance.[^chatgpt-source-8]
 
 **Urgent escalation**
 
@@ -402,7 +368,7 @@ Secondary prevention focuses on:
 
 ### **Nonpharmacologic Treatment**
 
-[Non-drug treatment and therapy](https://non-drug-treatment-and-therapy.md?utm_source=chatgpt.com)
+[Non-drug treatment and therapy](https://non-drug-treatment-and-therapy.md)
 
 | Intervention                             | Indication and purpose                                                                        |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -441,11 +407,7 @@ Secondary prevention focuses on:
 | Adults                                    | Long-acting methylphenidate or amphetamine                                                                       |
 | Stimulant intolerance or contraindication | Atomoxetine; guanfacine XR particularly in pediatric populations                                                 |
 
-CADDRA classifies age-approved, long-acting stimulants from either class as first-line. NICE preferentially recommends methylphenidate initially in children, while allowing methylphenidate or lisdexamfetamine in adults.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
-
-caddra.ca+1
+CADDRA classifies age-approved, long-acting stimulants from either class as first-line. NICE preferentially recommends methylphenidate initially in children, while allowing methylphenidate or lisdexamfetamine in adults.[^chatgpt-source-9]
 
 
 
@@ -469,24 +431,16 @@ Long-acting formulations are generally preferred because of improved adherence, 
 | Mixed amphetamine salts XR (Adderall XR) | 5–10 mg AM    | +5–10 mg weekly         | Age-dependent, 20–30 mg       | 12 h     |
 | Methylphenidate IR (Ritalin)             | 5 mg BID–TID  | +5–10 mg weekly         | 60 mg                         | 3–4 h    |
 
-\\\*Doses reflect the Canadian product-monograph-based CADDRA medication chart, May 2026. Immediate-release methylphenidate is generally second-line or adjunctive rather than preferred initial therapy.
+\*Doses reflect the Canadian product-monograph-based CADDRA medication chart, May 2026. Immediate-release methylphenidate is generally second-line or adjunctive rather than preferred initial therapy.
 
-**Canadian prescribing distinction:** Lisdexamfetamine 70 mg capsules are available, but CADDRA identifies 70 mg/day as off-label for ADHD treatment in Canada. Do not automatically apply American dosing limits.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
-
-caddra.ca
+**Canadian prescribing distinction:** Lisdexamfetamine 70 mg capsules are available, but CADDRA identifies 70 mg/day as off-label for ADHD treatment in Canada. Do not automatically apply American dosing limits.[^chatgpt-source-10]
 
 
 
 #### **Approximate stimulant duration of action**
 
-![[Pasted image 20261203100024.png]]
-Approximate therapeutic duration; individual clinical response varies. Source: CADDRA, May 2026.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
-
-caddra.ca
+![[media/Attention-Deficit and Hyperactivity Disorder — 20261203/Attention-Deficit and Hyperactivity Disorder — 20261203-1796314288872.webp]]
+Approximate therapeutic duration; individual clinical response varies. Source: CADDRA, May 2026.[^chatgpt-source-11]
 
 #### **Second-line: Nonstimulants**
 
@@ -497,11 +451,7 @@ caddra.ca
 | Bupropion XL  | Commonly 150 mg daily in adults          | Often 300 mg daily                                                                                            | Off-label; consider comorbid depression; avoid with seizure or eating disorders                  |
 | Clonidine     | Individualized                           | Specialist-directed titration                                                                                 | Off-label; may be considered in selected patients with hyperactivity, tics or sleep difficulties |
 
-Guanfacine XR is approved for pediatric ADHD in Canada; adult use is off-label. The pediatric maximum when combined with a stimulant is 4 mg/day in the CADDRA chart.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
-
-caddra.ca+1
+Guanfacine XR is approved for pediatric ADHD in Canada; adult use is off-label. The pediatric maximum when combined with a stimulant is 4 mg/day in the CADDRA chart.[^chatgpt-source-12]
 
 
 
@@ -583,20 +533,16 @@ caddra.ca+1
 | Public medication coverage         | Verify the Alberta Drug Benefit List and applicable Special Authorization criteria        |
 | Specialist referral                | Use the Alberta Referral Directory for age-appropriate services and referral requirements |
 
-Alberta's Type 2 classification includes immediate-release and extended-release methylphenidate, dextroamphetamine, lisdexamfetamine and mixed amphetamine salts.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://abpharmacy.ca\&sz=32)
-
-Alberta College of Pharmacy+1
+Alberta's Type 2 classification includes immediate-release and extended-release methylphenidate, dextroamphetamine, lisdexamfetamine and mixed amphetamine salts.[^chatgpt-source-13]
 
 
 
 Clinical resources:
 
-- [Alberta Drug Benefit List](https://www.ab.bluecross.ca/dbl/publications.php?utm_source=chatgpt.com)
-- [TPP Alberta medication lists](https://www.tppalberta.ca/medication-lists?utm_source=chatgpt.com)
-- [Alberta Referral Directory](https://www.albertahealthservices.ca/info/page14282.aspx?utm_source=chatgpt.com)
-- [CADDRA provincial formulary overview](https://www.caddra.ca/provincial-and-federal-public-formulary-overview/?utm_source=chatgpt.com)
+- [Alberta Drug Benefit List](https://www.ab.bluecross.ca/dbl/publications.php)
+- [TPP Alberta medication lists](https://www.tppalberta.ca/medication-lists)
+- [Alberta Referral Directory](https://www.albertahealthservices.ca/info/page14282.aspx)
+- [CADDRA provincial formulary overview](https://www.caddra.ca/provincial-and-federal-public-formulary-overview/)
 
 ### **Procedures and Surgery**
 
@@ -615,7 +561,7 @@ Uncomplicated ADHD can generally be assessed and managed in primary care by clin
 
 ## **Follow-up and Monitoring**
 
-[Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md?utm_source=chatgpt.com)
+[Step-by-step clinical care pathway](https://step-by-step-clinical-care-pathway.md)
 
 | Timing                           | Assessment                                                                                                         |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -638,11 +584,7 @@ Uncomplicated ADHD can generally be assessed and managed in primary care by clin
 | Sleep and appetite                         | Every clinical review                                            |
 | Misuse and diversion risk                  | Periodically and when clinically indicated                       |
 
-The detailed anthropometric monitoring intervals above are derived from NICE NG87 and supplement Canadian guidance.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.nice.org.uk\&sz=32)
-
-NICE+2
+The detailed anthropometric monitoring intervals above are derived from NICE NG87 and supplement Canadian guidance.[^chatgpt-source-14]
 
 
 
@@ -655,11 +597,7 @@ NICE+2
 - Emergence of mania, psychosis or suicidal ideation.
 - Medication misuse or diversion.
 
-NICE recommends dose reduction and medical referral for sustained resting tachycardia exceeding 120 bpm, arrhythmia, or clinically significant systolic blood pressure elevation documented on two occasions.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.nice.org.uk\&sz=32)
-
-NICE
+NICE recommends dose reduction and medical referral for sustained resting tachycardia exceeding 120 bpm, arrhythmia, or clinically significant systolic blood pressure elevation documented on two occasions.[^chatgpt-source-15]
 
 
 
@@ -695,11 +633,7 @@ NICE
 | Interpersonal   | Relationship difficulties and family conflict                   |
 | Financial       | Impulsive spending and difficulty managing obligations          |
 
-The 2026 World Federation consensus update documents substantial functional morbidity across the lifespan, including elevated risks of injury, self-harm and adverse educational and occupational outcomes.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
-
-ScienceDirect
+The 2026 World Federation consensus update documents substantial functional morbidity across the lifespan, including elevated risks of injury, self-harm and adverse educational and occupational outcomes.[^chatgpt-source-16]
 
 
 
@@ -729,17 +663,34 @@ ScienceDirect
 
 | Source                                                                                                                                                                                            | Version and clinical scope                                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [CADDRA — Canadian ADHD Practice Guidelines](https://www.caddra.ca/canadian-adhd-practice-guidelines/?utm_source=chatgpt.com)                                                                     | Edition 4.1, January 2020; Canadian lifespan assessment and management guidelines      |
-| [CADDRA — Guide to ADHD Pharmacological Treatments in Canada](https://www.caddra.ca/wp-content/uploads/CADDRA_ADHD-Medication-Chart_EN_FINAL.pdf?utm_source=chatgpt.com)                          | May 2026; Canadian medication selection, dosing and titration                          |
-| [Canadian Paediatric Society — ADHD Part 1: Etiology, Diagnosis and Comorbidity](https://cps.ca/en/documents/position/adhd-etiology-diagnosis-and-comorbidity?utm_source=chatgpt.com)             | 2018; reaffirmed January 2024                                                          |
-| [Canadian Paediatric Society — ADHD Part 2: Treatment](https://cps.ca/en/documents/position/adhd-2-treatment?utm_source=chatgpt.com)                                                              | 2018; reaffirmed January 2024                                                          |
-| [CAMH — Adult ADHD Diagnosis](https://camh.ca/en/professionals/treating-conditions-and-disorders/adult-adhd/adult-adhd---diagnosis?utm_source=chatgpt.com)                                        | Canadian adult primary care                                                            |
-| [CAMH — Adult ADHD Pharmacotherapy](https://www.camh.ca/en/professionals/treating-conditions-and-disorders/adult-adhd/adult-adhd---treatment/adult-adhd---pharmacotherapy?utm_source=chatgpt.com) | Canadian adult pharmacotherapy                                                         |
-| [DSM-5-TR diagnostic criteria — CDC clinical summary](https://www.cdc.gov/adhd/hcp/treatment-recommendations/?utm_source=chatgpt.com)                                                             | DSM-5-TR, 2022                                                                         |
+| [CADDRA — Canadian ADHD Practice Guidelines](https://www.caddra.ca/canadian-adhd-practice-guidelines/)                                                                     | Edition 4.1, January 2020; Canadian lifespan assessment and management guidelines      |
+| [CADDRA — Guide to ADHD Pharmacological Treatments in Canada](https://www.caddra.ca/wp-content/uploads/CADDRA_ADHD-Medication-Chart_EN_FINAL.pdf)                          | May 2026; Canadian medication selection, dosing and titration                          |
+| [Canadian Paediatric Society — ADHD Part 1: Etiology, Diagnosis and Comorbidity](https://cps.ca/en/documents/position/adhd-etiology-diagnosis-and-comorbidity)             | 2018; reaffirmed January 2024                                                          |
+| [Canadian Paediatric Society — ADHD Part 2: Treatment](https://cps.ca/en/documents/position/adhd-2-treatment)                                                              | 2018; reaffirmed January 2024                                                          |
+| [CAMH — Adult ADHD Diagnosis](https://camh.ca/en/professionals/treating-conditions-and-disorders/adult-adhd/adult-adhd---diagnosis)                                        | Canadian adult primary care                                                            |
+| [CAMH — Adult ADHD Pharmacotherapy](https://www.camh.ca/en/professionals/treating-conditions-and-disorders/adult-adhd/adult-adhd---treatment/adult-adhd---pharmacotherapy) | Canadian adult pharmacotherapy                                                         |
+| [DSM-5-TR diagnostic criteria — CDC clinical summary](https://www.cdc.gov/adhd/hcp/treatment-recommendations/)                                                             | DSM-5-TR, 2022                                                                         |
 | [NICE NG87 — ADHD: Diagnosis and Management](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)                                                                                       | 2018, amended 2019; supplementary UK guidance                                          |
-| [World Federation of ADHD International Consensus Statement](https://pubmed.ncbi.nlm.nih.gov/43044899/?utm_source=chatgpt.com)                                                                    | November 2026 update; epidemiology, etiology, clinical outcomes and treatment evidence |
-| [Public Health Agency of Canada — Childhood Chronic Condition Prevalence](https://health-infobase.canada.ca/chronic-conditions/childhood/prevalence.html?utm_source=chatgpt.com)                  | Canadian surveillance data, 2019–2023                                                  |
-| [Alberta College of Pharmacy — TPP Alberta](https://abpharmacy.ca/regulated-members/practice-resources/other-practice-resources/tpp-alberta/?utm_source=chatgpt.com)                              | Provincial controlled medication prescribing requirements                              |
-| [MyHealth Alberta — ADHD](https://myhealth.alberta.ca/Health/pages/conditions.aspx?Hwid=hw166083\&utm_source=chatgpt.com)                                                                         | Provincial patient education and management resources                                  |
+| [World Federation of ADHD International Consensus Statement](https://pubmed.ncbi.nlm.nih.gov/43044899/)                                                                    | November 2026 update; epidemiology, etiology, clinical outcomes and treatment evidence |
+| [Public Health Agency of Canada — Childhood Chronic Condition Prevalence](https://health-infobase.canada.ca/chronic-conditions/childhood/prevalence.html)                  | Canadian surveillance data, 2019–2023                                                  |
+| [Alberta College of Pharmacy — TPP Alberta](https://abpharmacy.ca/regulated-members/practice-resources/other-practice-resources/tpp-alberta/)                              | Provincial controlled medication prescribing requirements                              |
+| [MyHealth Alberta — ADHD](https://myhealth.alberta.ca/Health/pages/conditions.aspx?Hwid=hw166083)                                                                         | Provincial patient education and management resources                                  |
 
 **Scope and limitations:** This note covers ADHD across the lifespan, emphasizing Alberta primary care. Medication dosing is based primarily on the May 2026 CADDRA medication chart rather than independent inspection of every manufacturer's latest monograph. Individual Alberta drug coverage criteria should be confirmed at prescribing.
+
+[^chatgpt-source-1]: [Canadian Paediatric Society](<https://cps.ca/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-2]: [ScienceDirect](<https://www.sciencedirect.com/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-3]: [Canada.ca](<https://health-infobase.canada.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-4]: [ScienceDirect](<https://www.sciencedirect.com/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-5]: [CDC](<https://www.cdc.gov/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-6]: [CADDRA](<https://www.caddra.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-7]: [Canadian Paediatric Society](<https://cps.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-8]: [Canadian Paediatric Society](<https://cps.ca/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-9]: [caddra.ca](<https://www.caddra.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-10]: [caddra.ca](<https://www.caddra.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-11]: [caddra.ca](<https://www.caddra.ca/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-12]: [caddra.ca](<https://www.caddra.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-13]: [Alberta College of Pharmacy](<https://abpharmacy.ca/>) Publisher homepage. Article URL unavailable in the paste. 1 additional source was listed without URLs.
+[^chatgpt-source-14]: [NICE](<https://www.nice.org.uk/>) Publisher homepage. Article URL unavailable in the paste. 2 additional sources were listed without URLs.
+[^chatgpt-source-15]: [NICE](<https://www.nice.org.uk/>) Publisher homepage. Article URL unavailable in the paste.
+[^chatgpt-source-16]: [ScienceDirect](<https://www.sciencedirect.com/>) Publisher homepage. Article URL unavailable in the paste.
