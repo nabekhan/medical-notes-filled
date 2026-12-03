@@ -304,7 +304,7 @@ All values are in mmHg. Either the systolic or diastolic threshold may establish
 
 ### **Office versus out-of-office findings**
 
-![Office versus out-of-office findings](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796329627980.svg)
+![Office versus out-of-office findings| 500](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796329627980.svg)
 
 Diagnostic phenotypes using the 2025 Canadian adult thresholds.
 
