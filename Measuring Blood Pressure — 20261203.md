@@ -304,7 +304,7 @@ All values are in mmHg. Either the systolic or diastolic threshold may establish
 
 ### **Office versus out-of-office findings**
 
-![Office versus out-of-office findings| 500](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796329627980.svg)
+![Office versus out-of-office findings](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796329627980.svg)
 
 Diagnostic phenotypes using the 2025 Canadian adult thresholds.
 
@@ -342,7 +342,7 @@ The MAP approximation is most reliable at ordinary resting heart rates and becom
 
 #### **Effect of incorrect arm positioning on measured BP**
 
-![Effect of incorrect arm positioning on measured BP | 5](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796338020838.svg)
+![Effect of incorrect arm positioning on measured BP | 600](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796338020838.svg)
 
 Mean measurement error relative to an appropriately supported arm at heart level. ARMS randomized crossover trial, 2024, n=133.[^chatgpt-source-13]
 
