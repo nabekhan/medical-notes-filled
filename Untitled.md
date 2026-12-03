@@ -517,32 +517,7 @@ caddra.ca
 
 #### **Approximate stimulant duration of action**
 
-Methylphenidate IR
-
-3–4 h
-
-Biphentin
-
-10–12 h
-
-Concerta
-
-12 h
-
-Adderall XR
-
-12 h
-
-Vyvanse
-
-13–14 h
-
-Foquest
-
-13–16 h
-
-0 h4 h8 h12 h16 h
-
+![[Pasted image 20261203100024.png]]
 Approximate therapeutic duration; individual clinical response varies. Source: CADDRA, May 2026.&#x20;
 
 [image](https://www.google.com/s2/favicons?domain=https://www.caddra.ca\&sz=32)
