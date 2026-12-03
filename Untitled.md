@@ -380,35 +380,7 @@ Canadian Paediatric Society+1
 
 ### **ADHD treatment algorithm**
 
-**Confirmed ADHD**
-
-Document impairment, comorbidities and baseline measurements
-
-**Age 4–5 years**
-
-Parent training and behavioural interventions first
-
-Specialist assessment if severe impairment persists
-
-**Age ≥6 years and adults**
-
-Psychosocial interventions plus long-acting stimulant when indicated
-
-Methylphenidate or amphetamine class
-
-**Reassess during titration**
-
-Symptoms, functioning, duration of effect and adverse effects
-
-Adequate response
-
-Continue effective dose and monitor regularly
-
-Inadequate response
-
-Optimize dose, formulation or switch stimulant class
-
-Consider nonstimulant treatment or specialist referral
+![[Pasted image 20261203100059.png]]
 
 Clinical synthesis based on CPS pediatric treatment recommendations and CADDRA pharmacotherapy guidance.&#x20;
 
