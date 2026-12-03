@@ -342,21 +342,7 @@ The MAP approximation is most reliable at ordinary resting heart rates and becom
 
 #### **Effect of incorrect arm positioning on measured BP**
 
-Systolic
-
-Diastolic
-
-**Supported on lap**
-
-+3.9 mmHg
-
-+4.0 mmHg
-
-**Unsupported at side**
-
-+6.5 mmHg
-
-+4.4 mmHg
+![Effect of incorrect arm positioning on measured BP](media/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203/Measuring%20Blood%20Pressure%20%E2%80%94%2020261203-1796338020838.svg)
 
 Mean measurement error relative to an appropriately supported arm at heart level. ARMS randomized crossover trial, 2024, n=133.[^chatgpt-source-13]
 
