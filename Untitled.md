@@ -11,7 +11,7 @@ tags:\
 &#x20; \- alberta\
 \---
 
-# **Attention-Deficit and Hyperactivity Disorder (ADHD)**
+# **Attention-Deficit/Hyperactivity Disorder (ADHD)**
 
 **Clinical takeaway:** ADHD is a clinical diagnosis requiring developmentally inappropriate inattention and/or hyperactivity-impulsivity beginning in childhood, occurring across multiple settings and impairing function. Long-acting psychostimulants are first-line pharmacotherapy for most school-aged children, adolescents and adults, alongside psychosocial interventions.&#x20;
 
