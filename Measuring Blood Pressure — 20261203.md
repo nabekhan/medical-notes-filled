@@ -229,7 +229,7 @@ Supine-to-standing measurement is generally more sensitive than seated-to-standi
 | Diastolic BP (mmHg) | 85 | 72 | −13 |
 | Heart rate (bpm) | 70 | 78 | +8 |
 
-**Meets standard orthostatic hypotension BP criteria** ΔHR / ΔSBP: 0.32 bpm/mmHg.Blunted compensatory tachycardia suggests possible neurogenic orthostatic hypotension.
+**Meets standard orthostatic hypotension BP criteria.** ΔHR / ΔSBP: 0.32 bpm/mmHg. Blunted compensatory tachycardia suggests possible neurogenic orthostatic hypotension.
 
 Assumes measurements within three minutes of standing. Heart rate interpretation is limited by beta-blockers, arrhythmias, pacemakers and other chronotropic abnormalities.
 
@@ -332,9 +332,9 @@ Out-of-office measurement improves diagnostic specificity and predicts cardiovas
 
 **Pulse pressure and mean arterial pressure**
 
-PP=SBP−DBPPP=SBP-DBP
+$$PP = SBP - DBP$$
 
-MAP≈DBP+PP3MAP\approx DBP+\frac{PP}{3}
+$$MAP \approx DBP + \frac{PP}{3}$$
 
 The MAP approximation is most reliable at ordinary resting heart rates and becomes less accurate with substantial tachycardia or abnormal arterial waveforms.
 
@@ -422,23 +422,12 @@ Record:
 
 **Standardized office BP**
 
-Validated automated device; average of three readings
+Use a validated automated device and average three readings.
 
-Below 130/80 mmHg
-
-Routine surveillance
-
-Consider out-of-office monitoring if masked hypertension is suspected.
-
-≥130/80 mmHg
-
-Confirm with HBPM or daytime ABPM
-
-Repeat standardized office measurements if unavailable.
-
-**Out-of-office BP ≥130/80:** Hypertension
-
-**Below 130/80:** White-coat hypertension
+- **Below 130/80 mmHg.** Continue routine surveillance. Consider out-of-office monitoring if masked hypertension is suspected.
+- **≥130/80 mmHg.** Confirm with HBPM or daytime ABPM. Repeat standardized office measurements if neither is available.
+  - **Out-of-office BP ≥130/80 mmHg.** Hypertension.
+  - **Out-of-office BP below 130/80 mmHg.** White-coat hypertension.
 
 Adapted from the Hypertension Canada 2025 diagnostic algorithm. Acute hemodynamic instability or suspected target-organ injury requires immediate assessment rather than routine outpatient confirmation.[^chatgpt-source-16]
 
