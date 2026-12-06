@@ -182,125 +182,13 @@ Diagnosis requires a compatible molecular diagnosis **or at least 5 of the follo
 
 #### **HScore — Adult secondary HLH**
 
-## **HScore calculator**
+##### **HScore calculator**
 
 Fardet et al., 2014 · Adult reactive HLH
 
-Underlying immunosuppression
+![HScore calculator](media/Hemophagocytic%20lymphohistiocytosis%20%E2%80%94%2020261206/Hemophagocytic%20lymphohistiocytosis%20%E2%80%94%2020261206-1796568905375.svg)
 
-Absent
-
-+0
-
-Present
-
-+18
-
-Temperature
-
-<38.4°C
-
-+0
-
-38.4–39.4°C
-
-+33
-
->39.4°C
-
-+49
-
-Organomegaly
-
-Absent
-
-+0
-
-Hepatomegaly or splenomegaly
-
-+23
-
-Both
-
-+38
-
-Number of cytopenic lineages
-
-0–1
-
-+0
-
-2
-
-+24
-
-3
-
-+34
-
-Ferritin (µg/L)
-
-<2,000
-
-+0
-
-2,000–6,000
-
-+35
-
->6,000
-
-+50
-
-Triglycerides (mmol/L)
-
-<1.5
-
-+0
-
-1.5–4.0
-
-+44
-
->4.0
-
-+64
-
-Fibrinogen (g/L)
-
->2.5
-
-+0
-
-≤2.5
-
-+30
-
-AST (U/L)
-
-<30
-
-+0
-
-≥30
-
-+19
-
-Bone marrow hemophagocytosis
-
-Absent
-
-+0
-
-Present
-
-+35
-
-Partial HScore
-
-# **0** **/ 337**
-
-0 of 9 parameters entered. Complete all parameters before interpreting.HScore cytopenia thresholds: hemoglobin ≤92 g/L, leukocytes ≤5 × 10⁹/L and platelets ≤110 × 10⁹/L. These differ from HLH-2004.
+HScore cytopenia thresholds: hemoglobin ≤92 g/L, leukocytes ≤5 × 10⁹/L and platelets ≤110 × 10⁹/L. These differ from HLH-2004.
 
 **Alberta-specific external validation:** A retrospective study involving 916 hospitalized adults in Alberta reported the following diagnostic performance.[^chatgpt-source-7]
 
