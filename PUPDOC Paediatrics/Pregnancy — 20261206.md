@@ -595,35 +595,7 @@ RhIg does not treat established anti-D alloimmunization.[^chatgpt-source-13]
 
 #### **Recommended gestational weight gain**
 
-For singleton pregnancies, according to prepregnancy BMI:
-
-Total recommended weight gain (kg)
-
-**Underweight**
-
-BMI below 18.5
-
-12.5–18 kg
-
-**Normal weight**
-
-BMI 18.5–24.9
-
-11.5–16 kg
-
-**Overweight**
-
-BMI 25–29.9
-
-7–11.5 kg
-
-**Obesity**
-
-BMI ≥30
-
-5–9 kg
-
-0 kg5 kg10 kg15 kg20 kg
+![Total gestational weight gain for singleton pregnancy | 620](../media/Pregnancy%20%E2%80%94%2020261206/gestational-weight-gain.svg)
 
 Source: Health Canada, Prenatal Nutrition Guidelines for Health Professionals.[^chatgpt-source-15]
 
