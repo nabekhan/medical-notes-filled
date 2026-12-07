@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 298" width="760" height="298" role="img" aria-labelledby="title desc">
+<title id="title">Diagnostic performance of ultrasound findings</title>
+<desc id="desc">Whirlpool sign: Sensitivity 65%, Specificity 91%. Reduced or absent Doppler flow: Sensitivity 53%, Specificity 95%</desc>
+<rect width="760" height="298" rx="8" fill="#202226"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#eef2f7">
+<text x="24" y="33" font-size="21" font-weight="700">Diagnostic performance of ultrasound findings</text>
+<rect x="24" y="55" width="13" height="13" rx="2" fill="#82b7fa"/><text x="46" y="67">Sensitivity</text>
+<rect x="274" y="55" width="13" height="13" rx="2" fill="#ed9a76"/><text x="296" y="67">Specificity</text>
+<text x="24" y="105" font-weight="650">Whirlpool sign</text>
+<rect x="24" y="115" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="115" width="367.25" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="127">65%</text>
+<rect x="24" y="139" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="139" width="514.15" height="12" rx="3" fill="#ed9a76"/>
+<text x="608" y="151">91%</text>
+<text x="24" y="195" font-weight="650">Reduced or absent Doppler flow</text>
+<rect x="24" y="205" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="205" width="299.45" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="217">53%</text>
+<rect x="24" y="229" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="229" width="536.75" height="12" rx="3" fill="#ed9a76"/>
+<text x="608" y="241">95%</text>
+<text x="24.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">0%</text>
+<text x="137.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">20%</text>
+<text x="250.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">40%</text>
+<text x="363.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">60%</text>
+<text x="476.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">80%</text>
+<text x="589.0" y="279" font-size="13" text-anchor="middle" fill="#c2ccda">100%</text>
+</g></svg>
