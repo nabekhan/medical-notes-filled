@@ -1,6 +1,11 @@
 ---
 aliases:
-  - "[Functional abdominal pain disorder, FAPD, FAP-NOS, Abdominal pain syndrome, Disorders of gut–brain interaction, DGBI]**"
+  - Functional abdominal pain disorder
+  - FAPD
+  - FAP-NOS
+  - Abdominal pain syndrome
+  - Disorders of gut–brain interaction
+  - DGBI
 tags:
   - pediatrics
   - gastroenterology
