@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 208" width="720" height="208" role="img" aria-labelledby="title desc">
+<title id="title">Pediatric DKA biochemical criteria</title>
+<desc id="desc">Glucose above 11 mmol/L, beta-hydroxybutyrate at least 3.0 mmol/L, and venous pH below 7.30 or bicarbonate below 18 mmol/L.</desc>
+<rect width="720" height="208" rx="8" fill="#202226"/>
+<g font-family="system-ui,sans-serif" fill="#eef2f7">
+<text x="24" y="37" font-size="22" font-weight="700">Pediatric DKA biochemical criteria</text>
+<path stroke="#485362" d="M24 57H696M24 107H696M24 149H696"/>
+<g font-size="17"><text x="24" y="86" font-weight="650">Hyperglycemia</text><text x="230" y="86">Glucose &gt;11 mmol/L</text>
+<text x="24" y="132" font-weight="650">Ketosis</text><text x="230" y="132">β-hydroxybutyrate ≥3.0 mmol/L</text>
+<text x="24" y="176" font-weight="650">Acidosis</text><text x="230" y="176">Venous pH &lt;7.30 or HCO₃⁻ &lt;18 mmol/L</text></g>
+</g></svg>
