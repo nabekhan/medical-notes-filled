@@ -429,25 +429,7 @@ Apply COG Long-Term Follow-Up Guidelines version 6.0 (2023) for exposure-specifi
 
 Five-year outcomes according to the revised 2021 COG risk classification:
 
-Five-year overall survival (OS)
-
-**Low risk**
-
-### **97.9%**
-
-Event-free survival: 90.7%
-
-**Intermediate risk**
-
-### **95.8%**
-
-Event-free survival: 85.1%
-
-**High risk**
-
-### **62.5%**
-
-Event-free survival: 51.2%
+![Five-year survival by COG risk group | 620](../media/Neuroblastoma%20%E2%80%94%2020261206/five-year-survival-by-cog-risk.svg)
 
 Source: Irwin et al., COG revised risk classification, 2021. Historical cohort outcomes rather than individual prognostic estimates.[^chatgpt-source-17]
 
