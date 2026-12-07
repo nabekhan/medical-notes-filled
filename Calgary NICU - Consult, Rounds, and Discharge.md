@@ -27,13 +27,6 @@ tags:
 - **Possible hypoxic-ischemic encephalopathy (HIE)** · After a significant perinatal event, severe acidosis, prolonged resuscitation or abnormal neurologic exam, call neonatology immediately. Record the birth time, gas and serial encephalopathy exams. Assess cooling eligibility within **6 hours of birth**. At 35 weeks, discuss directly with the tertiary team. The supplied Alberta pathway includes 35 weeks, and a later trial at 33–35 weeks found no benefit and possible harm.
 - **Possible early-onset sepsis (EOS)** · An ill infant needs prompt cultures and empiric treatment. For a well infant with risk factors, use the current GA-specific observation and workup pathway. For very preterm infants, review the delivery circumstances, including labour, membrane rupture and suspected intra-amniotic infection. Use an EOS calculator only for infants who meet the unit’s eligibility criteria.
 
-> [!note]- Calgary early-onset sepsis tables · 2018 reference
-> - **Ill infant → cultures and prompt empiric treatment.** Confirm current GA eligibility, antibiotic choice and review timing with the unit before applying the older tables.
-> - **Table for ≥34 weeks**
-> ![[media/Calgary NICU - Consult, Rounds, and Discharge/EOS at or above 34 weeks.png]]
-> - **Table for <34 weeks**
-> ![[media/Calgary NICU - Consult, Rounds, and Discharge/EOS below 34 weeks.png]]
-
 
 - **Write the admission plan** · Working diagnosis and severity, support and targets, feeds or intravenous (IV) fluids, tests and exact recheck times, escalation criteria, and family update. Start discharge planning on admission.
 
@@ -49,13 +42,87 @@ tags:
 - **Brain, temperature and care** · Check exam, head circumference trend, imaging and eye-exam dates, pain, skin and crib temperature. Invite family participation and feeding practice when safe.
 - **Close rounds** · State one priority, what changes today, who checks the response and when, the overnight call trigger, and the discharge blocker.
 
-### What comes due as the baby progresses
+### Scheduled checks
 
-- **First 1–3 days** · Recheck respiratory trajectory, glucose, temperature, bilirubin and fluid balance. Track sodium, potassium and creatinine as indicated. Reassess empiric antibiotics against cultures, exam and the unit review window. Send the Alberta newborn blood spot screen and set any repeat due to prematurity, transfusion, parenteral nutrition or specimen timing.
-- **While feeds advance** · Use the Calgary table keyed to birth weight, fetal Dopplers and severe growth restriction. Prefer expressed parent milk, then donor milk with consent when eligible. The July 2022 protocol for eligible stable infants starts at 6–12 hours and adds fortifier at 80–100 mL/kg/day. The high-risk appendix has a gap for **31+0–31+6 weeks**. For that group, use the team-confirmed schedule.
+- **First 1–3 days:** Glucose, weight/fluid balance, electrolytes, bilirubin and antibiotic review as indicated. Send Alberta newborn blood spot screen and set any repeat due to prematurity, transfusion, parenteral nutrition or specimen timing.
+- **At admission for eligible preterm infants:** Enter due dates for head ultrasound and first ROP exam. See the neurology and eyes plans for timing.
+
+## 3. Plans by system
+
+- **Write every active problem as:** risk and timing → findings today → intervention → next check/time → stop or discharge criteria.
+- **Acute deterioration:** assess airway, breathing and perfusion at the bedside. Call neonatology, support ventilation as needed, and check glucose and temperature.
+
+### Respiratory
+
+- **Differential:** Early tachypnea → transient tachypnea, respiratory distress syndrome, pneumonia/sepsis, meconium aspiration. Sudden desaturation → airway/line equipment, pneumothorax. Severe or labile hypoxemia → persistent pulmonary hypertension or congenital heart disease. Recurrent pauses → apnea of prematurity, infection, metabolic disturbance, anemia or feeding discoordination.
+
+#### Transient tachypnea of the newborn (TTN)
+
+- **Risk / timing:** Term or late preterm, especially cesarean before labour. Tachypnea, grunting or mild retractions from birth or the first hours. Usually improves over **24–72 h**.
+- **Check:** Respiratory rate, work of breathing, oxygen saturation and glucose. If distress persists or support is needed, obtain chest X-ray and consider blood gas. Hyperinflation, perihilar streaking and fluid in fissures support TTN. Apply early-onset sepsis pathway when illness or perinatal risk warrants.
+- **Treat:** Oxygen to ordered targets. CPAP for sustained work of breathing or oxygen need despite initial support. Hold oral feeds with significant tachypnea, retractions or poor coordination. Use gavage if safe or IV dextrose if enteral feeding is unsafe.
+- **Daily:** Track respiratory rate, work, FiO₂ and feeding safety. Reassess after each support change. Rising FiO₂, apnea, acidosis, poor perfusion or a course persisting past 72 h → reopen differential for sepsis, air leak, pulmonary hypertension and heart disease.
+- **Stop / discharge:** Wean support as work and oxygen need improve. Demonstrate stable oxygenation and safe feeds before routine nursery care or home.
+
+#### Respiratory distress syndrome (RDS)
+
+- **Risk / timing:** Prematurity, especially lower gestational age (GA). Begins at birth, with grunting, retractions and increasing oxygen requirement. X-ray often shows low volumes, diffuse granular opacity and air bronchograms.
+- **Check:** CPAP delivery and seal, oxygen trend, gas and chest X-ray. Consider pneumonia, air leak and a hemodynamically significant ductus if the course changes.
+- **Treat:** Start CPAP if breathing spontaneously. Persistent FiO₂ around 0.30 or increasing on effective CPAP → call neonatology for early surfactant assessment. This is a review trigger, with eligibility based on current unit pathway, GA, pressure and course. For persistent apnea, exhaustion, hypoxemia or worsening acidosis despite support, prepare for intubation with the team.
+- **Daily:** Record mode/pressure, FiO₂ trend, events and gases as indicated. Reassess promptly after surfactant or setting changes. Reduce support as oxygenation and ventilation improve. Recheck position, seal and air leak before attributing a renewed oxygen rise to RDS.
+- **Stop / discharge:** Use unit wean criteria. Persistent dependence → assess evolving bronchopulmonary dysplasia (BPD).
+
+#### Apnea of prematurity
+
+- **Risk / timing:** Most common at lower GA. A pause ≥20 seconds, or shorter with bradycardia, desaturation or colour change. New events after a stable period or at term-equivalent age warrant another cause.
+- **Check:** Review the monitor trace and bedside account. Record sleep versus feeding, duration, lowest heart rate and saturation, and stimulation or ventilation needed. For new or increased events, check temperature and glucose and assess for infection, anemia and respiratory deterioration.
+- **Treat:** Stop the feed if occurring during feeding. Position airway, stimulate and ventilate if persistent. For recurrent significant prematurity-related events, a standard caffeine citrate regimen is **20 mg/kg loading**, then **5 mg/kg every 24 h starting 24 h later**. Confirm prior doses and use the unit order set for route, maintenance adjustment and escalation. Persistent events despite treatment → review cause and need for CPAP or other support.
+- **Daily:** Count significant events and interventions separately from brief self-resolved or feeding events. Check weight-based caffeine dosing and response. Recurrent feeding events → assess pacing, nipple flow and swallow safety.
+- **Stop / discharge:** Most centres trial off caffeine at **32–37 weeks postmenstrual age**, when clinically stable with significant events controlled. Write the last dose and last qualifying event. CPS suggests **5–7 days of monitoring after the last caffeine dose**, or **3–7 apnea-free days if never treated**. Use unit event criteria and revisit the countdown after a significant recurrence.
+
+#### Sudden desaturation, pneumothorax and severe hypoxemia
+
+- **Airway or equipment:** Check chest movement and delivered breaths. For an intubated infant check displacement, obstruction, pneumothorax and equipment failure. Call for help and use effective alternative ventilation if needed. Document cause and response before titrating support back down.
+- **Pneumothorax:** Abrupt oxygen rise, asymmetric air entry or shock, especially on positive pressure. If unstable with suspected tension, activate emergency decompression without waiting for imaging. If stable, confirm with bedside imaging. Follow oxygen, examination and drain status if placed.
+- **Persistent pulmonary hypertension (PPHN) / critical heart disease:** For labile or disproportionate hypoxemia, check right-hand and foot saturations, perfusion, femoral pulses, blood gas and lactate. Obtain urgent echocardiography. Optimize ventilation and circulation. Discuss inhaled nitric oxide for appropriate PPHN and prostaglandin if duct-dependent disease is suspected. Track oxygenation and perfusion after each change.
+- **Meconium aspiration:** Term/post-term, meconium exposure, distress and patchy infiltrates or hyperinflation. Support oxygenation and ventilation. Check for air leak, PPHN and concurrent infection if indicated. Track FiO₂ and gas trend before weaning.
+
+#### Evolving bronchopulmonary dysplasia
+
+- **Risk / timing:** Very preterm infant with prolonged oxygen or respiratory support. Document support at **36 weeks postmenstrual age** under the unit definition.
+- **Check / treat:** Review infection, PDA, pulmonary edema, aspiration and airway problems if support rises. Optimize lung support and nutrition. Arrange echocardiography for pulmonary hypertension when indicated.
+- **Daily / discharge:** Trend support, oxygen, work of breathing and growth. Explicitly order the next wean or trial. If oxygen is needed at home, document flow, saturation targets, caregiver training, equipment backup and respiratory follow-up.
+
+### Cardiovascular
+
+- **Differential:** Poor perfusion → sepsis, blood loss, air leak, ventricular dysfunction, duct-dependent lesion. Persistent respiratory support in a preterm infant → PDA, evolving lung disease or pulmonary hypertension.
+
+#### Shock or duct-dependent congenital heart disease
+
+- **Risk / timing:** Critical congenital heart disease can declare itself as the duct closes over the first days. Consider with cyanosis, weak femoral pulses, acidosis or poor perfusion.
+- **Check / treat:** Call neonatology. Obtain pre/postductal saturations, gas/lactate and glucose, assess urine and pulses, and get urgent echo. Investigate sepsis or bleeding in parallel. Discuss starting prostaglandin during stabilization/transport when a duct-dependent lesion is suspected. Prepare for apnea if prostaglandin is used.
+- **Daily / handoff:** Trend lactate, perfusion, urine output, support and echo findings. Document which service owns intervention and transfer timing.
+
+#### Patent ductus arteriosus (PDA)
+
+- **Risk / timing:** Very preterm. Consider when respiratory support stays high or rises, especially with hyperdynamic pulses or poor systemic perfusion. Findings alone have limited diagnostic accuracy.
+- **Check / treat:** Confirm left-to-right shunt and its significance by echo. Stable infants may be observed. If significant and symptomatic, discuss ibuprofen with neonatology and review renal function, platelets, bleeding and bowel status before therapy. Procedural closure is a specialist decision if symptoms and significant shunt persist.
+- **Daily / after:** Trend oxygen/ventilation, urine output, creatinine, feeding tolerance and perfusion. Set repeat echo timing. Document whether PDA follow-up is needed at transfer/discharge.
+
+### Feeding, growth and gastrointestinal
+
+- **Differential:** Low intake → immature oral skills, respiratory distress, low milk transfer, wrong volume or calorie delivery. Distension/emesis → dysmotility or swallowed air, NEC, spontaneous intestinal perforation or obstruction. Poor gain → inadequate delivered calories, fluid shifts or higher energy needs.
+
+#### Starting and advancing feeds
+
+- **Risk / timing:** Stable very-low-birth-weight infants and selected growth-restricted infants. Use birth weight and fetal Dopplers to select the Calgary schedule below. Stable late preterm infants following the AHS pathway start early feeds **within 30–60 min** when well.
+- **Start:** In the July 2022 Calgary preterm pathway, eligible stable infants start **6–12 h after birth**. Parent’s milk first, then pasteurized donor milk with consent if eligible. Inotropes, obstruction, ileus, perforation or NEC → separate plan. Individualize with significant heart disease or prostaglandin.
+- **Order:** Write weight, milk, fortifier, route, actual mL/feed, interval and advancement. **mL/feed = target mL/kg/day × weight in kg ÷ feeds/day.** Example: 1.2 kg at 100 mL/kg/day every 2 h = **10 mL/feed**. Count trophic milk, IV maintenance/parenteral nutrition and infusion volumes in fluid accounting.
+- **Daily:** Compare prescribed with delivered mL/kg/day. Review weight trend, abdomen, stool, emesis, urine output and electrolytes. Calgary protocol adds fortifier at **80–100 mL/kg/day** and considers line removal at **100–120 mL/kg/day** if the line has no other indication. Wean parenteral support as enteral intake rises.
+- **At goal:** If growth lags, check delivered volume, missed feeds, fortification and weight trend with dietitian before changing the plan. Write the final recipe, feeding schedule, supplements and weight follow-up.
 
 > [!note]- Calgary feeding schedules · July 2022, tables 1–8
-> - **Read the sequence starting at feeding day 1.** Each number is mL/kg/day. Advance to the listed target over 24 hours when eligible. Every regimen switches to, or starts at, feeds every 2 hours except where noted.
+> - **Read the sequence starting at feeding day 1.** Each number is mL/kg/day. Advance to the listed target over 24 hours when eligible. Feed every 2 hours except on the days marked every 4 hours.
 >
 >   **Stable infants with normal fetal Dopplers**
 > - **<600 g** · 10, 10, 20, 30, 40, 55, 70, 85, 100, 120, 140, 160. Every 4 hours on days 1–2.
@@ -74,53 +141,141 @@ tags:
 > - The standard pathway applies to physiologically stable infants. Suspected obstruction, perforation or NEC, and inotrope use require a separate plan. Congenital heart disease or prostaglandin use requires individualized feeding.
 > - Wean parenteral support with advancement. The protocol considers removal of IV access at 100–120 mL/kg/day when the line has no other ongoing indication.
 
-- **At every feed or fluid change** · Verify the dosing weight and interval. **mL/kg/day = mL/feed × feeds/day ÷ weight in kg.** Include trophic feeds and applicable IV fluids, parenteral nutrition and infusions in the prescribed total fluid accounting. Track actual intake and adjust IV support as feeds advance. Assess oral readiness and cardiorespiratory stability during feeds.
-- **At 4–7 days and later for eligible preterm infants** · CPS recommends head ultrasound at 4–7 days and 4–6 weeks after birth for infants born ≤31+6 weeks. Add term-equivalent imaging for infants born <26 weeks and selected older infants with risk factors or significant abnormalities. An abnormal scan needs its own repeat plan.
-- **Book eye screening at admission when eligible** · Enter the first exam date using the current Calgary retinopathy of prematurity (ROP) order set. The supplied 2023 Calgary sheet and 2026 CPS update differ on eligibility. Use the current local ROP program for borderline cases, and hand off the exact appointment on transfer or discharge.
+#### Oral feeding immaturity or poor milk transfer
+
+- **Risk / presentation:** Preterm, tachypnea or neurologic impairment. Fatigue, prolonged feeds, coughing, choking or desaturation.
+- **Check / treat:** Observe a full feed. Assess alertness, rooting, latch and suck–swallow–breathe coordination. Start oral practice when cueing and physiologically stable. Use lactation support, paced feeding and appropriate nipple flow. Stop with stress or instability and gavage the remainder if safe.
+- **Daily / discharge:** Track oral percentage, breastfeeding transfer as indicated, duration, events and weight. Recurrent cough/desaturation → feeding/swallow team review. Discharge on a sustainable plan with caregiver demonstration, or follow the approved home gavage pathway.
+
+#### Feeding intolerance, NEC and bilious vomiting
+
+- **Benign pattern:** Small non-bilious spit-up or soft distension with a well baby → check volume, tube position, stool, recent fortification and CPAP distension. Continue or adjust delivery based on exam. Avoid routine gastric residual checks in otherwise stable infants.
+- **Suspected NEC / perforation:** New blood in stool, tender/discoloured distension, lethargy, apnea or poor perfusion → stop feeds, decompress with gastric tube, get IV access and call neonatology. Obtain abdominal X-rays, CBC/platelets, blood culture, gas/lactate and electrolytes. Start empiric broad-spectrum IV antibiotics per unit pathway. Pneumatosis, portal venous gas or free air changes urgency. Free air or clinical worsening → urgent surgery.
+- **Green emesis:** Treat as possible obstruction/volvulus. Stop feeds, decompress, give IV support, call pediatric surgery urgently and coordinate definitive imaging. An unremarkable plain X-ray does not exclude volvulus.
+- **Daily / after:** Set serial abdominal exams and exact lab/imaging intervals with the team. Review perfusion, platelets, acidosis and culture results. For NEC, assign antibiotic stop and feed-restart dates by stage, recovery and surgical plan. Recurrent distension or vomiting on refeeding → reassess for stricture or other obstruction.
+
+### Hematology and bilirubin
+
+- **Differential:** Unconjugated jaundice → physiologic, low intake, hemolysis or bruising. Direct bilirubin elevation → cholestasis, infection, parenteral nutrition or biliary obstruction. Pallor → blood loss, hemolysis or anemia of prematurity.
+
+#### Hyperbilirubinemia
+
+**Recognize and measure**
+
+- **Risk / timing:** Lower GA, hemolysis (blood-group incompatibility or G6PD deficiency), bruising/cephalohematoma, family history and low intake/excess weight loss. Physiologic jaundice appears **after 24 h** and usually peaks around **days 3–5 in term infants** and **days 4–7 in late preterm infants**. Visible jaundice in the **first 24 h** → level and assessment now.
+- **TcB = skin reading. TSB = total serum bilirubin from blood.** At ≥35 weeks, Calgary uses TcB screening for eligible infants, usually at **12–24 h**. Use TSB for treatment decisions or during phototherapy. Confirm TcB with TSB if within **50 µmol/L** of the phototherapy threshold or **>250 µmol/L**. At **<30 weeks**, Alberta uses TSB.
+- **Plot:** Choose the Connect Care graph for **birth GA and age in hours**. At **<35 weeks**, Alberta uses the NICE preterm chart. At **≥35 weeks**, use the graph accounting for additional neurotoxicity risks such as hemolysis, sepsis, recent instability or albumin <30 g/L. Document TSB, phototherapy and exchange thresholds, and the change per hour.
+- **Workup:** Early or steep rise, or rise despite lights → check maternal/infant blood groups, direct antiglobulin test, CBC, reticulocytes and smear. Consider G6PD and sepsis evaluation when indicated. CPS flags a rise **≥5 µmol/L/h in the first 24 h** or **≥3.5 µmol/L/h after 24 h** as concerning for hemolysis.
+
+**Treat, recheck and stop**
+
+| Finding | Action |
+| --- | --- |
+| **At phototherapy threshold** | Start intensive phototherapy. Verify unit/light setup, irradiance, exposed skin and eye protection. Support feeding and hydration. |
+| **Lights started** | Order repeat **TSB within 12 h**. For ≥35 weeks, Alberta advises **4 h** if rapidly rising or TSB >400 µmol/L. If at the escalation threshold, use the more urgent pathway below. |
+| **Within 35 µmol/L of exchange threshold** | Alberta escalation trigger. Call neonatology now. Start emergency intensive phototherapy and IV hydration per team. Send STAT total/direct bilirubin, CBC, chemistries and type/crossmatch. Alert exchange-capable NICU/blood bank. Alberta repeats TSB **every 2–4 h** during escalation. TSB at exchange threshold or signs of acute bilirubin encephalopathy → urgent exchange assessment. |
+| **Ready to stop** | Alberta ≥35-week guide considers stopping when TSB is **≥35 µmol/L below** the hour-specific treatment threshold. Use a larger margin for rebound risk. CPS suggests **>60 µmol/L below** for 35–37 weeks. At <35 weeks, continue after crossing below threshold for the team-specified interval. |
+| **Lights stopped** | Order rebound **TSB in 12–24 h**, or **6–12 h** for higher rebound risk such as early phototherapy or hemolysis. Alberta waits **≥24 h** before eligible TcB use after phototherapy. |
+
+- **Daily order example:** “TSB 230 at 40 h, phototherapy threshold 220. Start intensive phototherapy. Repeat serum at 44 h given rapid rise. Check feeding, weight and output. Reassess stop level and book rebound draw before stopping.”
+- **After:** For untreated infants ≥35 weeks, use the gap between measured bilirubin and the treatment threshold to time follow-up. CPS flags a gap **≤30 µmol/L** at 12–120 h for delaying discharge and close reassessment/consideration of therapy. After phototherapy, use the rebound plan. Immune hemolysis → hemoglobin at **4–10 weeks**. Peak TSB >400 µmol/L, pre-exchange threshold reached or exchange transfusion → formal audiology. Pre-exchange threshold or abnormal neurologic signs → developmental follow-up. Persistent significant jaundice beyond **14 days**, pale stools or dark urine → obtain direct bilirubin and investigate promptly.
+
+> [!note]- Calgary TcB screening diagram · ≥35 weeks, March 2025
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Calgary bilirubin screening at or above 35 weeks.png]]
+
+#### Anemia or suspected blood loss
+
+- **Risk / timing:** Anemia of prematurity evolves over weeks, with lower GA and repeated sampling. Rapid hemoglobin fall, pallor, tachycardia or shock → look for bleeding or hemolysis now. Diffuse expanding scalp swelling after difficult/instrumental delivery → activate subgaleal hemorrhage pathway.
+- **Check / treat:** Trend CBC, reticulocytes and symptoms. For suspected hemorrhage, monitor perfusion and serial head circumference where appropriate, send coagulation and type/crossmatch, and resuscitate with the team. For stable preterm anemia, verify unit transfusion threshold by postnatal week and support.
+- **Daily / after:** 2024 very-preterm consensus thresholds (g/L), **weeks 1 / 2 / ≥3**: on respiratory support **110 / 100 / 90**, minimal or no support **100 / 85 / 70**. Use the current local order set and clinical context. Check post-transfusion response as ordered, review iron intake and set the next hemoglobin if needed.
+
+### Glucose, fluids, renal and temperature
+
+- **Differential:** Low glucose → transitional, low intake, infant of a diabetic parent, growth restriction, stress/sepsis or persistent hyperinsulinism. Low urine output or rising creatinine → poor perfusion, renal injury, obstruction or drug exposure. Temperature instability → environment, hypoglycemia or infection.
+
+#### Hypoglycemia
+
+- **Risk / timing:** Preterm, small/large for GA, infant of a diabetic parent and perinatal stress. Check symptomatic infants immediately. For well at-risk infants, CPS starts at **2 h**, then pre-feed checks every **3–6 h** with feeding.
+- **Treat <2.6 mmol/L in first 72 h:** If well, feed safely and use 40% dextrose gel if eligible. Alberta has a weight-banded gel chart for **≥34 weeks**. Recheck **30 min after treatment**. Symptomatic, unable to feed, very low or persistently low → urgent IV dextrose per neonatal order set. Confirm significant low readings with laboratory glucose without delaying treatment.
+- **Daily:** Record each low, intervention and response. On IV dextrose, track glucose infusion rate (GIR) as well as fluid volume. **GIR = dextrose % × IV mL/kg/day ÷ 144.** Reduce support only after glucose is stable and feeding established.
+- **Stop / persistent:** CPS permits stopping screening after **12 h** in large infants or infants of diabetic parents, and **24 h** in small/preterm infants, when feeding is established and values remain ≥2.6. At **≥72 h**, persistent hypoglycemia target **≥3.3**. Obtain a critical sample at bedside glucose **<2.8** when feasible. Involve endocrine/metabolic team as indicated and document a supervised **5–6 h safety fast** before discharge for persistent cases.
+
+> [!note]- Alberta newborn glucose algorithm · Appendix A
+> - **Apply the neonatal team’s current age and feeding criteria.** The supplied Alberta gel appendix is for infants ≥34 weeks. The flowchart below is for at-risk newborns in the first five days.
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Alberta newborn hypoglycemia algorithm.png]]
+
+#### Fluid imbalance, acute kidney injury and hyperkalemia
+
+- **Check daily:** Prescribed versus actual fluid, weight change, urine output in mL/kg/h, sodium and creatinine trends. Check diaper/output accuracy, blood pressure/perfusion, drug exposures and access. Low urine output or rising creatinine → examine for fluid deficit, overload, poor perfusion, urinary retention/obstruction and nephrotoxicity before escalating fluids.
+- **Potassium ≥6.5 mmol/L:** Calgary neonatal guideline defines hyperkalemia at this level. Call the team, stop potassium sources, begin continuous cardiac monitoring, obtain an ECG and repeat urgently from a free-flowing venous/arterial sample. ECG changes or severe suspected true hyperkalemia → emergency treatment while confirming. Calcium stabilizes myocardium when indicated. Insulin/dextrose and other unit therapies lower potassium.
+- **Recheck / stop:** Set a timed repeat potassium and glucose with treatment. Follow renal function and urine output until stable. Add potassium back only when the team confirms it is appropriate.
+
+#### Temperature instability
+
+- **Risk / presentation:** Preterm, low birth weight, recent exposure or infection. Aim for **36.5–37.5°C** outside therapeutic cooling.
+- **Treat / recheck:** Verify measurement and environmental settings. Warm in servo-controlled incubator/warmer as needed. Check glucose and assess for illness. Recheck promptly after intervention and document the response. Persistent or recurrent instability → assess for sepsis or inadequate intake.
+- **Discharge:** Show stable temperature in an open crib with usual clothing and feeds.
+
+### Infection
+
+- **Differential:** Illness in the first 72 h → early-onset sepsis (EOS), pneumonia, or a respiratory/metabolic mimic. Later new apnea, instability or feeding intolerance → late-onset bloodstream/line infection, urinary infection, meningitis, viral disease or NEC.
+
+#### Early-onset sepsis
+
+- **Risk / timing:** Prematurity, labour or ruptured membranes before preterm delivery, maternal fever/intra-amniotic infection, group B streptococcus and inadequate prophylaxis. Presentation can be tachypnea, temperature instability, poor perfusion or apnea.
+- **Check / treat:** Ill infant → blood culture and start empiric IV antibiotics promptly. Ampicillin plus an aminoglycoside is Calgary’s usual EOS regimen. Use current site orders for dose/interval and meningitis or resistance coverage. Obtain lumbar puncture if indicated and stable, without delaying therapy.
+- **Daily / stop:** Set a **24–48 h culture review** at the time antibiotics are ordered. Older Calgary guidance uses **24–36 h** for selected well term/late preterm infants and up to **48 h** in preterm rule-outs. Stop when the local rule-out window, negative culture and reassuring course align. Positive culture → tailor, assess for meningitis and document organism, source and duration.
+
+> [!note]- Calgary early-onset sepsis tables · 2018 reference
+> - **Ill infant → cultures and prompt empiric treatment.** Confirm current GA eligibility, antibiotic choice and review timing with the unit before applying the older tables.
+> - **Table for ≥34 weeks**
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/EOS at or above 34 weeks.png]]
+> - **Table for <34 weeks**
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/EOS below 34 weeks.png]]
+
+#### Late-onset sepsis
+
+- **Risk / timing:** After 72 h in NICU, especially with central access, ventilation, prematurity or recent surgery.
+- **Check / treat:** Get peripheral blood culture and line culture when indicated. Consider catheterized urine, lumbar puncture when safe, and abdominal workup if distension/blood in stool. Start empiric therapy promptly using the unit’s late-onset regimen and the likely source.
+- **Daily / after:** Review cultures and clinical response, narrow or stop as appropriate, and address line removal/source control. Assign repeat cultures for bacteremia and set the stop date based on organism and site.
+
+### Neurology, development and exposure
+
+- **Differential:** Encephalopathy or seizure → HIE, hypoglycemia/electrolyte disturbance, hemorrhage/stroke, infection or neonatal epilepsy. Tremor or feeding/sleep difficulty → withdrawal, hypoglycemia or infection.
+
+#### Hypoxic-ischemic encephalopathy (HIE) and seizures
+
+- **Risk / trigger:** Acute perinatal event, **pH ≤7.0 or base excess ≤−16** within 1 h, **10-minute Apgar ≤5** or continued positive-pressure ventilation at 10 min, with seizures or abnormal encephalopathy exam → call neonatology now.
+- **Check / treat:** Record birth time, gas and serial neurologic exams. Cooling decision and initiation for eligible infants are time-critical at **≤6 h**. Standard practice is for eligible infants **≥36 weeks**. At 35 weeks, call tertiary neonatology for the current pathway because the supplied Alberta guidance and newer trial evidence differ. For seizures, promptly check/correct glucose and electrolytes, obtain EEG, assess cause and use the neonatal seizure order set. Phenobarbital is usual first-line for confirmed neonatal seizures unless a channelopathy is likely.
+- **Daily / after:** For cooled infants, protocol typically maintains **33–34°C for 72 h**, then controlled rewarming. Trend EEG, perfusion, urine output and organ labs. Plan post-rewarming brain MRI, feeding assessment and developmental follow-up.
+
+#### Intraventricular hemorrhage and ventricular dilatation
+
+- **Risk / timing:** Greatest at lower GA and with early hemodynamic or respiratory instability. May be silent.
+- **Check / treat:** For birth GA **≤31+6**, CPS recommends head ultrasound at **4–7 days** and **4–6 weeks**. Grade ≥2 hemorrhage or white matter injury → repeat in **7–10 days**. If ventricular dilatation is worsening, image at least weekly initially and involve the neonatal team for serial ventricular measurements and escalation.
+- **Daily / after:** Follow head circumference and exam alongside ultrasound. Add term-equivalent imaging for birth GA <26 weeks or selected infants with risk/abnormal imaging. Hand off exact imaging date and high-risk follow-up.
+
+#### Neonatal opioid withdrawal
+
+- **Risk / timing:** In-utero opioid exposure. Onset depends on exposure, often within the first **1–3 days**, later with longer-acting opioids. Irritability, tremor, poor feeding/sleep or difficult consoling.
+- **Check / treat:** Follow **Eat, Sleep, Console**. Check for hypoglycemia or illness when the course is atypical. Start rooming-in when safe, low stimulation, skin-to-skin and caregiver support. If function remains impaired despite optimized care, discuss medication per local pathway.
+- **Daily / after:** Track feeding, sleep, consoling and weight. Observe **at least 72 h**, with up to **120 h** for longer-acting exposure per CPS. Confirm medication-specific observation after wean and a feeding, caregiver and community follow-up plan.
+
+### Eyes
+
+- **Differential:** Retinal vascular disease in an at-risk preterm infant → retinopathy of prematurity (ROP). Abnormal red reflex → cataract or other ocular pathology requiring ophthalmology assessment.
+
+#### Retinopathy of prematurity
+
+- **Risk / timing:** Lower GA and birth weight, prolonged respiratory course. Calgary’s supplied 2023 sheet screens **≤30+6 weeks** or **≤1,250 g**, plus selected unstable infants. CPS 2026 uses **<30 weeks** or **<1,200 g**, plus other at-risk groups. Apply current Calgary program criteria for ordering.
+- **Check / treat:** Order first exam at admission when eligible. Record results and exact next exam. Ophthalmology determines urgency and treatment, including laser or intravitreal therapy when indicated.
+- **Daily / discharge:** Keep oxygen within prescribed targets. Complete or book the next exam before transfer/home and name the service that owns follow-up. Continue eye surveillance until ophthalmology clears the infant.
 
 > [!note]- ROP first-exam timing · CPS 2026
 > - **22–27 weeks at birth** · First exam at 31 weeks postmenstrual age.
 > - **28–29 weeks at birth** · First exam at 4 weeks after birth, at 32–33 weeks postmenstrual age respectively.
 > - **≥30 weeks at birth and eligible** · First exam at 4 weeks after birth, at ≥34 weeks postmenstrual age.
 > - Use the Calgary program to confirm eligibility and book the exact date. Postmenstrual age is birth gestational age plus chronological age.
-
-
-## 3. Act on a change
-
-### Breathing or perfusion
-
-- **Sudden desaturation, bradycardia or increased oxygen** → Check the baby, stimulate or ventilate as needed, and check airway/interface, tube position, obstruction, equipment and chest movement. With abrupt asymmetric ventilation or shock, activate the bedside air-leak pathway for possible tension pneumothorax.
-- **Rising support over hours** → Assess work of breathing, oxygen trend, gas and chest imaging as indicated. In a preterm baby with respiratory distress syndrome, optimize support and discuss early surfactant eligibility using the local CPAP pathway. With new or worsening apnea, check for infection, hypoglycemia, temperature instability, anemia and respiratory deterioration before attributing it to prematurity. For apnea of prematurity, review caffeine and support.
-- **Shock or persistent cyanosis** → Call neonatology now. Check perfusion, pulses, preductal and postductal saturations, gas/lactate and glucose. Consider sepsis, blood loss, air leak, persistent pulmonary hypertension and duct-dependent congenital heart disease. Get urgent echocardiography guidance and discuss prostaglandin if duct-dependent disease is suspected.
-- **Persistent support in a preterm infant** → Consider patent ductus arteriosus (PDA) if the trajectory and exam fit. Confirm shunt by echocardiography before treatment. For evolving bronchopulmonary dysplasia, review trends, growth, oxygen needs and the team’s pulmonary hypertension and home oxygen plan when indicated.
-
-### Infection, abdominal signs or metabolic change
-
-- **New apnea, temperature instability, lethargy or poor perfusion** → Treat possible sepsis urgently. Obtain blood culture before antibiotics if this can be done promptly. Check glucose and other labs by presentation. Consider lumbar puncture when indicated and safe without delaying therapy. For late-onset illness, evaluate line, urine and abdominal sources and use the local empiric regimen. If cultures are negative and the baby improves, reassess the indication and stop time with the team.
-- **Green emesis, bloody stool, tender/discoloured distension or systemic instability** → Stop feeds, decompress the stomach, obtain IV access and urgent neonatal review. Evaluate for necrotizing enterocolitis (NEC), perforation and obstruction. Obtain abdominal imaging and labs/cultures as indicated, start antibiotics promptly for suspected NEC, and involve surgery urgently for possible volvulus, perforation or deterioration.
-- **Low glucose** → Check promptly in an at-risk or symptomatic infant. CPS uses **<2.6 mmol/L** as the intervention threshold for at-risk infants in the first 72 hours after an effective feed. If well and eligible, feed with or without dextrose gel per pathway and recheck in **30 min** after intervention. If symptomatic, very low, unable to feed safely or still low after enteral treatment, escalate for IV dextrose. At ≥72 hours with persistent hypoglycemia, target **≥3.3 mmol/L**, obtain a critical sample for point-of-care glucose **<2.8 mmol/L** when feasible without treatment delay, and plan the supervised safety fast before discharge.
-
-> [!note]- Alberta newborn glucose algorithm · Appendix A
-> - **Apply the neonatal team’s current age and feeding criteria.** The supplied Alberta gel appendix is for infants ≥34 weeks. The flowchart below is for at-risk newborns in the first five days.
-> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Alberta newborn hypoglycemia algorithm.png]]
-
-- **Critical potassium or falling urine output** → Notify neonatology. With critical potassium, start cardiac monitoring, review ECG and potassium sources, and promptly repeat a free-flowing venous/arterial sample. Begin emergency treatment per unit pathway for ECG changes or severe suspected true hyperkalemia while confirmation is underway. Review weight, fluid balance, creatinine and nephrotoxic exposures.
-
-### Jaundice, neurologic change or birth trauma
-
-- **Early or rising jaundice** → Measure total serum bilirubin (TSB) promptly for jaundice in the first 24 hours. Plot against the hour-specific threshold for birth GA and neurotoxicity risks. For **<35 weeks**, use Alberta’s separate preterm chart. For **≥35 weeks**, use the applicable Alberta/CPS pathway and confirm a near-threshold transcutaneous result with TSB. With rapid rise, evaluate for hemolysis and check feeding/hydration. Set the next TSB and rebound check when starting or stopping phototherapy. Near exchange threshold or with signs of acute bilirubin encephalopathy, call urgently and activate the pre-exchange pathway.
-
-> [!note]- Bilirubin thresholds, repeat tests and Calgary screening
-> - **≥35 weeks, before phototherapy** · Use hours of age, birth gestation and neurotoxicity risks. Confirm with TSB when the transcutaneous bilirubin (TcB) is within 50 µmol/L of the phototherapy threshold or above 250 µmol/L. For predischarge screening at 12–120 hours, subtract the measured bilirubin from the phototherapy threshold. A gap ≤30 µmol/L calls for delayed discharge and close reassessment, with consideration of phototherapy.
-> - **≥35 weeks, after phototherapy** · CPS suggests stopping when the TSB is >30 µmol/L below the treatment threshold at ≥38 weeks, or >60 µmol/L below it at 35–37 weeks. Recheck at 12–24 hours in usual-risk infants and at 6–12 hours in higher-risk infants, then follow the trajectory.
-> - **≥35 weeks, near exchange** · TSB within 30 µmol/L of the exchange threshold activates urgent intensive phototherapy and pre-exchange planning with neonatology. Suspected acute bilirubin encephalopathy calls for immediate escalation.
-> - **<35 weeks** · Alberta uses the NICE chart for birth GA and hours of age. Use the infant-specific treatment graph in Connect Care. The Calgary TcB screening diagram below applies to ≥35 weeks.
-> - *Sources: CPS hyperbilirubinemia position statement and Alberta hyperbilirubinemia guidance for ≥35 weeks (March 2025) and <35 weeks (February 2025).*
-> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Calgary bilirubin screening at or above 35 weeks.png]]
-
-- **Possible seizure or new abnormal tone/responsiveness** → Check airway and bedside glucose immediately, call neonatology and get electroencephalographic monitoring. Evaluate electrolytes, infection, hemorrhage/stroke and HIE as indicated.
-- **Expanding boggy scalp swelling, pallor or shock after delivery** → Activate the subgaleal hemorrhage pathway. Escalate urgently for hemodynamic monitoring, serial head circumference and blood counts/coagulation, and resuscitation with blood products when indicated.
-- **Feeding, sleep or consoling difficulty after opioid exposure** → Check for other illness when the exam or course is atypical. Use Eat, Sleep, Console, support rooming-in and caregiver-led care when safe, and follow the exposure-specific observation and treatment plan.
 
 ## 4. Transfer or discharge
 
@@ -154,3 +309,4 @@ tags:
 - **Admission and urgent changes** · Calgary Zone Golden Hour Approach, very preterm admission procedure, primary CPAP pathway, sepsis resources, feeding intolerance guideline, and neonatal hyperkalemia and seizure pathways. Alberta HIE, subgaleal hemorrhage and neonatal withdrawal pathways. AHA/AAP 2025 Neonatal Resuscitation Algorithm.
 - **Canadian Paediatric Society (CPS)** · Neonatal stabilization, surfactant, early-onset sepsis, ductus arteriosus, low glucose, bilirubin, preterm brain imaging, retinopathy of prematurity, opioid withdrawal, and preterm discharge statements. The 2025 preterm cooling trial was published in JAMA Pediatrics.
 - **Disposition** · Calgary NICU All Patients Discharge Task Checklist (January 2026), Transfer Suitability, Home Oxygen and Home Gavage checklists, and Alberta NICU blood spot collection instructions.
+- **Other dosing and pathways** · CAHS Western Australia, Transient Tachypnoea of the Newborn and Necrotising Enterocolitis guidelines. WHO and NICE preterm caffeine recommendations. European Consensus RDS Guidelines 2025. Deschmann et al., JAMA Network Open 2024, preterm transfusion thresholds. International League Against Epilepsy neonatal seizure guidance, 2023.
