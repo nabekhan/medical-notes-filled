@@ -255,23 +255,9 @@ _Source: Sintim-Damoa et al. Pediatric Ovarian Torsion: Spectrum of Imaging Find
 
 **Diagnostic performance of individual ultrasound findings**
 
-Sensitivity
+![Diagnostic performance of ultrasound findings | 620](../media/Ovarian%20torsion%20%E2%80%94%2020261206/ultrasound-diagnostic-performance.svg)
 
-Specificity
-
-**Whirlpool sign**
-
-65%
-
-91%
-
-**Reduced or absent Doppler flow**
-
-53%
-
-95%
-
-Pooled estimates reported in Freitas et al., 2025. Individual findings are more useful for supporting than excluding torsion.[^chatgpt-source-11]
+Pooled estimates from [Garde et al., 2023](https://doi.org/10.1002/uog.24976). These findings have moderate sensitivity. Preserved Doppler flow does not exclude torsion.
 
 **Additional imaging**
 
