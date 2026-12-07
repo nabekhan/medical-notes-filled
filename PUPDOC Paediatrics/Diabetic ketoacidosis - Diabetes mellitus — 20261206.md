@@ -246,23 +246,7 @@ Any of the following laboratory criteria establishes diabetes in the appropriate
 
 All three components are generally required.
 
-D — Hyperglycemia
-
-# **>11**
-
-mmol/L glucose in children
-
-K — Ketosis
-
-# **≥3.0**
-
-mmol/L β-hydroxybutyrate
-
-A — Acidosis
-
-# **<7.30**
-
-Venous pH or HCO₃⁻ <18 mmol/L
+![Pediatric DKA biochemical criteria | 620](../media/Diabetic%20ketoacidosis%20-%20Diabetes%20mellitus%20%E2%80%94%2020261206/dka-biochemical-criteria.svg)
 
 - Moderate or large ketonuria may substitute for blood ketone measurement when unavailable.
     
@@ -427,7 +411,7 @@ Leukocytosis alone does not establish infection because DKA produces a stress le
 
 #### **Metabolic calculations**
 
-![DKA metabolic calculator (static)](<media/Diabetic ketoacidosis - Diabetes mellitus — 20261206/Diabetic ketoacidosis - Diabetes mellitus — 20261206-1796612150179.webp>)
+![DKA metabolic calculations for example laboratory values | 620](../media/Diabetic%20ketoacidosis%20-%20Diabetes%20mellitus%20%E2%80%94%2020261206/dka-metabolic-example.svg)
 
 **Anion gap**
 
@@ -620,37 +604,9 @@ Persistent vomiting, inability to maintain hydration, respiratory distress or al
 
 Two IV fluid bags contain equivalent electrolyte concentrations but different dextrose concentrations. Adjust their relative infusion rates while maintaining the prescribed combined fluid rate.
 
-### **Two-bag DKA fluid calculator**
+##### **Two-bag DKA fluid calculator**
 
-Educational calculation assuming identical electrolyte concentrations in both bags.
-
-Prescribed total rate (mL/h)
-
-150
-
-Bag B concentration
-
-D10
-
-D12.5
-
-Desired dextrose concentration
-
-**5.0****%**
-
-![SVG diagram](../media/Diabetic%20ketoacidosis%20-%20Diabetes%20mellitus%20%E2%80%94%2020261206/Diabetic%20ketoacidosis%20-%20Diabetes%20mellitus%20%E2%80%94%2020261206-1796612151424.svg)
-
-Bag A — no dextrose
-
-# **75.0**
-
-mL/h
-
-Bag B — D10
-
-# **75.0**
-
-mL/h
+![DKA two-bag example at a total rate of 150 mL/h | 620](../media/Diabetic%20ketoacidosis%20-%20Diabetes%20mellitus%20%E2%80%94%2020261206/dka-two-bag-example.svg)
 
 This calculates relative bag rates, not the patient's required total fluid prescription. Verify against the AHS DKA calculator and order set.
 
