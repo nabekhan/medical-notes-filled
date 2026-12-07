@@ -519,25 +519,7 @@ The Canadian Cancer Society describes the following typical clinical follow-up s
 
 **Four-year overall survival with favourable histology**
 
-Stage I
-
-98–100%
-
-Stage II
-
-98%
-
-Stage III
-
-97%
-
-Stage IV
-
-96%
-
-Stage V
-
-97%
+![Four-year overall survival with favourable histology | 620](../media/Wilms%20tumour%20%E2%80%94%2020261206/four-year-survival-by-stage.svg)
 
 Canadian Cancer Society, February 2026. North American treatment outcomes.[^chatgpt-source-20]
 
