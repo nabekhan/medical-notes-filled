@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 388" width="760" height="388" role="img" aria-labelledby="title desc">
+<title id="title">Five-year survival by COG risk group</title>
+<desc id="desc">Low risk: Overall survival 97.9%, Event-free survival 90.7%. Intermediate risk: Overall survival 95.8%, Event-free survival 85.1%. High risk: Overall survival 62.5%, Event-free survival 51.2%</desc>
+<rect width="760" height="388" rx="8" fill="#202226"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#eef2f7">
+<text x="24" y="33" font-size="21" font-weight="700">Five-year survival by COG risk group</text>
+<rect x="24" y="55" width="13" height="13" rx="2" fill="#82b7fa"/><text x="46" y="67">Overall survival</text>
+<rect x="274" y="55" width="13" height="13" rx="2" fill="#ed9a76"/><text x="296" y="67">Event-free survival</text>
+<text x="24" y="105" font-weight="650">Low risk</text>
+<rect x="24" y="115" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="115" width="553.135" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="127">97.9%</text>
+<rect x="24" y="139" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="139" width="512.455" height="12" rx="3" fill="#ed9a76"/>
+<text x="608" y="151">90.7%</text>
+<text x="24" y="195" font-weight="650">Intermediate risk</text>
+<rect x="24" y="205" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="205" width="541.27" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="217">95.8%</text>
+<rect x="24" y="229" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="229" width="480.815" height="12" rx="3" fill="#ed9a76"/>
+<text x="608" y="241">85.1%</text>
+<text x="24" y="285" font-weight="650">High risk</text>
+<rect x="24" y="295" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="295" width="353.125" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="307">62.5%</text>
+<rect x="24" y="319" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="24.0" y="319" width="289.28" height="12" rx="3" fill="#ed9a76"/>
+<text x="608" y="331">51.2%</text>
+<text x="24.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">0%</text>
+<text x="137.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">20%</text>
+<text x="250.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">40%</text>
+<text x="363.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">60%</text>
+<text x="476.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">80%</text>
+<text x="589.0" y="369" font-size="13" text-anchor="middle" fill="#c2ccda">100%</text>
+</g></svg>
