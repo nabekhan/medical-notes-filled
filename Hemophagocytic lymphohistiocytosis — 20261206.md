@@ -1,23 +1,14 @@
 ---
 aliases:
   - HLH
-tags: []
+  - Hemophagocytic syndrome
+  - Haemophagocytic lymphohistiocytosis
+tags:
+  - hematology
+  - immunology
+  - rheumatology
+  - critical-care
 ---
-
-- Hemophagocytic syndrome
-    
-- Haemophagocytic lymphohistiocytosis tags:
-    
-- hematology
-    
-- immunology
-    
-- rheumatology
-    
-- critical-care
-    
-
-# **Hemophagocytic lymphohistiocytosis**
 
 **Clinical takeaway:** Suspect HLH in an acutely unwell patient with persistent fever, falling blood counts and elevated or rapidly rising ferritin, particularly when presumed sepsis fails to respond to treatment. Obtain urgent hematology consultation and consider initiating immunomodulatory treatment before diagnostic criteria are fully satisfied if organ dysfunction is progressing.[^chatgpt-source-1]
 
@@ -78,21 +69,7 @@ AI-generated schematic of the canonical HLH inflammatory pathway, based on Histi
 
 1999–2019 · n = 97
 
-Malignancy
-
-36%
-
-Infection
-
-35%
-
-Autoimmune disease
-
-21%
-
-Idiopathic / other
-
-8%
+![Adult HLH triggers in Alberta](media/Hemophagocytic%20lymphohistiocytosis%20%E2%80%94%2020261206/Hemophagocytic%20lymphohistiocytosis%20%E2%80%94%2020261206-1796609116076.svg)
 
 Croden et al. Annals of Hematology, 2022.
 
