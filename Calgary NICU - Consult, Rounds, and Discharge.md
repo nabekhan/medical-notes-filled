@@ -24,7 +24,7 @@ tags:
 
 - **Very preterm** · Activate the Golden Hour pathway. Prepare thermal support and humidity, assign team roles, support breathing, obtain indicated access, and start the fluid, glucose and nutrition plan. Cluster handling and use the applicable intraventricular hemorrhage prevention bundle.
 - **Respiratory distress** · During birth transition, use the neonatal resuscitation algorithm. Apnea, gasping, or heart rate <100/min after initial steps calls for effective positive-pressure ventilation. For a spontaneously breathing preterm infant with distress, consider continuous positive airway pressure (CPAP).
-- **Possible hypoxic-ischemic encephalopathy (HIE)** · After a significant perinatal event, severe acidosis, prolonged resuscitation or abnormal neurologic exam, call neonatology immediately. Record the birth time, gas and serial encephalopathy exams. Assess cooling eligibility within **6 hours of birth**. At 35 weeks, discuss directly with the tertiary team. The supplied Alberta pathway includes 35 weeks, and a later trial at 33–35 weeks found no benefit and possible harm.
+- **Possible hypoxic-ischemic encephalopathy (HIE)** · After a significant perinatal event, severe acidosis, prolonged resuscitation or abnormal neurologic exam, call neonatology immediately. Record the birth time, gas and serial encephalopathy exams. Assess cooling eligibility within **6 hours of birth**. At 35 weeks, call the tertiary team for eligibility.
 - **Possible early-onset sepsis (EOS)** · An ill infant needs prompt cultures and empiric treatment. For a well infant with risk factors, use the current GA-specific observation and workup pathway. For very preterm infants, review the delivery circumstances, including labour, membrane rupture and suspected intra-amniotic infection. Use an EOS calculator only for infants who meet the unit’s eligibility criteria.
 
 
@@ -60,7 +60,7 @@ tags:
 
 - **Risk / timing:** Term or late preterm, especially cesarean before labour. Tachypnea, grunting or mild retractions from birth or the first hours. Usually improves over **24–72 h**.
 - **Check:** Respiratory rate, work of breathing, oxygen saturation and glucose. If distress persists or support is needed, obtain chest X-ray and consider blood gas. Hyperinflation, perihilar streaking and fluid in fissures support TTN. Apply early-onset sepsis pathway when illness or perinatal risk warrants.
-- **Treat:** Oxygen to ordered targets. CPAP for sustained work of breathing or oxygen need despite initial support. Hold oral feeds with significant tachypnea, retractions or poor coordination. Use gavage if safe or IV dextrose if enteral feeding is unsafe.
+- **Treat:** Titrate oxygen to the ordered target. The supplied Calgary NICU reference uses **SpO₂ 90–95%** outside delivery-room transition and individual exceptions. CPAP for sustained work of breathing or oxygen need despite initial support. Hold oral feeds with significant tachypnea, retractions or poor coordination. Use gavage if safe or IV dextrose if enteral feeding is unsafe.
 - **Daily:** Track respiratory rate, work, FiO₂ and feeding safety. Reassess after each support change. Rising FiO₂, apnea, acidosis, poor perfusion or a course persisting past 72 h → reopen differential for sepsis, air leak, pulmonary hypertension and heart disease.
 - **Stop / discharge:** Wean support as work and oxygen need improve. Demonstrate stable oxygenation and safe feeds before routine nursery care or home.
 
@@ -156,7 +156,7 @@ tags:
 
 ### Hematology and bilirubin
 
-- **Differential:** Unconjugated jaundice → physiologic, low intake, hemolysis or bruising. Direct bilirubin elevation → cholestasis, infection, parenteral nutrition or biliary obstruction. Pallor → blood loss, hemolysis or anemia of prematurity.
+- **Differential:** Unconjugated jaundice → physiologic, low intake, hemolysis or bruising. Direct elevation → cholestasis, infection, parenteral nutrition or biliary obstruction. Pallor → blood loss, hemolysis or anemia of prematurity. Low platelets → placental disease, infection, consumption or alloimmune disease.
 
 #### Hyperbilirubinemia
 
@@ -183,11 +183,31 @@ tags:
 > [!note]- Calgary TcB screening diagram · ≥35 weeks, March 2025
 > ![[media/Calgary NICU - Consult, Rounds, and Discharge/Calgary bilirubin screening at or above 35 weeks.png]]
 
+#### Direct hyperbilirubinemia
+
+- **Risk / presentation:** Prolonged parenteral nutrition or systemic illness. Pale stools or dark urine raise concern for obstruction even if the baby otherwise looks well.
+- **Check / treat:** Measure total and direct bilirubin. CPS flags **direct bilirubin >17 µmol/L** as abnormal. Escalate promptly for persistent or rising direct bilirubin, and urgently if stool is pale. Review stool colour, liver tests and coagulation, and coordinate hepatobiliary workup and imaging.
+- **Daily / after:** Trend direct bilirubin and nutrition. Document who owns the workup and next result. Expedite referral when biliary atresia is possible.
+
 #### Anemia or suspected blood loss
 
 - **Risk / timing:** Anemia of prematurity evolves over weeks, with lower GA and repeated sampling. Rapid hemoglobin fall, pallor, tachycardia or shock → look for bleeding or hemolysis now. Diffuse expanding scalp swelling after difficult/instrumental delivery → activate subgaleal hemorrhage pathway.
 - **Check / treat:** Trend CBC, reticulocytes and symptoms. For suspected hemorrhage, monitor perfusion and serial head circumference where appropriate, send coagulation and type/crossmatch, and resuscitate with the team. For stable preterm anemia, verify unit transfusion threshold by postnatal week and support.
-- **Daily / after:** 2024 very-preterm consensus thresholds (g/L), **weeks 1 / 2 / ≥3**: on respiratory support **110 / 100 / 90**, minimal or no support **100 / 85 / 70**. Use the current local order set and clinical context. Check post-transfusion response as ordered, review iron intake and set the next hemoglobin if needed.
+- **Transfuse / recheck:** Calgary’s Jan 2025 preterm red-cell thresholds (hemoglobin g/L):
+
+| Postnatal week | Respiratory support | No respiratory support |
+| --- | --- | --- |
+| **1** | 115 | 100 |
+| **2** | 100 | 85 |
+| **3+** | 85 | 70 |
+
+- Calgary’s usual red-cell volume is **15 mL/kg** for routine transfusion. Acute hemorrhagic shock requires a separate urgent plan. Check response as ordered, review iron and minimize sampling.
+
+#### Thrombocytopenia
+
+- **Risk / timing:** Early → placental insufficiency, perinatal stress or alloimmune disease. Later or falling rapidly → sepsis, NEC or consumption. Petechiae, bleeding or severe isolated thrombocytopenia → assess urgently.
+- **Check / treat:** Repeat if clumping is suspected, assess bleeding and review trend. Calgary Jan 2025 platelet thresholds: **<25 × 10⁹/L** without bleeding, **<50** with bleeding/coagulopathy or before certain procedures, **<100** for major bleeding or major surgery. Suspected alloimmune disease or intracranial bleeding → urgent specialist plan.
+- **Daily / after:** Set repeat count by severity and after transfusion. Follow the underlying cause and signs of bleeding.
 
 ### Glucose, fluids, renal and temperature
 
@@ -213,7 +233,7 @@ tags:
 #### Temperature instability
 
 - **Risk / presentation:** Preterm, low birth weight, recent exposure or infection. Aim for **36.5–37.5°C** outside therapeutic cooling.
-- **Treat / recheck:** Verify measurement and environmental settings. Warm in servo-controlled incubator/warmer as needed. Check glucose and assess for illness. Recheck promptly after intervention and document the response. Persistent or recurrent instability → assess for sepsis or inadequate intake.
+- **Treat / recheck:** Verify measurement and environmental settings. Warm in servo-controlled incubator/warmer as needed. Check glucose and assess for illness. Calgary’s rewarming pathway checks axillary temperature and vitals **every 30 min** initially. An open-crib infant **<36.0°C**, or still cold after **30 min** of initial measures, moves to an incubator per pathway. Persistent or recurrent instability → assess for sepsis or inadequate intake.
 - **Discharge:** Show stable temperature in an open crib with usual clothing and feeds.
 
 ### Infection
@@ -309,4 +329,4 @@ tags:
 - **Admission and urgent changes** · Calgary Zone Golden Hour Approach, very preterm admission procedure, primary CPAP pathway, sepsis resources, feeding intolerance guideline, and neonatal hyperkalemia and seizure pathways. Alberta HIE, subgaleal hemorrhage and neonatal withdrawal pathways. AHA/AAP 2025 Neonatal Resuscitation Algorithm.
 - **Canadian Paediatric Society (CPS)** · Neonatal stabilization, surfactant, early-onset sepsis, ductus arteriosus, low glucose, bilirubin, preterm brain imaging, retinopathy of prematurity, opioid withdrawal, and preterm discharge statements. The 2025 preterm cooling trial was published in JAMA Pediatrics.
 - **Disposition** · Calgary NICU All Patients Discharge Task Checklist (January 2026), Transfer Suitability, Home Oxygen and Home Gavage checklists, and Alberta NICU blood spot collection instructions.
-- **Other dosing and pathways** · CAHS Western Australia, Transient Tachypnoea of the Newborn and Necrotising Enterocolitis guidelines. WHO and NICE preterm caffeine recommendations. European Consensus RDS Guidelines 2025. Deschmann et al., JAMA Network Open 2024, preterm transfusion thresholds. International League Against Epilepsy neonatal seizure guidance, 2023.
+- **Other dosing and pathways** · CAHS Western Australia, Transient Tachypnoea of the Newborn and Necrotising Enterocolitis guidelines. WHO and NICE preterm caffeine recommendations. European Consensus RDS Guidelines 2025. Calgary Oxygen Saturation Targeting (2019), Thermoregulation (June 2023), and Blood Transfusion pathway (Jan 2025). International League Against Epilepsy neonatal seizure guidance, 2023.
