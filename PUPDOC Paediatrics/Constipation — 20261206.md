@@ -1,6 +1,8 @@
 ---
 aliases:
-  - "[Functional constipation, Chronic idiopathic constipation, Fecal retention]**"
+  - Functional constipation
+  - Chronic idiopathic constipation
+  - Fecal retention
 tags:
   - gastroenterology
   - pediatrics
@@ -539,31 +541,15 @@ Sources: Alberta adult constipation pathway, AGA/ACG pharmacotherapy guideline a
 - If disimpaction is unsuccessful, reassess adherence, retained stool and possible underlying pathology before repeating treatment or adding a stimulant.[^chatgpt-source-13]
     
 
-## **Pediatric PEG 3350 dose calculator**
+##### **Pediatric PEG 3350 dose calculator**
 
-Alberta pathway · Children older than 6 monthsBody weight (kg)
+![PEG 3350 calculations for a 20 kg example | 620](../media/Constipation%20%E2%80%94%2020261206/peg-3350-dose-example.svg)
 
-20
+![PEG 3350 daily dose ranges at 20 kg | 480](../media/Constipation%20%E2%80%94%2020261206/Constipation%20%E2%80%94%2020261206-1796611556202.svg)
 
-Disimpaction
+Calculated weight-based ranges only. Verify age, clinical status, appropriate maximum dose and local pediatric formulary before prescribing, particularly in larger adolescents.
 
-# **20–30**
-
-g/day for 3–6 days
-
-1–1.5 g/kg/day
-
-Maintenance
-
-# **10–20**
-
-g/day
-
-0.5–1 g/kg/day
-
-![SVG diagram](../media/Constipation%20%E2%80%94%2020261206/Constipation%20%E2%80%94%2020261206-1796611556202.svg)
-
-Calculated weight-based ranges only. Verify age, clinical status, appropriate maximum dose and local pediatric formulary before prescribing, particularly in larger adolescents.Source: [Alberta Pediatric Constipation Pathway](https://www.albertahealthservices.ca/assets/about/scn/ahs-scn-dh-pathway-pediatric-constipation.pdf).
+Source: [Alberta Pediatric Constipation Pathway](https://www.albertahealthservices.ca/assets/about/scn/ahs-scn-dh-pathway-pediatric-constipation.pdf).
 
 **Infants younger than 6 months**
 
