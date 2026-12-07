@@ -167,19 +167,16 @@ Variables:
     
 - Duration of abdominal pain.
     
-- Migration of pain to the RLQ.
+- Pain with walking and migration to the RLQ.
     
 - Maximal RLQ tenderness and guarding.
     
 - Absolute neutrophil count (ANC).
     
 
-|Predicted risk|Suggested clinical approach|
-|---|---|
-|Very low: <5%|Consider discharge without imaging following reassuring assessment and appropriate safety-netting|
-|Low: 5–14%|Observation and repeat examination; selective imaging|
-|Intermediate: 15–84%|Ultrasound and serial clinical assessment|
-|High: ≥85%|Prompt surgical consultation; imaging as clinically indicated|
+![pARC risk strata and observed appendicitis | 600](media/Appendicitis%20in%20children%20and%20adolescents%20%E2%80%94%2020261206/parc.svg)
+
+Bars show the observed appendicitis rate in the original validation cohort for each predicted-risk band. [Kharbanda et al., 2018, Table 4](https://doi.org/10.1542/peds.2017-2699).
 
 Risk estimates guide rather than replace clinical judgment. Do not extrapolate pARC to children younger than 5 years.[^chatgpt-source-4]
 
@@ -189,47 +186,9 @@ Risk estimates guide rather than replace clinical judgment. Do not extrapolate p
 
 Alternative clinical risk stratification tool.
 
-### **Pediatric Appendicitis Score**
+![Pediatric Appendicitis Score | 600](media/Appendicitis%20in%20children%20and%20adolescents%20%E2%80%94%2020261206/pas.svg)
 
-Migration of pain to RLQ
-
-+1
-
-Anorexia
-
-+1
-
-Nausea or vomiting
-
-+1
-
-Temperature ≥38°C
-
-+1
-
-RLQ tenderness
-
-+2
-
-RLQ pain with coughing, percussion or hopping
-
-+2
-
-WBC >10 × 10⁹/L
-
-+1
-
-ANC >7.5 × 10⁹/L
-
-+1
-
-Total score
-
-# **0/10**
-
-Low risk
-
-Reassess clinical findings
+[Original PAS study](https://pubmed.ncbi.nlm.nih.gov/12037754/) · [Canadian validation](https://doi.org/10.1111/j.1553-2712.2009.00445.x) · [Calculate PAS](https://www.mdcalc.com/calc/3926/pediatric-appendicitis-score-pas)
 
 Commonly used risk bands: 0–3, 4–6 and 7–10. Thresholds vary between pathways. PAS alone cannot establish or exclude appendicitis.
 
@@ -530,29 +489,11 @@ Factors favouring consideration:
 
 **Evidence:** A 2025 international randomized trial involving 936 children aged 5–16 years, including Canadian participants, demonstrated inferior outcomes with antibiotic-only management at 12 months.
 
-### **Treatment failure at 12 months**
+##### **Treatment failure at 12 months**
 
-International pediatric randomized controlled trial, Lancet 2025
+![Treatment failure at 12 months | 600](media/Appendicitis%20in%20children%20and%20adolescents%20%E2%80%94%2020261206/treatment.svg)
 
-Antibiotics alone
-
-## **34%**
-
-153/452 children
-
-Appendectomy
-
-## **7%**
-
-28/394 children
-
-Absolute risk difference
-
-# **26.7 pp**
-
-Participants randomized
-
-# **936**
+936 children randomized. Absolute difference 26.7 percentage points (90% CI 22.4–30.9). [St Peter et al., 2025](https://pubmed.ncbi.nlm.nih.gov/39826968/).
 
 Treatment failure included subsequent appendectomy in the antibiotic group, negative appendectomy in the surgical group, or additional appendicitis-related procedures requiring general anesthesia.[^chatgpt-source-13]
 
