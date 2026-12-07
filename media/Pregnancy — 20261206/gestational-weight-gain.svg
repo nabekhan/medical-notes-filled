@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" width="760" height="352" role="img" aria-labelledby="title desc">
+<title id="title">Total gestational weight gain for singleton pregnancy</title>
+<desc id="desc">Underweight · BMI &lt;18.5: 12.5–18 kg. Normal weight · BMI 18.5–24.9: 11.5–16 kg. Overweight · BMI 25–29.9: 7–11.5 kg. Obesity · BMI ≥30: 5–9 kg</desc>
+<rect width="760" height="352" rx="8" fill="#202226"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#eef2f7">
+<text x="24" y="33" font-size="21" font-weight="700">Total gestational weight gain for singleton pregnancy</text>
+<text x="24" y="79" font-weight="650">Underweight · BMI &lt;18.5</text>
+<rect x="24" y="89" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="377.125" y="89" width="155.375" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="101">12.5–18 kg</text>
+<text x="24" y="144" font-weight="650">Normal weight · BMI 18.5–24.9</text>
+<rect x="24" y="154" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="348.875" y="154" width="127.125" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="166">11.5–16 kg</text>
+<text x="24" y="209" font-weight="650">Overweight · BMI 25–29.9</text>
+<rect x="24" y="219" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="221.75" y="219" width="127.125" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="231">7–11.5 kg</text>
+<text x="24" y="274" font-weight="650">Obesity · BMI ≥30</text>
+<rect x="24" y="284" width="565" height="12" rx="3" fill="#3b414b"/>
+<rect x="165.25" y="284" width="113.0" height="12" rx="3" fill="#82b7fa"/>
+<text x="608" y="296">5–9 kg</text>
+<text x="24.0" y="333" font-size="13" text-anchor="middle" fill="#c2ccda">0 kg</text>
+<text x="165.25" y="333" font-size="13" text-anchor="middle" fill="#c2ccda">5 kg</text>
+<text x="306.5" y="333" font-size="13" text-anchor="middle" fill="#c2ccda">10 kg</text>
+<text x="447.75" y="333" font-size="13" text-anchor="middle" fill="#c2ccda">15 kg</text>
+<text x="589.0" y="333" font-size="13" text-anchor="middle" fill="#c2ccda">20 kg</text>
+</g></svg>
