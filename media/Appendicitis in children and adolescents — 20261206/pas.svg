@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" width="640" height="314" role="img" aria-labelledby="title desc">
+  <title id="title">Pediatric Appendicitis Score</title><desc id="desc">Criteria: Migration of pain to RLQ +1, Anorexia +1, Nausea or vomiting +1, Temperature ≥38°C +1, RLQ tenderness +2, RLQ pain with coughing, percussion or hopping +2, WBC &gt;10 × 10⁹/L +1, ANC &gt;7.5 × 10⁹/L +1. Maximum score 10.</desc>
+  <rect width="640" height="314" rx="8" fill="#202226"/>
+  <g fill="#f1f2f4" font-family="system-ui, sans-serif" font-size="16">
+    <text x="612" y="23" text-anchor="end" fill="#c9cdd3">Points</text><text x="28" y="50" fill="#a8ceff" font-weight="600">Criteria</text><text x="28" y="77">Migration of pain to RLQ</text><text x="612" y="77" text-anchor="end">+1</text><text x="28" y="102">Anorexia</text><text x="612" y="102" text-anchor="end">+1</text><text x="28" y="127">Nausea or vomiting</text><text x="612" y="127" text-anchor="end">+1</text><text x="28" y="152">Temperature ≥38°C</text><text x="612" y="152" text-anchor="end">+1</text><text x="28" y="177">RLQ tenderness</text><text x="612" y="177" text-anchor="end">+2</text><text x="28" y="202">RLQ pain with coughing, percussion or hopping</text><text x="612" y="202" text-anchor="end">+2</text><text x="28" y="227">WBC &gt;10 × 10⁹/L</text><text x="612" y="227" text-anchor="end">+1</text><text x="28" y="252">ANC &gt;7.5 × 10⁹/L</text><text x="612" y="252" text-anchor="end">+1</text><path d="M28 266H612" stroke="#4b5058"/>
+    <text x="28" y="296" font-weight="600">Maximum score</text><text x="612" y="296" text-anchor="end">10</text>
+  </g>
+</svg>
