@@ -195,14 +195,14 @@ These classification criteria can inform recognition of MAS in adult-onset Still
 
 ### **Differential Diagnosis**
 
-#### **V****ascular**
+#### **Vascular**
 
 - **Thrombotic thrombocytopenic purpura:** Microangiopathic hemolytic anemia, schistocytes and ADAMTS13 activity below 10%.
     
 - **Disseminated intravascular coagulation:** Consumption coagulopathy attributable to an underlying systemic insult; may also complicate HLH.
     
 
-#### **I****nfectious or inflammatory**
+#### **Infectious or inflammatory**
 
 - **Bacterial sepsis:** ⭐️ Overlapping systemic inflammation and organ dysfunction; infection may coexist with or precipitate HLH.
     
@@ -211,7 +211,7 @@ These classification criteria can inform recognition of MAS in adult-onset Still
 - **Acute EBV or CMV infection:** Viral systemic illness without necessarily meeting HLH criteria.
     
 
-#### **A****utoimmune**
+#### **Autoimmune**
 
 - **Adult-onset Still disease:** Quotidian fever, evanescent salmon-coloured rash and inflammatory arthritis.
     
@@ -220,18 +220,18 @@ These classification criteria can inform recognition of MAS in adult-onset Still
 - **Catastrophic antiphospholipid syndrome:** Rapid multiorgan thrombosis with antiphospholipid antibodies.
     
 
-#### **M****etabolic**
+#### **Metabolic**
 
 - **Acute liver failure:** Severe hepatocellular injury and impaired synthetic function may produce marked hyperferritinemia and coagulopathy.
 
-#### **I****diopathic or iatrogenic**
+#### **Idiopathic or iatrogenic**
 
 - **Drug reaction with eosinophilia and systemic symptoms (DRESS):** Drug exposure, rash, eosinophilia and visceral involvement.
     
 - **Cytokine release syndrome:** Temporal relationship to immune effector cell therapy; may overlap with immune effector cell-associated HLH-like syndrome.
     
 
-#### **N****eoplastic**
+#### **Neoplastic**
 
 - **Lymphoma:** ⭐️ B symptoms, lymphadenopathy, splenomegaly and elevated LDH; an important underlying trigger.
     
@@ -240,7 +240,7 @@ These classification criteria can inform recognition of MAS in adult-onset Still
 - **Multicentric Castleman disease:** Generalized lymphadenopathy, systemic inflammation and characteristic lymph node histopathology.
     
 
-#### **C****ongenital**
+#### **Congenital**
 
 - **Chediak–Higashi syndrome:** Partial albinism, recurrent infections and giant leukocyte granules; predisposes to HLH.
     
