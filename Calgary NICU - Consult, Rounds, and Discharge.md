@@ -42,6 +42,72 @@ tags:
 - **Brain, temperature and care** · Check exam, head circumference trend, imaging and eye-exam dates, pain, skin and crib temperature. Invite family participation and feeding practice when safe.
 - **Close rounds** · State one priority, what changes today, who checks the response and when, the overnight call trigger, and the discharge blocker.
 
+### Total fluid intake (TFI) · calculate before changing orders
+
+1. **Read the order and pumps.** Write dosing weight, current TFI order, current mL/feed and interval, and each IV pump rate. Include milk, parenteral nutrition (PN), lipids, dextrose, and continuous line carriers. Check which medications, flushes, blood products, and replacement fluids the order counts toward its cap. Keep a separate actual intake total including those delivered volumes.
+2. **Reconcile three values.** Write **ordered target**, **current scheduled rate expressed per 24 h**, and **actual delivered in the last 24 h**. Use flowsheet totals for actual intake. Pump settings now can differ from yesterday’s delivered volume.
+3. **Choose the next two targets separately.** Write **TFI __ → __ (+/− __)** and **enteral __ → __ (+/− __)** in mL/kg/day. Base TFI on GA, hours of life, weight change, urine output, Na, glucose, perfusion and losses. Use the feeding-day schedule for enteral advancement. If TFI stays fixed, subtract the feed increase from IV volume as feeds actually advance.
+4. **Translate targets into orders.** Set mL/feed, frequency and advance time. Subtract new feed volume, lipids and other counted fluids from the new daily budget. Set the remaining PN/maintenance rate. Recalculate glucose infusion rate (GIR) and PN nutrient delivery. If the GIR or protein falls too low, discuss a new concentration or bag with pharmacy/dietitian.
+5. **Set the next decision time.** Write the next intake/output review, weight, Na/K/glucose or gas as indicated. Specify who reviews it and what would make you hold feeds or change fluids sooner.
+
+| Calculate | Formula |
+| --- | --- |
+| Current scheduled enteral intake | mL/feed × feeds/day ÷ dosing kg |
+| Current scheduled IV component | mL/h × 24 ÷ dosing kg |
+| Actual 24-hour TFI | Actual mL received from all routes ÷ dosing kg |
+| New remaining IV rate | [(target TFI × dosing kg) − scheduled feed mL/day − other counted mL/day] ÷ 24 |
+| Urine output | Urine mL ÷ weight kg ÷ hours measured |
+| GIR from each dextrose-containing IV infusion | Dextrose % × mL/kg/day ÷ 144. Add the GIR from each such infusion. |
+
+- **Rounds line:** “Dose wt __ kg. TFI ordered __, scheduled __, delivered __. Feeds __ mL/kg/day, PN __, lipid __, other __. Weight __% in __ h, Na __→__, urine __ mL/kg/h. Today TFI __ (+/−__), feeds __ (+/−__) = __ mL every __ h, PN/IV __ mL/h. Recheck __ at __.”
+
+#### 23–24+6 weeks · Calgary fluid pathway, January 2025
+
+- **Start:** 90 mL/kg/day at birth weight ≥500 g, 100 at <500 g. The pathway’s separate suggested range table lists **80** on day 1 for **750–1,000 g**. Confirm day-1 order for that weight group. An older Calgary Golden Hour document lists 60 mL/kg/day. Use the current GA-specific unit order.
+- **Adjust:** In the first two days, Calgary specifies **+20 mL/kg/day** when assessment supports a fluid increase with **>3% weight loss in 12 h**, **hypernatremia (Na >145)**, persistently high urine output, or negative balance. Check weight, perfusion, sodium delivery, humidity and losses together. No automatic daily increase.
+- **Hold / reassess:** Rising weight or edema, falling Na, oliguria, worsening respiratory support, or impaired perfusion → review actual intake, sodium, renal function and circulation before adding fluid. In a baby with low Na, distinguish dilution from sodium loss before choosing restriction or replacement. Poor perfusion needs its own urgent assessment.
+- **Monitor:** Review intake/output **every 6 h**, calculate actual TFI and weigh **every 12 h** in week 1. Check Na, bilirubin and gas at **12 and 24 h**, gas at least **every 12 h through 72 h**, electrolytes/bilirubin at least **daily** in week 1. Baseline creatinine at **72 h**, phosphate at **96 h**. Order earlier checks for an abnormal or rapidly changing result.
+- **Starter PN / electrolytes:** Calgary’s suggested IV GIR is **4–8 mg/kg/min**. After **48 h**, consider Na **0.5–1 mmol/kg/day** if Na <145, then titrate. Do not advance Na at >145 and reduce the prescribed Na intake if >150 per pathway. Consider K only once urine output is established and K is stable **<5.0 mmol/L**. Include electrolytes already delivered by other infusions.
+
+| Calgary suggested TFI, mL/kg/day | Day 1 | Day 2 | Day 3 | Days 4–7 |
+| --- | ---: | ---: | ---: | ---: |
+| **<500 g** | 100 | 100–120 | 120–150 | 130–180 |
+| **500–750 g** | 90 | 90–110 | 110–130 | 130–160 |
+| **750–1,000 g** | 80* | 90–110 | 110–130 | 130–160 |
+
+- *Calgary’s narrative starting order says 90 at ≥500 g. See discrepancy above.*
+
+#### Other neonates · AHS PN maintenance reference
+
+| Reference TFI, mL/kg/day | Day 1 | Day 2 | Day 3 | Day 4 | Days 5–6 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Term or preterm >1,500 g** | 60–80 | 80–100 | 100–120 | 120–150 | 140–160 |
+| **Preterm <1,500 g** | 60–100 | 80–110 | 100–130 | 130–150 | 140–160 |
+
+- **Choose today’s target** within the applicable range with the team. Example: a well-perfused larger infant on day 2 whose exam, weight, Na and output support routine advancement can move **60 → 80 mL/kg/day (+20)**. A baby already at 90 on day 2 is already within that reference range. Use the current order for cooling, renal/cardiac disease, significant edema, or unusual losses.
+- **Feeds can rise while TFI stays fixed.** Once established on full feeds, use growth, delivered nutrition and tolerance to decide whether to change fortification or volume.
+- *Source: Alberta Health Services, Parenteral Nutrition, Neonate – Inpatient v1.1, Table 6. Reference ranges for maintenance. Check the unit pathway in infants at a weight cutoff.*
+
+#### Two worked orders
+
+| | Current | Next order |
+| --- | --- | --- |
+| **24 weeks, 0.60 kg, day 2.** Na 142→147, weight down 3.5% in 12 h, brisk urine. Team agrees to increase TFI. | TFI **90** = 54 mL/day. Milk **10** = 1 mL every 4 h. Counted line carrier **0.1 mL/h**. Remaining PN **1.9 mL/h**. | TFI **110 (+20)** = 66 mL/day. Keep feeds at **10** and carrier at **0.1 mL/h**. Remaining PN **2.4 mL/h**. Confirm GIR and bag composition, and specify repeat Na/glucose timing. Review intake/output at the next **6 h** check. If lipids or another infusion is running, subtract it before setting PN. |
+| **1.20 kg, stable with normal fetal Dopplers, feeding day 3→4.** Advance milk, keep TFI fixed. | TFI **140** = 168 mL/day. Feeds **60** = 6 mL every 2 h. Other counted infusions **0.5 mL/h**. PN **3.5 mL/h**. | TFI **140 (+0)**. Feeds **80 (+20)** = 8 mL every 2 h at target. With other infusions unchanged, PN **2.5 mL/h** at target. Step down PN as feeds actually rise. Review fortification at **80–100** and document the GIR after the change. |
+
+> [!note]- Original Calgary fluid and electrolyte tables · January 2025
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Calgary first week fluid volumes.png]]
+> ![[media/Calgary NICU - Consult, Rounds, and Discharge/Calgary fluid adjustments and lab timing.png]]
+
+### Write the next 12–24 hours · example orders for rounds
+
+| Issue | Say the current value → write today’s change and the next check |
+| --- | --- |
+| **Respiratory support** | “CPAP 6 cm H₂O, FiO₂ 0.21, work and events stable. If eligible for unit wean, trial CPAP 5. Reassess work, FiO₂ and events after the change. Escalate for recurrent significant spells or sustained rise in oxygen need.” |
+| **Apnea** | “Last stimulation event __, caffeine dose __ mg/kg, GA now __. Continue today / stop today. Last dose __. Earliest discharge __ based on a 5–7-day post-caffeine observation and local criteria.” |
+| **Jaundice** | “TSB __ at __ h, treatment threshold __ and exchange threshold __. Start/continue/stop lights now. Order TSB at __. If stopping, order rebound at __ and assign result review.” |
+| **Antibiotics** | “Culture collected __, now __ hours negative. Reassess at __. Stop at __ if exam remains reassuring and the local rule-out interval is met. If culture turns positive, review organism, source and duration.” |
+
 ### Scheduled checks
 
 - **First 1–3 days:** Glucose, weight/fluid balance, electrolytes, bilirubin and antibiotic review as indicated. Send Alberta newborn blood spot screen and set any repeat due to prematurity, transfusion, parenteral nutrition or specimen timing.
@@ -119,7 +185,7 @@ tags:
 - **Start:** In the July 2022 Calgary preterm pathway, eligible stable infants start **6–12 h after birth**. Parent’s milk first, then pasteurized donor milk with consent if eligible. Inotropes, obstruction, ileus, perforation or NEC → separate plan. Individualize with significant heart disease or prostaglandin.
 - **Order:** Write weight, milk, fortifier, route, actual mL/feed, interval and advancement. **mL/feed = target mL/kg/day × weight in kg ÷ feeds/day.** Example: 1.2 kg at 100 mL/kg/day every 2 h = **10 mL/feed**. Count trophic milk, IV maintenance/parenteral nutrition and infusion volumes in fluid accounting.
 - **Daily:** Compare prescribed with delivered mL/kg/day. Review weight trend, abdomen, stool, emesis, urine output and electrolytes. Calgary protocol adds fortifier at **80–100 mL/kg/day** and considers line removal at **100–120 mL/kg/day** if the line has no other indication. Wean parenteral support as enteral intake rises.
-- **At goal:** If growth lags, check delivered volume, missed feeds, fortification and weight trend with dietitian before changing the plan. Write the final recipe, feeding schedule, supplements and weight follow-up.
+- **At goal:** For infants born at 23–24+6 weeks on full feeds, Calgary targets **15–20 g/kg/day**. If growth lags, check delivered volume, missed feeds, fortification and weight trend before changing the plan. Calgary checks Na/K/Ca/phosphate and gas **2–4 days after full feeds/fortification**, then growth labs **every 2 weeks** once on full feeds. Write the final recipe, feeding schedule, supplements and weight follow-up.
 
 > [!note]- Calgary feeding schedules · July 2022, tables 1–8
 > - **Read the sequence starting at feeding day 1.** Each number is mL/kg/day. Advance to the listed target over 24 hours when eligible. Feed every 2 hours except on the days marked every 4 hours.
@@ -329,4 +395,5 @@ tags:
 - **Admission and urgent changes** · Calgary Zone Golden Hour Approach, very preterm admission procedure, primary CPAP pathway, sepsis resources, feeding intolerance guideline, and neonatal hyperkalemia and seizure pathways. Alberta HIE, subgaleal hemorrhage and neonatal withdrawal pathways. AHA/AAP 2025 Neonatal Resuscitation Algorithm.
 - **Canadian Paediatric Society (CPS)** · Neonatal stabilization, surfactant, early-onset sepsis, ductus arteriosus, low glucose, bilirubin, preterm brain imaging, retinopathy of prematurity, opioid withdrawal, and preterm discharge statements. The 2025 preterm cooling trial was published in JAMA Pediatrics.
 - **Disposition** · Calgary NICU All Patients Discharge Task Checklist (January 2026), Transfer Suitability, Home Oxygen and Home Gavage checklists, and Alberta NICU blood spot collection instructions.
+- **Fluid and nutrition** · Calgary 23–24+6 Week Fluid and Electrolyte and Nutrition pathways, January 2025. AHS Parenteral Nutrition, Neonate – Inpatient v1.1, Table 6.
 - **Other dosing and pathways** · CAHS Western Australia, Transient Tachypnoea of the Newborn and Necrotising Enterocolitis guidelines. WHO and NICE preterm caffeine recommendations. European Consensus RDS Guidelines 2025. Calgary Oxygen Saturation Targeting (2019), Thermoregulation (June 2023), and Blood Transfusion pathway (Jan 2025). International League Against Epilepsy neonatal seizure guidance, 2023.
